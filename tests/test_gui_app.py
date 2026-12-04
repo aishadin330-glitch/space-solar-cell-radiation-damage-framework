@@ -33,7 +33,7 @@ def _kpis(at):
     """Headline figures {label: value} from the app's compact KPI blocks."""
     out = {}
     for e in at.markdown:
-        for lab, val in re.findall(r"opacity:0[.]7'>(.*?)</div><div style='font-size:1[.]4rem[^>]*>(.*?)</div>", e.value):
+        for lab, val in re.findall(r"<div class='k'>(.*?)</div><div class='v'>(.*?)</div>", e.value):
             out[html.unescape(lab)] = html.unescape(val)
     return out
 
@@ -93,7 +93,7 @@ def test_the_saved_benchmark_opens_immediately_and_shows_its_saved_values(runs):
     m = _kpis(at)
     assert m["Requirement"] == "263.17 W" and m["Simplified model minimum"] == "100 µm"
     assert m["MULASSIS minimum"] == "not evaluated" and m["Agreement verdict"] == "cannot be established"
-    assert any("ILLUSTRATIVE" in c.value for c in at.caption)
+    assert any("illustrative" in c.value.lower() for c in at.caption)
     df = next(d.value for d in at.dataframe if "built-in power" in d.value.columns).set_index("thickness (µm)")
     assert df.loc[50.0, "built-in power"] == pytest.approx(260.82, abs=0.005) and df.loc[100.0, "built-in power"] == pytest.approx(283.93, abs=0.005)
     assert not runs.exists() or not list(runs.iterdir())                         # exploring starts nothing and writes nothing

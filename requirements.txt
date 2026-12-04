@@ -4,5 +4,5 @@ pandas
 pyyaml
 matplotlib
 h5py
-streamlit
+streamlit>=1.68
 pytest

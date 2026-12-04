@@ -9,7 +9,11 @@
 - **Limits:** the reference is MULASSIS itself (same Monte Carlo code), not an experiment; two interpolation thicknesses, one stack, one environment; the MULASSIS files are recovered SPENVIS text, not byte-authenticated; a persistent low-energy spectral deficit and Au-layer differences are unexplained. This is a consistency benchmark, not experimental validation.
 - GUI: `streamlit run app.py` and choose **Prospective benchmark (v9)** in the sidebar for the criteria, dose tables, figures and reports.
 
-![The Prospective benchmark (v9) page of the Streamlit app: outcome, perovskite dose errors, locked criteria and layer doses](docs/screenshots/gui_v9_overview.png)
+![Prospective benchmark page, Dose tab: outcome and perovskite dose errors for original and alternative models](docs/screenshots/gui_v9_overview.png)
+
+![Prospective benchmark page, Criteria tab: the locked acceptance criteria and their results](docs/screenshots/gui_v9_criteria.png)
+
+![Saved-benchmark view of the app: minimum coverglass thickness, candidate power and verdict](docs/screenshots/gui_saved_benchmark.png)
 
 The GUI code is `app.py` plus `src/gui_core.py` (logic) and `src/gui_v9.py` (read-only v9 page); it runs locally (`pip install -r requirements.txt`, then `streamlit run app.py --server.address localhost`) and is not hosted online.
 - Published papers are not redistributed (`literature/` keeps only the list, notes and extracted data); the SPENVIS/MULASSIS inputs come from the author's own runs.

@@ -6,8 +6,10 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
 V9 = ROOT / "diagnostics" / "benchmark_v9_predictive"
-ATTEMPTS = {"Attempt 2: T010 planar repeat (six blocks), the primary analysis": V9 / "repeat_analysis" / "tables",
-            "Attempt 1: first T010 planar run (eight boundaries, ineligible), kept as record": V9 / "tables"}
+ATTEMPTS = {"Attempt 2: repeat run (primary)": V9 / "repeat_analysis" / "tables",
+            "Attempt 1: first run (record)": V9 / "tables"}
+ATTEMPT_NOTE = {"Attempt 2: repeat run (primary)": "The T010 planar run repeated with Boundaries 1 and 4 only (six blocks). It satisfies every configuration check and is the analysis the decision table is applied to.",
+                "Attempt 1: first run (record)": "The first T010 planar run scored all eight boundaries. The locked rules require six blocks, so it is excluded from the primary analysis and kept as the record of what happened."}
 
 
 def available() -> bool:
@@ -52,3 +54,42 @@ def figures(attempt: str) -> dict:
 
 def reports() -> dict:
     return {p.stem: p for p in sorted((V9 / "reports").glob("*.md"))}
+
+
+# ---- display tables: the same values, with readable column names (the raw functions above are what the tests check)
+_TIER = {"PRIMARY": "Prospective", "retrospective (benchmark_v8)": "Retrospective"}
+
+
+def _status(x: str) -> str:
+    return "Exploratory" if str(x).startswith("EXPLORATORY") else "Counted"
+
+
+def dose_table(attempt: str) -> pd.DataFrame:
+    d = dose_improvement(attempt)
+    return pd.DataFrame({"Case": d.case_id, "Coverglass (µm)": d.thickness_um, "Original model error (%)": d.delta_original_pct, "Alternative model error (%)": d.delta_alternative_pct,
+                         "Error reduction (%)": d.improvement_pct, "Alternative, in σ": d.z_alternative, "Evidence": d.analysis_tier.map(lambda x: _TIER.get(x, x))})
+
+
+def criteria_table(attempt: str) -> pd.DataFrame:
+    c = criteria(attempt)
+    return pd.DataFrame({"Case": c.case_id, "Criterion": c.criterion, "Quantity": c.quantity, "Value": c.computed_value, "Locked target": c.locked_target, "Result": c.result, "Counted": c.status.map(_status)})
+
+
+def layer_table(attempt: str, case: str) -> pd.DataFrame:
+    d = layer_doses(attempt, case)
+    return pd.DataFrame({"Layer": d.layer.str.replace("_", " "), "MULASSIS (Gy)": d.MULASSIS_dose_Gy, "Original model (Gy)": d.original_CSDA_Gy, "Alternative model (Gy)": d.alternative_CSDA_Gy,
+                         "Original error (%)": d.delta_original_pct, "Alternative error (%)": d.delta_alternative_pct, "Alternative, in σ": d.z_alternative,
+                         "Inside sensitivity range": [("n/a" if abs(a - b) < 1e-9 * max(1.0, abs(a)) else "Yes" if str(v) == "True" else "No")
+                                                      for a, b, v in zip(d.original_CSDA_Gy, d.alternative_CSDA_Gy, d.inside_alt_envelope)]})
+
+
+def decision_table(attempt: str) -> pd.DataFrame:
+    d = decision_widths(attempt)
+    sets = d.candidate_set.str.extract(r"\{([^}]*)\}")[0] + " µm"
+    role = d.candidate_set.map(lambda x: "Primary" if x.startswith("primary") else "Includes 100 µm (conditional)" if x.startswith("sensitivity") else "Earlier set" if x.startswith("benchmark_v8") else "Subset")
+    return pd.DataFrame({"Candidate thicknesses": sets, "Role": role, "Model": d.model.str.replace(" CSDA", ""), "Disagreement windows": d.n_disagreement_windows, "Total width (Gy)": d.total_width_Gy})
+
+
+def figure_label(stem: str) -> str:
+    n, rest = stem[len("v9_fig"):].split("_", 1)
+    return f"Figure {int(n)}. " + rest.replace("_", " ").capitalize()

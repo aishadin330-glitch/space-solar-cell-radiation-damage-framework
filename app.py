@@ -16,9 +16,25 @@ import yaml
 from src import benchmark, gui_core as g, gui_v9 as gv
 from src.materials import FORMULAS
 
-st.set_page_config(page_title="Coverglass benchmark", page_icon="🛰️", layout="wide")
+st.set_page_config(page_title="Coverglass shielding benchmark", page_icon=":material/satellite_alt:", layout="wide")
 SS = st.session_state
-DOT = {"pass": "🟢", "fail": "🔴", "unresolved": "🟠", "no result": "⚪"}
+STATUS = {"pass": "Pass", "fail": "Fail", "unresolved": "Unresolved", "no result": "No result"}
+import matplotlib as mpl
+
+mpl.rcParams.update({"axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": "#E3E8EE", "grid.linewidth": 0.7, "axes.edgecolor": "#4A5866", "axes.labelcolor": "#14202E",
+                     "text.color": "#14202E", "xtick.color": "#4A5866", "ytick.color": "#4A5866", "legend.frameon": False, "font.size": 9.5, "figure.facecolor": "white"})
+st.markdown("""<style>
+.block-container{padding-top:2.4rem;max-width:1180px}
+footer{visibility:hidden}
+::selection{background:#D5E3F7}
+:focus-visible{outline:2px solid #1A4FA0;outline-offset:2px}
+h1{letter-spacing:-0.01em}
+[data-testid="stCaptionContainer"],[data-testid="stCaptionContainer"] *{color:#4A5866 !important;opacity:1 !important}
+.kpi{border-top:1px solid #CBD3DC;padding:.45rem 0 .2rem}
+.kpi .k{font-size:.82rem;color:#4A5866}
+.kpi .v{font-size:1.3rem;font-weight:600;line-height:1.25;word-break:break-word;font-variant-numeric:tabular-nums}
+[data-testid="stSidebar"] h2{font-size:1.05rem}
+</style>""", unsafe_allow_html=True)
 
 
 # ------------------------------------------------------------------------------------------------ small helpers
@@ -55,10 +71,17 @@ def label_select(key, default, forced=False):
                         help="measured, simulated, synthetic or unspecified. A file whose name contains SYNTHETIC is always treated as synthetic.")
 
 
+def rel_path(p):
+    """Project-relative path for display (no local drive or user name in the page)."""
+    try:
+        return Path(p).resolve().relative_to(g.ROOT.resolve()).as_posix()
+    except ValueError:
+        return Path(p).name
+
+
 def kpi(col, label, value, help_text=""):
     """Compact headline figure (st.metric truncates long verdicts such as 'cannot be established')."""
-    col.markdown(f"<div title=\"{html.escape(help_text)}\" style='line-height:1.25'><div style='font-size:0.8rem;opacity:0.7'>{html.escape(label)}</div>"
-                 f"<div style='font-size:1.4rem;font-weight:600;word-break:break-word'>{html.escape(value)}</div></div>", unsafe_allow_html=True)
+    col.markdown(f"<div class='kpi' title=\"{html.escape(help_text)}\"><div class='k'>{html.escape(label)}</div><div class='v'>{html.escape(value)}</div></div>", unsafe_allow_html=True)
 
 
 def fmt(x, unit=""):
@@ -71,7 +94,7 @@ def render_results(view, current_fp=None, fresh=False):
     saved = view.kind == "saved benchmark"
     created = (view.gui or {}).get("created", "")
     if saved:
-        st.info(f"**Saved result** — `{view.name}`. Opened from existing outputs in `{view.folder}`; nothing was recomputed.")
+        st.info(f"**Saved result** — `{view.name}`. Opened from existing outputs in `{rel_path(view.folder)}`; nothing was recomputed.")
     elif not fresh:
         st.info(f"**Saved GUI run** — `{view.run_dir.name}` ({created}); preset: {(view.gui or {}).get('preset')}. Opened from `gui_runs/`; nothing was recomputed.")
     else:
@@ -93,7 +116,7 @@ def render_results(view, current_fp=None, fresh=False):
         c1, c2, c3, c4 = st.columns([1, 1.2, 1.2, 1.9])
         kpi(c1, "Requirement", f"{h['requirement']:g} {view.unit_label}", f"BOL {h['bol']:g} {view.unit_label}")
         if h["illustrative"]:
-            c1.caption("⚠️ ILLUSTRATIVE requirement")
+            c1.caption("Illustrative requirement")
         kpi(c2, "Simplified model minimum", f"{csda['selected']:g} µm" if csda.get("selected") else csda["outcome"], "Minimum tested coverglass thickness that passes while every thinner candidate fails.")
         kpi(c3, "MULASSIS minimum", ("not evaluated" if not ml["available"] else f"{ml['selected']:g} µm" if ml.get("selected") else ml["outcome"]), "Shown only when established from accepted exports.")
         kpi(c4, "Agreement verdict", h["verdict"])
@@ -106,7 +129,7 @@ def render_results(view, current_fp=None, fresh=False):
         st.caption(f"Power and margin in {view.unit_label}; u = numerical variation (built-in) or numerical ⊕ statistical (MULASSIS); blank = missing or unknown, never zero.")
         shown = tab.copy()
         for c in ("built-in status", "MULASSIS status"):
-            shown[c] = [f"{DOT.get(s, '')} {s}" for s in shown[c]]
+            shown[c] = [STATUS.get(s, s) for s in shown[c]]
         st.dataframe(shown, hide_index=True, use_container_width=True,
                      column_config={c: st.column_config.NumberColumn(format="%.3f") for c in shown.columns if c.endswith(("power", "margin", " u"))})
 
@@ -155,8 +178,9 @@ def render_results(view, current_fp=None, fresh=False):
 
 
 # ------------------------------------------------------------------------------------------------ page
-st.title("🛰️ Minimum coverglass thickness: simplified model vs MULASSIS")
-st.caption("Local, single-user. This version **imports** MULASSIS results you export; it does not run MULASSIS. Choose a case → review inputs → validate → run → read the decision → download.")
+st.title("Minimum coverglass thickness")
+st.caption("Built-in transport model compared with MULASSIS for a solar cell in low Earth orbit. The app reads MULASSIS results you export; it does not run MULASSIS. "
+           "It runs on your own computer for one user.")
 
 with st.sidebar:
     st.header("1 · Choose a case")
@@ -165,32 +189,42 @@ with st.sidebar:
     st.caption("Runs are stored under `gui_runs/<timestamp>_<id>/` with their uploads, configuration and results. Earlier results are never overwritten.")
 
 if mode == "Prospective benchmark (v9)":
-    st.header("Prospective predictive benchmark: 10 µm and 75 µm coverglass")
-    st.caption("Predictions were frozen before the MULASSIS runs and compared without any change. Agreement is with MULASSIS (same Monte Carlo code); this is **not** experimental validation. "
-               "Read-only view of `diagnostics/benchmark_v9_predictive/`.")
-    att = st.radio("Which analysis?", list(gv.ATTEMPTS), key="v9_attempt")
+    st.header("Prospective benchmark: 10 µm and 75 µm coverglass")
+    st.caption("The predictions were frozen and hashed before the MULASSIS runs and compared without any change. MULASSIS is a simulation, so agreement here is a consistency check, not experimental validation. "
+               "Values are read from `diagnostics/benchmark_v9_predictive/`.")
+    att = st.radio("Analysis", list(gv.ATTEMPTS), horizontal=True, key="v9_attempt")
+    st.caption(gv.ATTEMPT_NOTE[att])
     oc = gv.outcome(att)
     k1, k2 = st.columns(2)
-    kpi(k1, "Formal outcome (locked decision table)", oc["formal"], "From OUTCOME_CLASSIFICATION.csv")
-    kpi(k2, "Outcome if the first T010 planar run were admitted (not preregistered)", oc["exploratory"], "Exploratory only")
-    st.subheader("Perovskite dose: original vs alternative model, against MULASSIS")
-    st.dataframe(gv.dose_improvement(att), hide_index=True, use_container_width=True)
-    st.subheader("Locked acceptance criteria (P1-P9)")
-    cr = gv.criteria(att)
-    st.dataframe(cr, hide_index=True, use_container_width=True)
-    st.caption(f"{int((cr.result == 'PASS').sum())} of {len(cr)} pass/fail rows pass. P9 at 75 µm passes with only 0.17 percentage points of margin.")
-    case = st.radio("Layer doses for", ["T010", "T075"], horizontal=True, key="v9_case")
-    st.dataframe(gv.layer_doses(att, case), hide_index=True, use_container_width=True)
-    st.subheader("Hypothetical shielding-decision disagreement (not a tolerance criterion)")
-    st.dataframe(gv.decision_widths(att), hide_index=True, use_container_width=True)
-    figs = gv.figures(att)
-    if figs:
-        fig = st.selectbox("Figure", list(figs), key="v9_fig")
-        st.image(str(figs[fig]), use_container_width=True)
-    reps = gv.reports()
-    for name, path in reps.items():
-        with st.expander(name.replace("_", " ").title()):
-            st.markdown(path.read_text(encoding="utf-8"))
+    kpi(k1, "Outcome under the locked decision table", oc["formal"].split(" (")[0], "From OUTCOME_CLASSIFICATION.csv")
+    kpi(k2, "If the first T010 planar run were counted (not preregistered)", oc["exploratory"].split(" (")[0], "Exploratory only")
+    t_dose, t_crit, t_layer, t_dec, t_fig, t_rep = st.tabs(["Dose", "Criteria", "Layers", "Decision", "Figures", "Reports"])
+    with t_dose:
+        st.caption("Perovskite absorbed dose. Error = 100 × (MULASSIS − model) / model; σ is the MULASSIS statistical error. The 10 µm and 75 µm rows were predicted before the runs; the others were examined during development.")
+        st.dataframe(gv.dose_table(att), hide_index=True, use_container_width=True, column_config={c: st.column_config.NumberColumn(format="%.2f") for c in ("Original model error (%)", "Alternative model error (%)", "Error reduction (%)", "Alternative, in σ")})
+    with t_crit:
+        cr = gv.criteria_table(att)
+        st.caption(f"{int((cr.Result == 'PASS').sum())} of {len(cr)} locked criteria pass. P9 at 75 µm passes with a margin of 0.17 percentage points.")
+        st.dataframe(cr.style.map(lambda v: "color:#1E6B45;font-weight:600" if v == "PASS" else "color:#A32626;font-weight:600" if v == "FAIL" else "", subset=["Result"]),
+                     hide_index=True, use_container_width=True, column_config={"Value": st.column_config.NumberColumn(format="%.4g")})
+    with t_layer:
+        case = st.radio("Coverglass", ["T010", "T075"], horizontal=True, format_func=lambda c: {"T010": "10 µm", "T075": "75 µm"}[c], key="v9_case")
+        st.caption("Absorbed dose per layer. The sensitivity range applies only to layers whose stopping power the alternative model changed.")
+        st.dataframe(gv.layer_table(att, case), hide_index=True, use_container_width=True,
+                     column_config={c: st.column_config.NumberColumn(format="%.2f") for c in ("MULASSIS (Gy)", "Original model (Gy)", "Alternative model (Gy)", "Original error (%)", "Alternative error (%)", "Alternative, in σ")})
+    with t_dec:
+        st.caption("Hypothetical dose limits only; no tolerance criterion or optimal thickness follows. Width is the total range of limits where a model picks a different thickness than MULASSIS. "
+                   "Widths grow with the candidate set, so compare models within one set.")
+        st.dataframe(gv.decision_table(att), hide_index=True, use_container_width=True, column_config={"Total width (Gy)": st.column_config.NumberColumn(format="%.2f")})
+    with t_fig:
+        figs = gv.figures(att)
+        if figs:
+            fig = st.selectbox("Figure", list(figs), format_func=gv.figure_label, key="v9_fig")
+            st.image(str(figs[fig]), use_container_width=True)
+    with t_rep:
+        reps = gv.reports()
+        rep = st.selectbox("Report", list(reps), format_func=lambda n: n.replace("_", " ").capitalize(), key="v9_report")
+        st.markdown(reps[rep].read_text(encoding="utf-8"))
     st.stop()
 
 if mode == "Explore saved benchmark":
@@ -465,8 +499,7 @@ if compare:
         else:
             res = {"status": "missing" if not (sh or do) else "incomplete", "message": cfg_err or "Fix the inputs above first."}
         with r4:
-            icon = {"accepted": "🟢 accepted", "missing": "⚪ missing", "incomplete": "🟠 incomplete", "rejected": "🔴 rejected"}[res["status"]]
-            st.write(icon)
+            st.write({"accepted": "Accepted", "missing": "Missing", "incomplete": "Incomplete", "rejected": "Rejected"}[res["status"]])
             if res["status"] in ("rejected", "incomplete"):
                 st.error(res["message"])
             elif res["status"] == "accepted":
