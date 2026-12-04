@@ -7,6 +7,7 @@
 - Perovskite absorbed dose, alternative (Bragg-additive PSTAR) model vs MULASSIS: error 2.59 % (10 um) and 0.19 % (75 um), against 31.2 % and 7.7 % for the original model, i.e. 89 % and 97 % smaller error. All pre-registered criteria P1-P9 pass at both thicknesses; the narrowest margin is the displacement-damage criterion at 75 um (4.83 % against 5 %).
 - Outcome under the locked decision table: **predictive success** with the repeated T010 planar run. The first run had scored extra boundaries and was formally inconclusive; both attempts are kept and reported (the repeat is bit-identical on the scored boundaries, so it is not an independent replicate).
 - **Limits:** the reference is MULASSIS itself (same Monte Carlo code), not an experiment; two interpolation thicknesses, one stack, one environment; the MULASSIS files are recovered SPENVIS text, not byte-authenticated; a persistent low-energy spectral deficit and Au-layer differences are unexplained. This is a consistency benchmark, not experimental validation.
+- **Live app (no install):** https://coverglass-shielding-benchmark.streamlit.app/?view=v9 (Streamlit Community Cloud; a free app goes to sleep when idle, so the first load can take about a minute).
 - GUI: `streamlit run app.py` and choose **Prospective benchmark (v9)** in the sidebar for the criteria, dose tables, figures and reports.
 
 ![Prospective benchmark page, Dose tab: outcome and perovskite dose errors for original and alternative models](docs/screenshots/gui_v9_overview.png)
@@ -15,7 +16,7 @@
 
 ![Saved-benchmark view of the app: minimum coverglass thickness, candidate power and verdict](docs/screenshots/gui_saved_benchmark.png)
 
-The GUI code is `app.py` plus `src/gui_core.py` (logic) and `src/gui_v9.py` (read-only v9 page); it runs locally (`pip install -r requirements.txt`, then `streamlit run app.py --server.address localhost`) and is not hosted online.
+The GUI code is `app.py` plus `src/gui_core.py` (logic) and `src/gui_v9.py` (read-only v9 page); you can also run it locally (`pip install -r requirements.txt`, then `streamlit run app.py --server.address localhost`).
 - Licence: MIT (see `LICENSE`) for the code and the original analysis. Third-party data keep their own terms: NIST PSTAR stopping-power tables, SPENVIS outputs, and values digitised from published papers (credited in `data/`); the fonts in `static/fonts/` are under the SIL Open Font License.
 - Published papers are not redistributed (`literature/` keeps only the list, notes and extracted data); the SPENVIS/MULASSIS inputs come from the author's own runs.
 
