@@ -8,6 +8,10 @@
 - Outcome under the locked decision table: **predictive success** with the repeated T010 planar run. The first run had scored extra boundaries and was formally inconclusive; both attempts are kept and reported (the repeat is bit-identical on the scored boundaries, so it is not an independent replicate).
 - **Limits:** the reference is MULASSIS itself (same Monte Carlo code), not an experiment; two interpolation thicknesses, one stack, one environment; the MULASSIS files are recovered SPENVIS text, not byte-authenticated; a persistent low-energy spectral deficit and Au-layer differences are unexplained. This is a consistency benchmark, not experimental validation.
 - GUI: `streamlit run app.py` and choose **Prospective benchmark (v9)** in the sidebar for the criteria, dose tables, figures and reports.
+
+![The Prospective benchmark (v9) page of the Streamlit app: outcome, perovskite dose errors, locked criteria and layer doses](docs/screenshots/gui_v9_overview.png)
+
+The GUI code is `app.py` plus `src/gui_core.py` (logic) and `src/gui_v9.py` (read-only v9 page); it runs locally (`pip install -r requirements.txt`, then `streamlit run app.py --server.address localhost`) and is not hosted online.
 - Published papers are not redistributed (`literature/` keeps only the list, notes and extracted data); the SPENVIS/MULASSIS inputs come from the author's own runs.
 
 Tests: `python -m pytest -q` (full suite: 267 passed, 1 skipped, 1 expected failure before the GUI results page was added; its 2 tests and the GUI tests pass separately).
