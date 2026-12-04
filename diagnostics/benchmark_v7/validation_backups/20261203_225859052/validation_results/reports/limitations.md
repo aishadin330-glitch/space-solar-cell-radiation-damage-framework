@@ -1,0 +1,14 @@
+# Limitations and open points
+
+1. **Missing data (hard limit):** planar fluence `.mlo/.mlr` for 5 and 25 um (25 um has only a macro; 5 um nothing) and non-empty native planar files for 50 um (the saved ones are 0 bytes; the content exists only as pasted text); dose `.mlr` for 25 and 5 um; native 100 um files (only pasted text exists); screenshots for 25, 5, 100 um; the SPENVIS source file `spenvis_gps.g4mac`.
+2. **50 um planar and all 100 um data are pasted text, not native files**: parsed programmatically (`provenance/`), possible transcription loss cannot be excluded.
+3. **Cut configuration:** 100 um dose/omni runs use `region_01` = 10 nm / 10 Angstrom; 5/25/50 um runs and the 50 and 100 um planar runs use 1 um. The effective cut in the layers is unknown (only world-default energy cuts are printed). Dose sensitivity to this is untested.
+4. **Boundary numbering** (boundary 4 = perovskite entrance) is unverified; a boundary-5 run would settle it (<= 0.8 % effect on damage, earlier estimate).
+5. **Statistical errors** are assumed to be 1-sigma standard errors of the mean; bins are treated as independent (spectral and DDD errors); run-to-run independence (seeds) is not recorded. Systematic uncertainties (physics list, cross sections, stopping-power tables, material definitions e.g. FTO_Approx = SnO2, source spectrum) are **not** quantified.
+6. **CSDA model limits:** straight-ahead primaries, no secondaries, no nuclear reactions, local deposition, normal incidence; Bethe fallback for perovskite/MoS2/FTO (unreliable < 0.3 MeV). The model was not calibrated to MULASSIS here.
+7. **Planar fluence counts crossings**, not unique protons; planar (forward 0-90) and omnidirectional fluences are different quantities and were never mixed.
+8. **Spectral comparison** only for 50 and 100 um (two pasted runs); region assignment by bin centre; the MULASSIS spectrum includes secondaries and scattered protons, the CSDA one does not, so part of the difference is physical, not an error of either.
+9. **DDD** uses existing SR-NIEL tables (Coulomb + available hadronic term covers only C, N, S); threshold energies are literature/assumption (SRIM- or AIMD-based, partly transferred); no degradation or defect-yield data were added.
+10. **Minimum thickness unresolved:** no justified criterion; the 0.84 power fraction is illustrative; dose limits in this report are hypothetical; no mass constraint exists; discrete tested thicknesses (5/25/50/100 um) are not a continuous optimum; no MULASSIS interpolation was made.
+11. **User-supplied preliminary MULASSIS fluences:** the 50 um value (2.501e9) matches the pasted text; the 5 um (5.821e9) and 25 um (3.333e9) values have no source file and were not used.
+12. Time stamps of file system vs SPENVIS differ by 5 h (clock/time zone); this was inferred from the dose runs, not recorded.

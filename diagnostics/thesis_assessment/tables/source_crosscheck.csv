@@ -1,0 +1,75 @@
+quantity,thickness_um,value_in_benchmark_table,value_recomputed_here,rel_diff,tolerance,passed,recomputed_from
+MULASSIS boundary-1 forward planar fluence,5,8528894094.0,8528894094.0,0.0,1e-09,True,native planar MLO
+MULASSIS boundary-4 forward planar fluence,5,5821309364.0,5821309364.0,0.0,1e-09,True,native planar MLO
+MULASSIS dose coverglass,5,254.0955,254.0955,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose Au,5,57.42365,57.42365,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose graphene,5,228.06240000000003,228.06240000000003,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose perovskite,5,100.0819,100.0819,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose MoS2,5,120.3901,120.3901,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose FTO,5,105.24350000000001,105.24350000000001,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose substrate_glass,5,172.9894,172.9894,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS boundary-1 forward planar fluence,25,8528889264.0,8528889264.0,0.0,1e-09,True,native planar MLO
+MULASSIS boundary-4 forward planar fluence,25,3332913064.0,3332913064.0,0.0,1e-09,True,native planar MLO
+MULASSIS dose coverglass,25,134.8772,134.8772,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose Au,25,22.50994,22.50994,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose graphene,25,81.25374,81.25374,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose perovskite,25,37.85787,37.85787,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose MoS2,25,45.821999999999996,45.821999999999996,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose FTO,25,40.63859,40.63859,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose substrate_glass,25,65.80967,65.80967,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS boundary-1 forward planar fluence,50,8528844506.0,8528844506.0,0.0,1e-09,True,native planar MLO
+MULASSIS boundary-4 forward planar fluence,50,2500941151.0,2500941151.0,0.0,1e-09,True,native planar MLO
+MULASSIS dose coverglass,50,93.89911000000001,93.89911000000001,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose Au,50,14.83769,14.83769,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose graphene,50,51.84354999999999,51.84354999999999,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose perovskite,50,24.59494,24.59494,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose MoS2,50,29.83354,29.83354,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose FTO,50,26.55792,26.55792,0.0,1e-09,True,native dose MLO (rad x 0.01)
+MULASSIS dose substrate_glass,50,42.86615,42.86615,0.0,1e-09,True,native dose MLO (rad x 0.01)
+original CSDA boundary-4 fluence,5,5936120534.031701,5936120534.031701,0.0,1e-09,True,fresh run of src/transport.csda (baseline)
+alternative CSDA boundary-4 fluence,5,5936120534.031701,5936120534.031701,0.0,1e-09,True,fresh run (alternative; must equal the original)
+original CSDA perovskite dose,5,68.77501123264392,68.77501123264392,0.0,1e-09,True,fresh run
+alternative CSDA perovskite dose,5,96.34063289163056,96.34063289163056,0.0,1e-09,True,fresh run
+alternative CSDA dose coverglass,5,250.75678276242894,250.75678276242894,0.0,1e-09,True,fresh run
+alternative CSDA dose Au,5,53.21356161544218,53.21356161544218,0.0,1e-09,True,fresh run
+alternative CSDA dose graphene,5,228.43113969215597,228.43113969215597,0.0,1e-09,True,fresh run
+alternative CSDA dose perovskite,5,96.34063289163056,96.34063289163056,0.0,1e-09,True,fresh run
+alternative CSDA dose MoS2,5,114.68880224616989,114.68880224616989,0.0,1e-09,True,fresh run
+alternative CSDA dose FTO,5,101.64366215837434,101.64366215837434,0.0,1e-09,True,fresh run
+alternative CSDA dose substrate_glass,5,164.26110676142665,164.26110676142665,0.0,1e-09,True,fresh run
+original CSDA boundary-4 fluence,25,3390017764.0038557,3390017764.0038557,0.0,1e-09,True,fresh run of src/transport.csda (baseline)
+alternative CSDA boundary-4 fluence,25,3390017764.0038557,3390017764.0038557,0.0,1e-09,True,fresh run (alternative; must equal the original)
+original CSDA perovskite dose,25,32.51436342547536,32.51436342547536,0.0,1e-09,True,fresh run
+alternative CSDA perovskite dose,25,37.29769831244074,37.29769831244074,0.0,1e-09,True,fresh run
+alternative CSDA dose coverglass,25,132.91645145874395,132.91645145874395,0.0,1e-09,True,fresh run
+alternative CSDA dose Au,25,22.60431584667268,22.60431584667268,0.0,1e-09,True,fresh run
+alternative CSDA dose graphene,25,82.1209885590385,82.1209885590385,0.0,1e-09,True,fresh run
+alternative CSDA dose perovskite,25,37.29769831244074,37.29769831244074,0.0,1e-09,True,fresh run
+alternative CSDA dose MoS2,25,44.72250811783643,44.72250811783643,0.0,1e-09,True,fresh run
+alternative CSDA dose FTO,25,40.563993131605294,40.563993131605294,0.0,1e-09,True,fresh run
+alternative CSDA dose substrate_glass,25,64.726248592321,64.726248592321,0.0,1e-09,True,fresh run
+original CSDA boundary-4 fluence,50,2553657627.3363705,2553657627.3363705,0.0,1e-09,True,fresh run of src/transport.csda (baseline)
+alternative CSDA boundary-4 fluence,50,2553657627.3363705,2553657627.3363705,0.0,1e-09,True,fresh run (alternative; must equal the original)
+original CSDA perovskite dose,50,22.059963879293186,22.059963879293186,0.0,1e-09,True,fresh run
+alternative CSDA perovskite dose,50,24.542635193590762,24.542635193590762,0.0,1e-09,True,fresh run
+alternative CSDA dose coverglass,50,92.59720559530173,92.59720559530173,0.0,1e-09,True,fresh run
+alternative CSDA dose Au,50,15.201284625540637,15.201284625540637,0.0,1e-09,True,fresh run
+alternative CSDA dose graphene,50,53.0204270834163,53.0204270834163,0.0,1e-09,True,fresh run
+alternative CSDA dose perovskite,50,24.542635193590762,24.542635193590762,0.0,1e-09,True,fresh run
+alternative CSDA dose MoS2,50,29.4364326867201,29.4364326867201,0.0,1e-09,True,fresh run
+alternative CSDA dose FTO,50,26.856937857973453,26.856937857973453,0.0,1e-09,True,fresh run
+alternative CSDA dose substrate_glass,50,42.698413504778216,42.698413504778216,0.0,1e-09,True,fresh run
+original CSDA boundary-4 fluence,100,1735666759.466722,1735666759.466722,0.0,1e-09,True,fresh run of src/transport.csda (baseline)
+alternative CSDA boundary-4 fluence,100,1735666759.466722,1735666759.466722,0.0,1e-09,True,fresh run (alternative; must equal the original)
+original CSDA perovskite dose,100,12.152217407655522,12.152217407655522,0.0,1e-09,True,fresh run
+alternative CSDA perovskite dose,100,12.664094506894301,12.664094506894301,0.0,1e-09,True,fresh run
+alternative CSDA dose coverglass,100,61.44386277729644,61.44386277729644,0.0,1e-09,True,fresh run
+alternative CSDA dose Au,100,8.243098643148693,8.243098643148693,0.0,1e-09,True,fresh run
+alternative CSDA dose graphene,100,26.19611036028694,26.19611036028694,0.0,1e-09,True,fresh run
+alternative CSDA dose perovskite,100,12.664094506894301,12.664094506894301,0.0,1e-09,True,fresh run
+alternative CSDA dose MoS2,100,15.131530446844511,15.131530446844511,0.0,1e-09,True,fresh run
+alternative CSDA dose FTO,100,13.909928515535993,13.909928515535993,0.0,1e-09,True,fresh run
+alternative CSDA dose substrate_glass,100,21.71071295955196,21.71071295955196,0.0,1e-09,True,fresh run
+MULASSIS boundary-4 per-bin spectrum (sum of squared bins),5,7.908579717897604e+17,7.908579717897604e+17,0.0,1e-09,True,native planar MLO
+MULASSIS boundary-4 per-bin spectrum (sum of squared bins),25,2.8743057098964397e+17,2.8743057098964397e+17,0.0,1e-09,True,native planar MLO
+MULASSIS boundary-4 per-bin spectrum (sum of squared bins),50,1.5153949434608128e+17,1.5153949434608128e+17,0.0,1e-09,True,native planar MLO

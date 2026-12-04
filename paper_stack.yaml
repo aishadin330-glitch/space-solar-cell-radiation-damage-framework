@@ -1,0 +1,51 @@
+# Benchmark skeleton from Kareem & Thaban, J. Mater. Chem. A 2025 (DOI 10.1039/d5ta07026k); see data/paper/kareem_thaban_2025_inputs.md.
+# NOT YET A BENCHMARK: the NIEL and degradation files below are SYNTHETIC placeholders, the requirement and candidate
+# thicknesses are not set, and no matched MULASSIS exports exist. Do not read results from this config as findings.
+study:
+  name: "paper_stack_skeleton"
+  description: "2D-RP perovskite stack from the paper, ISS AP9 spectrum from the user's SPENVIS run; placeholders for NIEL/degradation"
+
+mission:
+  orbit_type: "ISS"            # SPENVIS project ISS_AP9AE9: TLE perigee 418.5 / apogee 444.2 km, 51.65 deg, 365 days (paper used AP8, 417/422 km)
+  duration_years: 1
+  spectra:
+    - particle: proton
+      type: integral
+      file: data/spenvis/protons_integral.dat
+      energy_col: 0
+      value_col: 2
+
+cell:
+  technology: "2D-RP perovskite (ThMA)2(MA)2Pb3I10, MoS2 ETL, graphene HTL"
+  active_layer: perovskite
+  layers:                          # front (proton-facing) first. Order follows the paper: protons enter from the Au side, cover glass in front.
+    - {name: coverglass, material: SiO2, thickness_um: 100, density_g_cm3: 2.2}   # variable under study; paper cases: 5 and 100 um
+    - {name: Au, material: Au, thickness_um: 0.08, density_g_cm3: 19.3}
+    - {name: graphene, material: graphene, thickness_um: 0.025, density_g_cm3: 2.25}
+    - {name: perovskite, material: ThMA2MA2Pb3I10, thickness_um: 0.6, density_g_cm3: 1.85}
+    - {name: MoS2, material: MoS2, thickness_um: 0.03, density_g_cm3: 4.78}
+    - {name: FTO, material: FTO, thickness_um: 0.4, density_g_cm3: 3.38}
+    - {name: substrate_glass, material: SiO2, thickness_um: 0.3, density_g_cm3: 2.2}
+
+spectrum:
+  energy_min_MeV: 0.01   # DECISION (user): keep; protons arriving below this are reported, not counted, until real low-energy NIEL exists
+  energy_max_MeV: 1000
+  bins_per_decade: 20
+  rebin_tolerance: 0.01
+
+transport:
+  mode: csda                       # built-in stand-in; its stopping power is not trustworthy below ~1 MeV (see tests/test_damage.py xfail)
+  omni_to_planar_factor: 1.0       # UNRESOLVED physics decision: 1.0 = normal incidence at full fluence (conservative); 0.25 = one face
+  points_per_decade: 6400
+
+damage:
+  method: NRL_Dd
+  niel_files:
+    proton: data/demo/niel_proton_GaAs_SYNTHETIC.csv      # PLACEHOLDER: needs perovskite SR-NIEL table
+  degradation_file: data/demo/degradation_SYNTHETIC.csv   # PLACEHOLDER: needs a measured curve (or a declared simulation-based one)
+
+array:
+  bol_power_W: 313.3               # 23.03% x 1360.4 W/m2, per 1 m2 of cell (paper's AM0 simulation, not a measurement)
+
+run:
+  output_dir: results

@@ -1,0 +1,15 @@
+quantity,thickness_um,user_value,traceable_value,source,status,rel_diff_traceable_vs_user
+perovskite dose Gy,5,100.0819,100.0819,diagnostics/benchmark_v7/native_exports/t05/t005_dose_mlo.txt,MATCHES native dose .mlo (rad x 0.01),0.0
+"perovskite dose rad (value, error)",5,"(10008.19, 13.20519)","(10008.19, 13.20519)",diagnostics/benchmark_v7/native_exports/t05/t005_dose_mlo.txt,MATCHES native dose .mlo,
+CSDA forward fluence cm-2,5,5940000000.0,5936120534.031701,recomputed here (ppd 51200),agrees within 3-digit rounding,-0.0006531087488719223
+'preliminary MULASSIS' forward fluence cm-2,5,5821309000.0,5821309364.0,diagnostics/benchmark_v7/native_exports/t05/t005_planar_mlo.txt.txt,MATCHES selected planar MLO,6.25288916200617e-08
+perovskite dose Gy,25,37.85787,37.85787,diagnostics/benchmark_v7/native_exports/t025/t025_dose_mlo.txt,MATCHES native dose .mlo (rad x 0.01),0.0
+"perovskite dose rad (value, error)",25,"(3785.787, 7.809316)","(3785.787, 7.809316)",diagnostics/benchmark_v7/native_exports/t025/t025_dose_mlo.txt,MATCHES native dose .mlo,
+CSDA forward fluence cm-2,25,3390000000.0,3390017764.0038557,recomputed here (ppd 51200),agrees within 3-digit rounding,5.24011913149991e-06
+'preliminary MULASSIS' forward fluence cm-2,25,3332913000.0,3332913064.0,diagnostics/benchmark_v7/native_exports/t025/t025_planar_mlo.txt.txt,MATCHES selected planar MLO,1.9202421430719596e-08
+perovskite dose Gy,50,24.59494,24.59494,diagnostics/benchmark_v7/native_exports/t050/t050_dose_mlo.txt,MATCHES native dose .mlo (rad x 0.01),0.0
+"perovskite dose rad (value, error)",50,"(2459.494, 6.126591)","(2459.494, 6.126591)",diagnostics/benchmark_v7/native_exports/t050/t050_dose_mlo.txt,MATCHES native dose .mlo,
+CSDA forward fluence cm-2,50,2550000000.0,2553657627.3363705,recomputed here (ppd 51200),agrees within 3-digit rounding,0.0014343636613216582
+'preliminary MULASSIS' forward fluence cm-2,50,2500941000.0,2500941151.0,diagnostics/benchmark_v7/native_exports/t050/t050_planar_mlo.txt.txt,MATCHES selected planar MLO,6.037727406926763e-08
+"MULASSIS forward fluence cm-2 (existing evidence, not user-supplied)",100,retrieve from existing evidence,1705814533.9,diagnostics/benchmark_v7/validation_results/processed_data/provenance/pasted_100um_mulassis_text.txt,RETRIEVED from pasted session text (run 10:47:33); provisional,
+perovskite dose Gy (existing evidence),100,incompatible,12.825000000000001,diagnostics/benchmark_v7/validation_results/processed_data/provenance/pasted_100um_mulassis_text.txt report Thu Dec  3 10:57:37 2026,"INCOMPATIBLE (region_01 10 nm vs 1 um): shown, never used in the primary selection",

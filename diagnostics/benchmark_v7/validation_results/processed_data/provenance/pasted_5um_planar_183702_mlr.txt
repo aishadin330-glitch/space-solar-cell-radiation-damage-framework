@@ -1,0 +1,276 @@
+
+-------------------------------------------------------------
+MULTI-LAYER SHIELDING SIMULATION SOFTWARE (MULASSIS)
+-------------------------------------------------------------
+
+-------------------------------------------------------------
+Code Development Information
+-------------------------------------------------------------
+
+MULASSIS has been developed by    : Dr F Lei & Dr P Truscott, 
+                                    QinetiQ Ltd, UK
+  with the assistance of          : The Geant4 Collaboration
+MULASSIS development sponsored by : European Space Agency, 
+                                    Space Environments and
+                                    Effects Analysis Section
+
+MULASSIS version                  : tag ml-v01-26
+File creation date & time         : Thu Dec  3 18:37:02 2026
+
+
+
+-------------------------------------------------------------
+Material Definition:
+-------------------------------------------------------------
+
+There are 7 materials used:
+ Material:   Vacuum    density:  0.000 kg/m3   RadL: 204727512.315 pc   Nucl.Int.Length: 113427275.267 pc 
+                       Imean:  19.200 eV   temperature:   2.73 K  pressure:   0.00 atm
+
+   --->  Element: H (H)   Z =  1.0   N =   1.0   A =   1.01 g/mole
+         --->  Isotope:    H1   Z =  1   N =   1   A =   1.01 g/mole   abundance:  99.99 %
+         --->  Isotope:    H2   Z =  1   N =   2   A =   2.01 g/mole   abundance:   0.01 %
+          ElmMassFraction: 100.00 %  ElmAbundance 100.00 % 
+
+ Material: Silicon_dioxide    density:  2.200 g/cm3   RadL:  12.294 cm   Nucl.Int.Length:  43.571 cm 
+                       Imean: 125.663 eV 
+
+   --->  Element: Si (Si)   Z = 14.0   N =  28.1   A =  28.09 g/mole
+         --->  Isotope:  Si28   Z = 14   N =  28   A =  27.98 g/mole   abundance:  92.23 %
+         --->  Isotope:  Si29   Z = 14   N =  29   A =  28.98 g/mole   abundance:   4.68 %
+         --->  Isotope:  Si30   Z = 14   N =  30   A =  29.97 g/mole   abundance:   3.09 %
+          ElmMassFraction:  46.74 %  ElmAbundance  33.33 % 
+
+   --->  Element:  O ( O)   Z =  8.0   N =  16.0   A =  16.00 g/mole
+         --->  Isotope:   O16   Z =  8   N =  16   A =  15.99 g/mole   abundance:  99.76 %
+         --->  Isotope:   O17   Z =  8   N =  17   A =  17.00 g/mole   abundance:   0.04 %
+         --->  Isotope:   O18   Z =  8   N =  18   A =  18.00 g/mole   abundance:   0.20 %
+          ElmMassFraction:  53.26 %  ElmAbundance  66.67 % 
+
+ Material:     Gold    density: 19.300 g/cm3   RadL:   3.348 mm   Nucl.Int.Length:  10.551 cm 
+                       Imean: 790.000 eV 
+
+   --->  Element: Au (Au)   Z = 79.0   N = 197.0   A = 196.97 g/mole
+         --->  Isotope: Au197   Z = 79   N = 197   A = 196.97 g/mole   abundance: 100.00 %
+          ElmMassFraction: 100.00 %  ElmAbundance 100.00 % 
+
+ Material: Graphene    density:  2.250 g/cm3   RadL:  18.976 cm   Nucl.Int.Length:  35.624 cm 
+                       Imean:  81.000 eV 
+
+   --->  Element:  C ( C)   Z =  6.0   N =  12.0   A =  12.01 g/mole
+         --->  Isotope:   C12   Z =  6   N =  12   A =  12.00 g/mole   abundance:  98.93 %
+         --->  Isotope:   C13   Z =  6   N =  13   A =  13.00 g/mole   abundance:   1.07 %
+          ElmMassFraction: 100.00 %  ElmAbundance 100.00 % 
+
+ Material: ThMA2MA2Pb3I10    density:  1.850 g/cm3   RadL:   4.613 cm   Nucl.Int.Length:  83.921 cm 
+                       Imean: 406.980 eV 
+
+   --->  Element:  C ( C)   Z =  6.0   N =  12.0   A =  12.01 g/mole
+         --->  Isotope:   C12   Z =  6   N =  12   A =  12.00 g/mole   abundance:  98.93 %
+         --->  Isotope:   C13   Z =  6   N =  13   A =  13.00 g/mole   abundance:   1.07 %
+          ElmMassFraction:   6.60 %  ElmAbundance  20.34 % 
+
+   --->  Element:  H ( H)   Z =  1.0   N =   1.0   A =   1.01 g/mole
+         --->  Isotope:    H1   Z =  1   N =   1   A =   1.01 g/mole   abundance:  99.99 %
+         --->  Isotope:    H2   Z =  1   N =   2   A =   2.01 g/mole   abundance:   0.01 %
+          ElmMassFraction:   1.29 %  ElmAbundance  47.46 % 
+
+   --->  Element:  N ( N)   Z =  7.0   N =  14.0   A =  14.01 g/mole
+         --->  Isotope:   N14   Z =  7   N =  14   A =  14.00 g/mole   abundance:  99.63 %
+         --->  Isotope:   N15   Z =  7   N =  15   A =  15.00 g/mole   abundance:   0.37 %
+          ElmMassFraction:   2.57 %  ElmAbundance   6.78 % 
+
+   --->  Element:  S ( S)   Z = 16.0   N =  32.1   A =  32.07 g/mole
+         --->  Isotope:   S32   Z = 16   N =  32   A =  31.97 g/mole   abundance:  94.93 %
+         --->  Isotope:   S33   Z = 16   N =  33   A =  32.97 g/mole   abundance:   0.76 %
+         --->  Isotope:   S34   Z = 16   N =  34   A =  33.97 g/mole   abundance:   4.29 %
+         --->  Isotope:   S36   Z = 16   N =  36   A =  35.97 g/mole   abundance:   0.02 %
+          ElmMassFraction:   2.94 %  ElmAbundance   3.39 % 
+
+   --->  Element: Pb (Pb)   Z = 82.0   N = 207.2   A = 207.20 g/mole
+         --->  Isotope: Pb204   Z = 82   N = 204   A = 203.97 g/mole   abundance:   1.40 %
+         --->  Isotope: Pb206   Z = 82   N = 206   A = 205.97 g/mole   abundance:  24.10 %
+         --->  Isotope: Pb207   Z = 82   N = 207   A = 206.98 g/mole   abundance:  22.10 %
+         --->  Isotope: Pb208   Z = 82   N = 208   A = 207.98 g/mole   abundance:  52.40 %
+          ElmMassFraction:  28.47 %  ElmAbundance   5.08 % 
+
+   --->  Element:  I ( I)   Z = 53.0   N = 126.9   A = 126.90 g/mole
+         --->  Isotope:  I127   Z = 53   N = 127   A = 126.90 g/mole   abundance: 100.00 %
+          ElmMassFraction:  58.13 %  ElmAbundance  16.95 % 
+
+ Material:     MoS2    density:  4.780 g/cm3   RadL:   2.561 cm   Nucl.Int.Length:  28.487 cm 
+                       Imean: 292.726 eV 
+
+   --->  Element: Mo (Mo)   Z = 42.0   N =  95.9   A =  95.94 g/mole
+         --->  Isotope:  Mo92   Z = 42   N =  92   A =  91.91 g/mole   abundance:  14.84 %
+         --->  Isotope:  Mo94   Z = 42   N =  94   A =  93.91 g/mole   abundance:   9.25 %
+         --->  Isotope:  Mo95   Z = 42   N =  95   A =  94.91 g/mole   abundance:  15.92 %
+         --->  Isotope:  Mo96   Z = 42   N =  96   A =  95.90 g/mole   abundance:  16.68 %
+         --->  Isotope:  Mo97   Z = 42   N =  97   A =  96.91 g/mole   abundance:   9.55 %
+         --->  Isotope:  Mo98   Z = 42   N =  98   A =  97.91 g/mole   abundance:  24.13 %
+         --->  Isotope: Mo100   Z = 42   N = 100   A =  99.91 g/mole   abundance:   9.63 %
+          ElmMassFraction:  59.94 %  ElmAbundance  33.33 % 
+
+   --->  Element:  S ( S)   Z = 16.0   N =  32.1   A =  32.07 g/mole
+         --->  Isotope:   S32   Z = 16   N =  32   A =  31.97 g/mole   abundance:  94.93 %
+         --->  Isotope:   S33   Z = 16   N =  33   A =  32.97 g/mole   abundance:   0.76 %
+         --->  Isotope:   S34   Z = 16   N =  34   A =  33.97 g/mole   abundance:   4.29 %
+         --->  Isotope:   S36   Z = 16   N =  36   A =  35.97 g/mole   abundance:   0.02 %
+          ElmMassFraction:  40.06 %  ElmAbundance  66.67 % 
+
+ Material: FTO_Approx    density:  3.380 g/cm3   RadL:   3.097 cm   Nucl.Int.Length:  42.346 cm 
+                       Imean: 328.193 eV 
+
+   --->  Element: Sn (Sn)   Z = 50.0   N = 118.7   A = 118.71 g/mole
+         --->  Isotope: Sn112   Z = 50   N = 112   A = 111.90 g/mole   abundance:   0.97 %
+         --->  Isotope: Sn114   Z = 50   N = 114   A = 113.90 g/mole   abundance:   0.66 %
+         --->  Isotope: Sn115   Z = 50   N = 115   A = 114.90 g/mole   abundance:   0.34 %
+         --->  Isotope: Sn116   Z = 50   N = 116   A = 115.90 g/mole   abundance:  14.54 %
+         --->  Isotope: Sn117   Z = 50   N = 117   A = 116.90 g/mole   abundance:   7.68 %
+         --->  Isotope: Sn118   Z = 50   N = 118   A = 117.90 g/mole   abundance:  24.22 %
+         --->  Isotope: Sn119   Z = 50   N = 119   A = 118.90 g/mole   abundance:   8.59 %
+         --->  Isotope: Sn120   Z = 50   N = 120   A = 119.90 g/mole   abundance:  32.58 %
+         --->  Isotope: Sn122   Z = 50   N = 122   A = 121.90 g/mole   abundance:   4.63 %
+         --->  Isotope: Sn124   Z = 50   N = 124   A = 123.91 g/mole   abundance:   5.79 %
+          ElmMassFraction:  78.77 %  ElmAbundance  33.33 % 
+
+   --->  Element:  O ( O)   Z =  8.0   N =  16.0   A =  16.00 g/mole
+         --->  Isotope:   O16   Z =  8   N =  16   A =  15.99 g/mole   abundance:  99.76 %
+         --->  Isotope:   O17   Z =  8   N =  17   A =  17.00 g/mole   abundance:   0.04 %
+         --->  Isotope:   O18   Z =  8   N =  18   A =  18.00 g/mole   abundance:   0.20 %
+          ElmMassFraction:  21.23 %  ElmAbundance  66.67 % 
+
+
+-------------------------------------------------------------
+Geometry Definition:
+-------------------------------------------------------------
+
+There are 8 physical volumes used (including the world volume which is PhysVol #1).
+
+PhyVol#  PhyVol Name     Start      Thickness  Material
+      2  Layer-1         -3.2175 um 5 um       Silicon_dioxide
+      3  Layer-2         1.7825 um  80 nm      Gold           
+      4  Layer-3         1.8625 um  25 nm      Graphene       
+      5  Layer-4         1.8875 um  600 nm     ThMA2MA2Pb3I10 
+      6  Layer-5         2.4875 um  30 nm      MoS2           
+      7  Layer-6         2.5175 um  400 nm     FTO_Approx     
+      8  Layer-7         2.9175 um  300 nm     Silicon_dioxide
+
+-------------------------------------------------------------
+Physics Definition:
+-------------------------------------------------------------
+Simulation scenario : QBBC
+Applied default cuts: 10 nm 
+Production Cuts By Region:
+ Region: DefaultRegionForTheWorld
+  GammaCutLength    : 100 um 
+  ElectronCutLength    : 100 um 
+  PositronCutLength    : 100 um 
+  Cuts in Energy    : 
+    in Vacuum: 
+        gamma 990 eV     e- 990 eV     e+ 990 eV     p  10 keV
+    in Silicon_dioxide: 
+        gamma 1.93858 keV    e- 120.07 keV    e+ 119.266 keV    p  10 keV
+    in Gold: 
+        gamma 40.1532 keV    e- 349.521 keV    e+ 333.46 keV    p  10 keV
+    in Graphene: 
+        gamma 1.39469 keV    e- 127.556 keV    e+ 125.853 keV    p  10 keV
+    in ThMA2MA2Pb3I10: 
+        gamma 5.75809 keV    e- 88.1421 keV    e+ 86.9654 keV    p  10 keV
+    in MoS2: 
+        gamma 5.995 keV    e- 170.292 keV    e+ 165.776 keV    p  10 keV
+    in FTO_Approx: 
+        gamma 6.24166 keV    e- 131.031 keV    e+ 128.416 keV    p  10 keV
+ Region: DefaultRegionForParallelWorld
+  GammaCutLength    : 100 um 
+  ElectronCutLength    : 100 um 
+  PositronCutLength    : 100 um 
+  Cuts in Energy    : 
+ Region: region_01
+  GammaCutLength    : 1 um 
+  ElectronCutLength    : 1 um 
+  PositronCutLength    : 1 um 
+  Cuts in Energy    : 
+ Region: layer region_01 1
+  GammaCutLength    : 10 nm 
+  ElectronCutLength    : 10 nm 
+  PositronCutLength    : 10 nm 
+  Cuts in Energy    : 
+ Region: layer region_01 2
+  GammaCutLength    : 10 nm 
+  ElectronCutLength    : 10 nm 
+  PositronCutLength    : 10 nm 
+  Cuts in Energy    : 
+ Region: layer region_01 3
+  GammaCutLength    : 10 nm 
+  ElectronCutLength    : 10 nm 
+  PositronCutLength    : 10 nm 
+  Cuts in Energy    : 
+ Region: layer region_01 4
+  GammaCutLength    : 10 nm 
+  ElectronCutLength    : 10 nm 
+  PositronCutLength    : 10 nm 
+  Cuts in Energy    : 
+ Region: layer region_01 5
+  GammaCutLength    : 10 nm 
+  ElectronCutLength    : 10 nm 
+  PositronCutLength    : 10 nm 
+  Cuts in Energy    : 
+ Region: layer region_01 6
+  GammaCutLength    : 10 nm 
+  ElectronCutLength    : 10 nm 
+  PositronCutLength    : 10 nm 
+  Cuts in Energy    : 
+ Region: layer region_01 7
+  GammaCutLength    : 10 nm 
+  ElectronCutLength    : 10 nm 
+  PositronCutLength    : 10 nm 
+  Cuts in Energy    : 
+
+-------------------------------------------------------------
+Incident Particle Definition:
+-------------------------------------------------------------
+
+The incident particle type:       proton
+The incident position is:         (0.0000,0.0000,-0.0032) mm
+The number of particles fired is: 1.00e+06
+The incident particle fluence:    8.5289e+09 particles/cm2
+
+-------------------------------------------------------------
+Fluence Analysis:
+-------------------------------------------------------------
+ Outputed in the .csv file 
+
+-------------------------------------------------------------
+Non-Ionising Dose (NID) Analysis:
+-------------------------------------------------------------
+
+No Non-Ionising Dose output was requested
+
+-------------------------------------------------------------
+PHS Analysis:
+-------------------------------------------------------------
+ Outputed in the .csv file 
+
+-------------------------------------------------------------
+Dose Analysis:
+-------------------------------------------------------------
+
+No dose analysis output was requested
+
+
+-------------------------------------------------------------
+Dose Equivalent Analysis:
+-------------------------------------------------------------
+
+No dose equivalent analysis output was requested
+
+
+-------------------------------------------------------------
+Solar Cell Analysis (MC-SCREAM):
+-------------------------------------------------------------
+
+No Solar Cell output was requested
+
+-------------------------------------------------------------
+Simulation time: 49.220 seconds.

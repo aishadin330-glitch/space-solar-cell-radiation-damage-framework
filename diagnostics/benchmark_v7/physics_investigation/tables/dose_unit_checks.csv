@@ -1,0 +1,5 @@
+check,computed,expected,note,rel_diff
+1 MeV/cm2 absorbed in 1 g/cm2 -> Gy,1.602176634e-10,1.602176634e-10,J/MeV x 1e3 g/kg: 1 MeV/g = 1.602e-10 Gy,0.0
+perovskite areal density (g/cm2),0.00011100000000000001,0.00011100000000000001,"rho x t, 0.6 um = 6e-5 cm",0.0
+1 rad = 0.01 Gy (MULASSIS dose in rad),0.01,0.01,dose_Gy = dose_rad x 0.01 (mulassis_native.RAD_TO_GY),0.0
+thin-layer limit: dose per (p/cm2) at 10 MeV = S x 1.602e-10 Gy,3.986440439497657e-09,3.986018552217827e-09,"layer 0.6 um: energy loss ~0.2 % of E, so exit-energy and S agree to ~0.1 %",0.00010584177527106498

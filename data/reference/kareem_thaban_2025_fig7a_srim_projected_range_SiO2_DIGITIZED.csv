@@ -1,0 +1,12 @@
+# SRIM projected range of protons in glass (density 2.2 g/cm3), read by eye from Fig. 7a of Kareem & Thaban,
+# J. Mater. Chem. A 2025, DOI 10.1039/d5ta07026k (zoomed render, 26.4 px/um vertical, 672 px/MeV horizontal).
+# DIGITIZED FROM A FIGURE: uncertainty about +-0.3 um. Points below 0.4 MeV were too crowded to read and are omitted.
+# Not a substitute for NIST PSTAR (not obtained): replace when the PSTAR SiO2 table is available.
+energy_MeV,range_um,uncertainty_um
+0.4,5.4,0.3
+0.5,7.4,0.3
+0.6,9.5,0.3
+0.7,11.8,0.3
+0.8,14.4,0.3
+0.9,17.1,0.3
+1.0,20.1,0.3

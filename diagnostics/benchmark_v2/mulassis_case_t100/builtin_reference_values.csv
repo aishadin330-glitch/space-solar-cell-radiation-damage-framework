@@ -1,0 +1,12 @@
+quantity,builtin
+"incident proton fluence (planar-scaled), cm-2",8528879228.320243
+"shielded fluence at active-layer entrance, cm-2",1706687399.1317449
+"Dd, MeV/g (placeholder NIEL!)",4191294528.6148286
+"EOL power, W per m2 (placeholder degradation!)",276.44843503992695
+"TID coverglass, Gy",62.58582541975858
+"TID Au, Gy",7.220489704786873
+"TID graphene, Gy",25.134465274082537
+"TID perovskite, Gy",11.748688661801754
+"TID MoS2, Gy",14.8323235832744
+"TID FTO, Gy",13.331950361428245
+"TID substrate_glass, Gy",21.996801140885495

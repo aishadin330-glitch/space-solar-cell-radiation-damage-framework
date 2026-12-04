@@ -1,0 +1,3 @@
+quantity,builtin
+built-in reference values,"UNAVAILABLE: Au: the Bethe fallback gives non-positive stopping power at 0.3 MeV (-36.6 MeV cm2/g, ln argument < 1). Register a tabulated stopping power in materials._TABULATED."
+"incident proton fluence (planar-scaled), cm-2",8528879228.320243

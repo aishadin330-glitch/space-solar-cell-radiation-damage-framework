@@ -1,0 +1,5 @@
+fact_re_read_from_Geant4_v10.1.3_source,confirmed,file,accessed
+QBBC registers G4EmStandardPhysics,True,source/physics_lists/lists/src/QBBC.cc,2026-12-04
+G4EmStandardPhysics (default EM) contains no G4NuclearStopping,True,source/physics_lists/constructors/electromagnetic/src/G4EmStandardPhysics.cc,2026-12-04
+G4EmStandardPhysics_option4 does contain G4NuclearStopping,True,..._option4.cc,2026-12-04
+"G4hIonisation: G4BraggModel below eth = 2 MeV, G4BetheBlochModel above",True,source/processes/electromagnetic/standard/src/G4hIonisation.cc,2026-12-04

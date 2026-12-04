@@ -1,0 +1,381 @@
+candidate_set,model,probe,limit,rule_model,table_model,rule_MULASSIS,table_MULASSIS,consistent
+"primary {5, 10, 25, 50, 75} um",original CSDA,below,68.7750112326439,10.0,10.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,at,68.77501123264392,5.0,5.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,above,68.77501123264393,5.0,5.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,below,52.254318608999995,25.0,25.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,at,52.254318609,10.0,10.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,above,52.25431860900001,10.0,10.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,below,32.51436342547535,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,at,32.51436342547536,25.0,25.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,above,32.514363425475366,25.0,25.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,below,22.059963879293182,75.0,75.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,at,22.059963879293186,50.0,50.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,above,22.05996387929319,50.0,50.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,at,15.6410085842,75.0,75.0,,,True
+"primary {5, 10, 25, 50, 75} um",original CSDA,above,15.641008584200002,75.0,75.0,,,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,below,96.34063289163055,10.0,10.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,at,96.34063289163056,5.0,5.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,above,96.34063289163058,5.0,5.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,below,66.83247502569999,25.0,25.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,at,66.8324750257,10.0,10.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,above,66.83247502570002,10.0,10.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,below,37.29769831244073,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,at,37.29769831244074,25.0,25.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,above,37.297698312440744,25.0,25.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,below,24.54263519359076,75.0,75.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,at,24.542635193590762,50.0,50.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,above,24.542635193590765,50.0,50.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,at,16.8110477952,75.0,75.0,,,True
+"primary {5, 10, 25, 50, 75} um",alternative CSDA,above,16.811047795200004,75.0,75.0,,,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,below,89.98863115851847,10.0,10.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,at,89.98863115851849,5.0,5.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,above,89.9886311585185,5.0,5.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,below,62.650893627442215,25.0,25.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,at,62.65089362744222,10.0,10.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,above,62.65089362744223,10.0,10.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,below,35.156960446645634,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,at,35.15696044664564,25.0,25.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,above,35.15696044664565,25.0,25.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,below,23.169227574375213,75.0,75.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,at,23.169227574375217,50.0,50.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,above,23.16922757437522,50.0,50.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,at,15.904455972427504,75.0,75.0,,,True
+"primary {5, 10, 25, 50, 75} um",alt envelope low,above,15.904455972427506,75.0,75.0,,,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,below,102.66732416988069,10.0,10.0,5.0,5.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,at,102.6673241698807,5.0,5.0,5.0,5.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,above,102.66732416988071,5.0,5.0,5.0,5.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,below,71.00248517647223,25.0,25.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,at,71.00248517647225,10.0,10.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,above,71.00248517647226,10.0,10.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,below,39.43480549549882,50.0,50.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,at,39.43480549549883,25.0,25.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,above,39.434805495498836,25.0,25.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,below,25.914558904933955,75.0,75.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,at,25.91455890493396,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,above,25.914558904933962,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,below,17.716858933547222,,,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,at,17.716858933547226,75.0,75.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alt envelope high,above,17.71685893354723,75.0,75.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",below,98.03830722839615,10.0,10.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",at,98.03830722839616,5.0,5.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",above,98.03830722839618,5.0,5.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",below,67.93813738471162,25.0,25.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",at,67.93813738471164,10.0,10.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",above,67.93813738471165,10.0,10.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",below,37.85060518782437,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",at,37.85060518782438,25.0,25.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",above,37.850605187824385,25.0,25.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",below,24.892038585919316,75.0,75.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",at,24.89203858591932,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",above,24.892038585919323,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",below,17.031847617547307,,,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",at,17.03184761754731,75.0,75.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um","alt ICRU49 I,S variant",above,17.031847617547314,75.0,75.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,below,97.70019021143162,10.0,10.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,at,97.70019021143163,5.0,5.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,above,97.70019021143165,5.0,5.0,10.0,10.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,below,67.79962004041819,25.0,25.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,at,67.7996200404182,10.0,10.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,above,67.79962004041822,10.0,10.0,25.0,25.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,below,37.84500840969057,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,at,37.84500840969058,25.0,25.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,above,37.845008409690585,25.0,25.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,below,24.899198167742806,75.0,75.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,at,24.89919816774281,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,above,24.899198167742814,50.0,50.0,50.0,50.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,below,17.045770618175283,,,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,at,17.045770618175286,75.0,75.0,75.0,75.0,True
+"primary {5, 10, 25, 50, 75} um",alt ICRU49 elemental variant,above,17.04577061817529,75.0,75.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,below,68.7750112326439,10.0,10.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,at,68.77501123264392,5.0,5.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,above,68.77501123264393,5.0,5.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,below,52.254318608999995,25.0,25.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,at,52.254318609,10.0,10.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,above,52.25431860900001,10.0,10.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,below,32.51436342547535,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,at,32.51436342547536,25.0,25.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,above,32.514363425475366,25.0,25.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,below,22.059963879293182,75.0,75.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,at,22.059963879293186,50.0,50.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,above,22.05996387929319,50.0,50.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,below,15.641008584199998,100.0,100.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,at,15.6410085842,75.0,75.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,above,15.641008584200002,75.0,75.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,at,12.152217407655522,100.0,100.0,,,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",original CSDA,above,12.152217407655524,100.0,100.0,,,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,below,96.34063289163055,10.0,10.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,at,96.34063289163056,5.0,5.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,above,96.34063289163058,5.0,5.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,below,66.83247502569999,25.0,25.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,at,66.8324750257,10.0,10.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,above,66.83247502570002,10.0,10.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,below,37.29769831244073,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,at,37.29769831244074,25.0,25.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,above,37.297698312440744,25.0,25.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,below,24.54263519359076,75.0,75.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,at,24.542635193590762,50.0,50.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,above,24.542635193590765,50.0,50.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,below,16.811047795199997,100.0,100.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,at,16.8110477952,75.0,75.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,above,16.811047795200004,75.0,75.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,at,12.664094506894301,100.0,100.0,,,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alternative CSDA,above,12.664094506894303,100.0,100.0,,,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,below,89.98863115851847,10.0,10.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,at,89.98863115851849,5.0,5.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,above,89.9886311585185,5.0,5.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,below,62.650893627442215,25.0,25.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,at,62.65089362744222,10.0,10.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,above,62.65089362744223,10.0,10.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,below,35.156960446645634,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,at,35.15696044664564,25.0,25.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,above,35.15696044664565,25.0,25.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,below,23.169227574375213,75.0,75.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,at,23.169227574375217,50.0,50.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,above,23.16922757437522,50.0,50.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,below,15.904455972427503,100.0,100.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,at,15.904455972427504,75.0,75.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,above,15.904455972427506,75.0,75.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,at,12.003990940981462,100.0,100.0,,,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope low,above,12.003990940981463,100.0,100.0,,,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,below,102.66732416988069,10.0,10.0,5.0,5.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,at,102.6673241698807,5.0,5.0,5.0,5.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,above,102.66732416988071,5.0,5.0,5.0,5.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,below,71.00248517647223,25.0,25.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,at,71.00248517647225,10.0,10.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,above,71.00248517647226,10.0,10.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,below,39.43480549549882,50.0,50.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,at,39.43480549549883,25.0,25.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,above,39.434805495498836,25.0,25.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,below,25.914558904933955,75.0,75.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,at,25.91455890493396,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,above,25.914558904933962,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,below,17.716858933547222,100.0,100.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,at,17.716858933547226,75.0,75.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,above,17.71685893354723,75.0,75.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,below,13.323783582212718,,,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,at,13.32378358221272,100.0,100.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt envelope high,above,13.323783582212721,100.0,100.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",below,98.03830722839615,10.0,10.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",at,98.03830722839616,5.0,5.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",above,98.03830722839618,5.0,5.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",below,67.93813738471162,25.0,25.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",at,67.93813738471164,10.0,10.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",above,67.93813738471165,10.0,10.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",below,37.85060518782437,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",at,37.85060518782438,25.0,25.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",above,37.850605187824385,25.0,25.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",below,24.892038585919316,75.0,75.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",at,24.89203858591932,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",above,24.892038585919323,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",below,17.031847617547307,100.0,100.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",at,17.03184761754731,75.0,75.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",above,17.031847617547314,75.0,75.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",at,12.817534899818,100.0,100.0,,,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",above,12.817534899818002,100.0,100.0,,,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,below,97.70019021143162,10.0,10.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,at,97.70019021143163,5.0,5.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,above,97.70019021143165,5.0,5.0,10.0,10.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,below,67.79962004041819,25.0,25.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,at,67.7996200404182,10.0,10.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,above,67.79962004041822,10.0,10.0,25.0,25.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,below,37.84500840969057,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,at,37.84500840969058,25.0,25.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,above,37.845008409690585,25.0,25.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,below,24.899198167742806,75.0,75.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,at,24.89919816774281,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,above,24.899198167742814,50.0,50.0,50.0,50.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,below,17.045770618175283,100.0,100.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,at,17.045770618175286,75.0,75.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,above,17.04577061817529,75.0,75.0,75.0,75.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,below,12.834440484123537,,,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,at,12.834440484123538,100.0,100.0,100.0,100.0,True
+"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,above,12.83444048412354,100.0,100.0,100.0,100.0,True
+"benchmark_v8 set {5, 25, 50} um",original CSDA,below,68.7750112326439,25.0,25.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",original CSDA,at,68.77501123264392,5.0,5.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",original CSDA,above,68.77501123264393,5.0,5.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",original CSDA,below,32.51436342547535,50.0,50.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",original CSDA,at,32.51436342547536,25.0,25.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",original CSDA,above,32.514363425475366,25.0,25.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",original CSDA,at,22.059963879293186,50.0,50.0,,,True
+"benchmark_v8 set {5, 25, 50} um",original CSDA,above,22.05996387929319,50.0,50.0,,,True
+"benchmark_v8 set {5, 25, 50} um",alternative CSDA,below,96.34063289163055,25.0,25.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alternative CSDA,at,96.34063289163056,5.0,5.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alternative CSDA,above,96.34063289163058,5.0,5.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alternative CSDA,below,37.29769831244073,50.0,50.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alternative CSDA,at,37.29769831244074,25.0,25.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alternative CSDA,above,37.297698312440744,25.0,25.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alternative CSDA,at,24.542635193590762,50.0,50.0,,,True
+"benchmark_v8 set {5, 25, 50} um",alternative CSDA,above,24.542635193590765,50.0,50.0,,,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope low,below,89.98863115851847,25.0,25.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope low,at,89.98863115851849,5.0,5.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope low,above,89.9886311585185,5.0,5.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope low,below,35.156960446645634,50.0,50.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope low,at,35.15696044664564,25.0,25.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope low,above,35.15696044664565,25.0,25.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope low,at,23.169227574375217,50.0,50.0,,,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope low,above,23.16922757437522,50.0,50.0,,,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope high,below,102.66732416988069,25.0,25.0,5.0,5.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope high,at,102.6673241698807,5.0,5.0,5.0,5.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope high,above,102.66732416988071,5.0,5.0,5.0,5.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope high,below,39.43480549549882,50.0,50.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope high,at,39.43480549549883,25.0,25.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope high,above,39.434805495498836,25.0,25.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope high,below,25.914558904933955,,,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope high,at,25.91455890493396,50.0,50.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt envelope high,above,25.914558904933962,50.0,50.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um","alt ICRU49 I,S variant",below,98.03830722839615,25.0,25.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um","alt ICRU49 I,S variant",at,98.03830722839616,5.0,5.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um","alt ICRU49 I,S variant",above,98.03830722839618,5.0,5.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um","alt ICRU49 I,S variant",below,37.85060518782437,50.0,50.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um","alt ICRU49 I,S variant",at,37.85060518782438,25.0,25.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um","alt ICRU49 I,S variant",above,37.850605187824385,25.0,25.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um","alt ICRU49 I,S variant",below,24.892038585919316,,,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um","alt ICRU49 I,S variant",at,24.89203858591932,50.0,50.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um","alt ICRU49 I,S variant",above,24.892038585919323,50.0,50.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt ICRU49 elemental variant,below,97.70019021143162,25.0,25.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alt ICRU49 elemental variant,at,97.70019021143163,5.0,5.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alt ICRU49 elemental variant,above,97.70019021143165,5.0,5.0,25.0,25.0,True
+"benchmark_v8 set {5, 25, 50} um",alt ICRU49 elemental variant,below,37.84500840969057,50.0,50.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt ICRU49 elemental variant,at,37.84500840969058,25.0,25.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt ICRU49 elemental variant,above,37.845008409690585,25.0,25.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt ICRU49 elemental variant,below,24.899198167742806,,,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt ICRU49 elemental variant,at,24.89919816774281,50.0,50.0,50.0,50.0,True
+"benchmark_v8 set {5, 25, 50} um",alt ICRU49 elemental variant,above,24.899198167742814,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um",original CSDA,below,68.7750112326439,10.0,10.0,10.0,10.0,True
+"{5, 10, 25, 50} um",original CSDA,at,68.77501123264392,5.0,5.0,10.0,10.0,True
+"{5, 10, 25, 50} um",original CSDA,above,68.77501123264393,5.0,5.0,10.0,10.0,True
+"{5, 10, 25, 50} um",original CSDA,below,52.254318608999995,25.0,25.0,25.0,25.0,True
+"{5, 10, 25, 50} um",original CSDA,at,52.254318609,10.0,10.0,25.0,25.0,True
+"{5, 10, 25, 50} um",original CSDA,above,52.25431860900001,10.0,10.0,25.0,25.0,True
+"{5, 10, 25, 50} um",original CSDA,below,32.51436342547535,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um",original CSDA,at,32.51436342547536,25.0,25.0,50.0,50.0,True
+"{5, 10, 25, 50} um",original CSDA,above,32.514363425475366,25.0,25.0,50.0,50.0,True
+"{5, 10, 25, 50} um",original CSDA,at,22.059963879293186,50.0,50.0,,,True
+"{5, 10, 25, 50} um",original CSDA,above,22.05996387929319,50.0,50.0,,,True
+"{5, 10, 25, 50} um",alternative CSDA,below,96.34063289163055,10.0,10.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alternative CSDA,at,96.34063289163056,5.0,5.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alternative CSDA,above,96.34063289163058,5.0,5.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alternative CSDA,below,66.83247502569999,25.0,25.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alternative CSDA,at,66.8324750257,10.0,10.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alternative CSDA,above,66.83247502570002,10.0,10.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alternative CSDA,below,37.29769831244073,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alternative CSDA,at,37.29769831244074,25.0,25.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alternative CSDA,above,37.297698312440744,25.0,25.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alternative CSDA,at,24.542635193590762,50.0,50.0,,,True
+"{5, 10, 25, 50} um",alternative CSDA,above,24.542635193590765,50.0,50.0,,,True
+"{5, 10, 25, 50} um",alt envelope low,below,89.98863115851847,10.0,10.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alt envelope low,at,89.98863115851849,5.0,5.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alt envelope low,above,89.9886311585185,5.0,5.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alt envelope low,below,62.650893627442215,25.0,25.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alt envelope low,at,62.65089362744222,10.0,10.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alt envelope low,above,62.65089362744223,10.0,10.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alt envelope low,below,35.156960446645634,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alt envelope low,at,35.15696044664564,25.0,25.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alt envelope low,above,35.15696044664565,25.0,25.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alt envelope low,at,23.169227574375217,50.0,50.0,,,True
+"{5, 10, 25, 50} um",alt envelope low,above,23.16922757437522,50.0,50.0,,,True
+"{5, 10, 25, 50} um",alt envelope high,below,102.66732416988069,10.0,10.0,5.0,5.0,True
+"{5, 10, 25, 50} um",alt envelope high,at,102.6673241698807,5.0,5.0,5.0,5.0,True
+"{5, 10, 25, 50} um",alt envelope high,above,102.66732416988071,5.0,5.0,5.0,5.0,True
+"{5, 10, 25, 50} um",alt envelope high,below,71.00248517647223,25.0,25.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alt envelope high,at,71.00248517647225,10.0,10.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alt envelope high,above,71.00248517647226,10.0,10.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alt envelope high,below,39.43480549549882,50.0,50.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alt envelope high,at,39.43480549549883,25.0,25.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alt envelope high,above,39.434805495498836,25.0,25.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alt envelope high,below,25.914558904933955,,,50.0,50.0,True
+"{5, 10, 25, 50} um",alt envelope high,at,25.91455890493396,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alt envelope high,above,25.914558904933962,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",below,98.03830722839615,10.0,10.0,10.0,10.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",at,98.03830722839616,5.0,5.0,10.0,10.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",above,98.03830722839618,5.0,5.0,10.0,10.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",below,67.93813738471162,25.0,25.0,25.0,25.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",at,67.93813738471164,10.0,10.0,25.0,25.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",above,67.93813738471165,10.0,10.0,25.0,25.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",below,37.85060518782437,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",at,37.85060518782438,25.0,25.0,50.0,50.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",above,37.850605187824385,25.0,25.0,50.0,50.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",below,24.892038585919316,,,50.0,50.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",at,24.89203858591932,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um","alt ICRU49 I,S variant",above,24.892038585919323,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,below,97.70019021143162,10.0,10.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,at,97.70019021143163,5.0,5.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,above,97.70019021143165,5.0,5.0,10.0,10.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,below,67.79962004041819,25.0,25.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,at,67.7996200404182,10.0,10.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,above,67.79962004041822,10.0,10.0,25.0,25.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,below,37.84500840969057,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,at,37.84500840969058,25.0,25.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,above,37.845008409690585,25.0,25.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,below,24.899198167742806,,,50.0,50.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,at,24.89919816774281,50.0,50.0,50.0,50.0,True
+"{5, 10, 25, 50} um",alt ICRU49 elemental variant,above,24.899198167742814,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um",original CSDA,below,68.7750112326439,25.0,25.0,25.0,25.0,True
+"{5, 25, 50, 75} um",original CSDA,at,68.77501123264392,5.0,5.0,25.0,25.0,True
+"{5, 25, 50, 75} um",original CSDA,above,68.77501123264393,5.0,5.0,25.0,25.0,True
+"{5, 25, 50, 75} um",original CSDA,below,32.51436342547535,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um",original CSDA,at,32.51436342547536,25.0,25.0,50.0,50.0,True
+"{5, 25, 50, 75} um",original CSDA,above,32.514363425475366,25.0,25.0,50.0,50.0,True
+"{5, 25, 50, 75} um",original CSDA,below,22.059963879293182,75.0,75.0,75.0,75.0,True
+"{5, 25, 50, 75} um",original CSDA,at,22.059963879293186,50.0,50.0,75.0,75.0,True
+"{5, 25, 50, 75} um",original CSDA,above,22.05996387929319,50.0,50.0,75.0,75.0,True
+"{5, 25, 50, 75} um",original CSDA,at,15.6410085842,75.0,75.0,,,True
+"{5, 25, 50, 75} um",original CSDA,above,15.641008584200002,75.0,75.0,,,True
+"{5, 25, 50, 75} um",alternative CSDA,below,96.34063289163055,25.0,25.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alternative CSDA,at,96.34063289163056,5.0,5.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alternative CSDA,above,96.34063289163058,5.0,5.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alternative CSDA,below,37.29769831244073,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alternative CSDA,at,37.29769831244074,25.0,25.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alternative CSDA,above,37.297698312440744,25.0,25.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alternative CSDA,below,24.54263519359076,75.0,75.0,75.0,75.0,True
+"{5, 25, 50, 75} um",alternative CSDA,at,24.542635193590762,50.0,50.0,75.0,75.0,True
+"{5, 25, 50, 75} um",alternative CSDA,above,24.542635193590765,50.0,50.0,75.0,75.0,True
+"{5, 25, 50, 75} um",alternative CSDA,at,16.8110477952,75.0,75.0,,,True
+"{5, 25, 50, 75} um",alternative CSDA,above,16.811047795200004,75.0,75.0,,,True
+"{5, 25, 50, 75} um",alt envelope low,below,89.98863115851847,25.0,25.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alt envelope low,at,89.98863115851849,5.0,5.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alt envelope low,above,89.9886311585185,5.0,5.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alt envelope low,below,35.156960446645634,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt envelope low,at,35.15696044664564,25.0,25.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt envelope low,above,35.15696044664565,25.0,25.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt envelope low,below,23.169227574375213,75.0,75.0,75.0,75.0,True
+"{5, 25, 50, 75} um",alt envelope low,at,23.169227574375217,50.0,50.0,75.0,75.0,True
+"{5, 25, 50, 75} um",alt envelope low,above,23.16922757437522,50.0,50.0,75.0,75.0,True
+"{5, 25, 50, 75} um",alt envelope low,at,15.904455972427504,75.0,75.0,,,True
+"{5, 25, 50, 75} um",alt envelope low,above,15.904455972427506,75.0,75.0,,,True
+"{5, 25, 50, 75} um",alt envelope high,below,102.66732416988069,25.0,25.0,5.0,5.0,True
+"{5, 25, 50, 75} um",alt envelope high,at,102.6673241698807,5.0,5.0,5.0,5.0,True
+"{5, 25, 50, 75} um",alt envelope high,above,102.66732416988071,5.0,5.0,5.0,5.0,True
+"{5, 25, 50, 75} um",alt envelope high,below,39.43480549549882,50.0,50.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alt envelope high,at,39.43480549549883,25.0,25.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alt envelope high,above,39.434805495498836,25.0,25.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alt envelope high,below,25.914558904933955,75.0,75.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt envelope high,at,25.91455890493396,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt envelope high,above,25.914558904933962,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt envelope high,below,17.716858933547222,,,75.0,75.0,True
+"{5, 25, 50, 75} um",alt envelope high,at,17.716858933547226,75.0,75.0,75.0,75.0,True
+"{5, 25, 50, 75} um",alt envelope high,above,17.71685893354723,75.0,75.0,75.0,75.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",below,98.03830722839615,25.0,25.0,25.0,25.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",at,98.03830722839616,5.0,5.0,25.0,25.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",above,98.03830722839618,5.0,5.0,25.0,25.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",below,37.85060518782437,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",at,37.85060518782438,25.0,25.0,50.0,50.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",above,37.850605187824385,25.0,25.0,50.0,50.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",below,24.892038585919316,75.0,75.0,50.0,50.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",at,24.89203858591932,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",above,24.892038585919323,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",below,17.031847617547307,,,75.0,75.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",at,17.03184761754731,75.0,75.0,75.0,75.0,True
+"{5, 25, 50, 75} um","alt ICRU49 I,S variant",above,17.031847617547314,75.0,75.0,75.0,75.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,below,97.70019021143162,25.0,25.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,at,97.70019021143163,5.0,5.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,above,97.70019021143165,5.0,5.0,25.0,25.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,below,37.84500840969057,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,at,37.84500840969058,25.0,25.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,above,37.845008409690585,25.0,25.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,below,24.899198167742806,75.0,75.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,at,24.89919816774281,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,above,24.899198167742814,50.0,50.0,50.0,50.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,below,17.045770618175283,,,75.0,75.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,at,17.045770618175286,75.0,75.0,75.0,75.0,True
+"{5, 25, 50, 75} um",alt ICRU49 elemental variant,above,17.04577061817529,75.0,75.0,75.0,75.0,True

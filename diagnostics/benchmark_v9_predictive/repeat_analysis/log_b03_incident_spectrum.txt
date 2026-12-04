@@ -1,0 +1,23 @@
+                                                                              comparison     total_cm2  chi2_per_bin  n_bins_used  bins_beyond_4sigma
+0                                      T010_PLANAR (new) vs frozen AP9 incident spectrum  8.528881e+09        8.3454           80                   8
+1                                      T075_PLANAR (new) vs frozen AP9 incident spectrum  8.528881e+09        9.3994           80                   7
+2                 T005 planar 15:xx (earlier, recovered) vs frozen AP9 incident spectrum  8.528894e+09        8.4347           80                   6
+3                 T025 planar 15:xx (earlier, recovered) vs frozen AP9 incident spectrum  8.528889e+09        9.2962           80                   6
+4                 T050 planar 15:xx (earlier, recovered) vs frozen AP9 incident spectrum  8.528845e+09        7.9295           80                   8
+5                 T100 planar 10:47:33 (earlier, pasted) vs frozen AP9 incident spectrum  8.528853e+09        7.8901           80                   7
+6   T010_PLANAR (new) vs T005 planar 15:xx (earlier, recovered) (independent MC samples)  8.528881e+09        1.2795           80                   0
+7   T010_PLANAR (new) vs T025 planar 15:xx (earlier, recovered) (independent MC samples)  8.528881e+09        1.2985           80                   0
+8   T010_PLANAR (new) vs T050 planar 15:xx (earlier, recovered) (independent MC samples)  8.528881e+09        1.0883           80                   0
+9   T010_PLANAR (new) vs T100 planar 10:47:33 (earlier, pasted) (independent MC samples)  8.528881e+09        1.0620           80                   0
+10                       T010_PLANAR (new) vs T075_PLANAR (new) (independent MC samples)  8.528881e+09        0.9313           80                   0
+11  T075_PLANAR (new) vs T005 planar 15:xx (earlier, recovered) (independent MC samples)  8.528881e+09        1.2206           80                   0
+12  T075_PLANAR (new) vs T025 planar 15:xx (earlier, recovered) (independent MC samples)  8.528881e+09        1.0288           80                   0
+13  T075_PLANAR (new) vs T050 planar 15:xx (earlier, recovered) (independent MC samples)  8.528881e+09        0.8872           80                   0
+14  T075_PLANAR (new) vs T100 planar 10:47:33 (earlier, pasted) (independent MC samples)  8.528881e+09        1.1230           80                   0
+                                                               comparison  ratio_0.01-0.1MeV  ratio_0.1-1MeV  ratio_1-10MeV  ratio_10-100MeV  ratio_100-1000MeV
+0                       T010_PLANAR (new) vs frozen AP9 incident spectrum                NaN          0.9990         1.0009           1.0063             0.9847
+1                       T075_PLANAR (new) vs frozen AP9 incident spectrum                NaN          0.9981         1.0017           1.0019             1.0111
+2  T005 planar 15:xx (earlier, recovered) vs frozen AP9 incident spectrum                NaN          0.9983         1.0007           1.0103             1.0023
+3  T025 planar 15:xx (earlier, recovered) vs frozen AP9 incident spectrum                NaN          0.9989         1.0005           1.0023             1.0158
+4  T050 planar 15:xx (earlier, recovered) vs frozen AP9 incident spectrum                NaN          0.9988         0.9999           1.0092             1.0106
+5  T100 planar 10:47:33 (earlier, pasted) vs frozen AP9 incident spectrum                NaN          0.9995         1.0003           1.0045             0.9927

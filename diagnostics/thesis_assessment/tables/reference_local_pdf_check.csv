@@ -1,0 +1,12 @@
+id,file,pages,title_words_tested,title_words_found,doi_in_papers_csv,doi_found_in_pdf_text,access_level_in_papers_csv,verified_against_local_pdf
+L09,L09.pdf,18,proton radiation hardness perovskite tandem photovoltaics,6,10.1016/j.joule.2020.03.006,True,full_text,True
+L10,L10.pdf,42,proton radiation tolerant perovskite multijunction,5,,,full_text,True
+L11,L11.pdf,20,radiation hardness healing perovskite,4,10.1002/adma.201603326,False,full_text,True
+L12,L12.pdf,15,tolerance perovskite energy particle irradiations environment,6,10.1016/j.isci.2018.03.020,False,full_text,True
+L12,L12_correction.pdf,1,tolerance perovskite energy particle irradiations environment,6,10.1016/j.isci.2018.03.020,False,full_text,True
+L13,L13.pdf,8,tolerance perovskite proton electron irradiation,5,10.3390/ma15041393,True,full_text,True
+L16,L16.pdf,11,damage effects proton irradiated ch3nh3pbi3 perovskite,5,10.7498/aps.72.20222100,True,full_text,True
+L21,L21.pdf,25,advances perovskites photovoltaic applications,4,10.1021/acsenergylett.2c01099,True,full_text,True
+L25,L25.pdf,14,proton irradiation halide perovskites numerical calculations,6,10.3390/nano14010001,True,full_text,True
+L27,L27_PRX_Energy.pdf,19,threshold displacement energies halide perovskites initio,6,10.1103/PRXEnergy.4.013006,True,full_text,True
+L37,L37.pdf,412,radiation handbook,2,,,partial_text,True

@@ -1,0 +1,13 @@
+input,source,note
+temperature 300 K (27 C),TX sec. 2.1,Fig. 4a is labelled 290 K: ambiguity; 300 K used
+"AM0 spectrum, 1360.4 W/m2",TX sec. 2.1,"SCAPS file AM0.spe; SCAPS reports 136.04 mW/cm2, equal to the paper's value"
+"Rs 4 ohm cm2, Rsh 1e3 ohm cm2",TX sec. 2.1,Fig. 3 varies them; the optimised values are in SI Table S2 (not available)
+"front contact FTO 4.4 eV, back contact Au 5.2 eV",TX sec. 2.1,"FTO and Au are modelled as contacts, not layers"
+thermal velocity 1e7 cm/s; capture cross-sections 1e-17 cm2,TX sec. 2.1 and 2.2,stated for all layers
+"layer thickness, Eg, chi, eps, Nc, Nv, mobilities, ND/NA, NT",T1,"MoS2 30 nm, 2DRP 450 nm, graphene 25 nm"
+"bulk trap: neutral, single level, 0.6 eV above Ev",TX sec. 2.1,the paper also says 'characteristic energy 0.1 eV': irrelevant for a single level
+2DRP thickness 450 nm (Table 1) or 600 nm (optimised),T1 / TX sec. 3,600 nm used in the paper's SRIM stack and for 18.63 % and 23.03 %
+"absorption: SCAPS sqrt(hv/Eg - 1) law, alpha0 = 1e5 cm-1, all layers",AS,"the paper uses measured absorption curves (its Fig. 1d), not tabulated"
+"interface defects 1e10 cm-2, sigma 1e-17 cm2, 0.6 eV",AS,paper Table S1 not available
+contact surface recombination velocity 1e7 cm/s,SCAPS,not stated in the paper
+light enters through the FTO/MoS2 side,TX Fig. 1a,architecture FTO/MoS2/2DRP/graphene/Au

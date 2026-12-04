@@ -1,0 +1,35 @@
+{
+ "probe": {
+  "total_1047": 1705814533.9,
+  "total_1041": 1705814533.9,
+  "err_1047": 3814274.6803793786,
+  "err_1041": 3814274.6803793786,
+  "delta_pct": 0.0,
+  "z": 0.0,
+  "identical_bins": true,
+  "omni_fwd_total": 1714059112.0,
+  "omni_over_planar_fwd": 1.004833220690851,
+  "dose_10nm_equals_10Ang": true
+ },
+ "incident_in_grid_cm2": 8528879228.320243,
+ "csda_sha": "fe999c37ffc621b3",
+ "ppd": 51200,
+ "mc_fwd_b4_total_100um": 1705814533.9,
+ "mc_fwd_b4_err_100um": 3814274.6803793786,
+ "mc_fwd_b4_total_50um": 2500941151.0,
+ "mc_fwd_b4_err_50um": 4618467.978850129,
+ "tot_diff": -29852225.566721916,
+ "classes": {
+  "T005_planar": "NO_RESULTS",
+  "T005_dose": "PROVISIONAL",
+  "T025_planar": "NO_RESULTS",
+  "T025_dose": "PROVISIONAL",
+  "T050_planar": "PROVISIONAL",
+  "T050_dose": "VALIDATED",
+  "T100_planar_104157": "INCOMPATIBLE",
+  "T100_planar_104733": "PROVISIONAL",
+  "T100_dose_105737": "INCOMPATIBLE",
+  "T100_dose_110218": "INCOMPATIBLE",
+  "T100_omni_111124": "INCOMPATIBLE"
+ }
+}

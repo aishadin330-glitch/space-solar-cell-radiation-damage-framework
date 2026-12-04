@@ -1,0 +1,13 @@
+# run_id: MULASSIS-ISS-T100-001
+# stack: coverglass|SiO2|100|2.2; Au|Au|0.08|19.3; graphene|graphene|0.025|2.25; perovskite|ThMA2MA2Pb3I10|0.6|1.85; MoS2|MoS2|0.03|4.78; FTO|FTO|0.4|3.38; substrate_glass|SiO2|0.3|2.2
+# incident_spectrum_sha256_16: fe999c37ffc621b3
+# source_dose_run: Thu Dec  3 10:57:37 2026; dose in rad converted to Gy (x0.01); Error is the MULASSIS absolute error
+# shielded_run_pairing: same case and settings as the planar run created Thu Dec  3 10:47:33 2026 (checked: layers, materials, physics, source, histories); not the same simulation
+layer,particle,dose_Gy,dose_error_Gy
+coverglass,proton,61.99,0.049953
+Au,proton,7.9677,0.02424
+graphene,proton,25.833,0.11523
+perovskite,proton,12.825,0.042954
+MoS2,proton,15.381,0.061768
+FTO,proton,13.846,0.04404
+substrate_glass,proton,21.882,0.075094

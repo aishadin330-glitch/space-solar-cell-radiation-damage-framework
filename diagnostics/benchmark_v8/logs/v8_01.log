@@ -1,0 +1,84 @@
+   energy_lo_MeV  energy_hi_MeV  iodine_Xe_proxy_over_ICRU49_I_minus1_max_abs  iodine_mean  sulfur_SiAr_mean_proxy_over_ICRU49_S_minus1_max_abs  sulfur_mean  Z_interpolation_test_Si_from_Al_Ar_max_abs
+0           0.03            0.1                                         0.051       -0.002                                                0.418        0.290                                       0.133
+1           0.10            0.3                                         0.095       -0.083                                                0.107       -0.012                                       0.100
+2           0.30            1.0                                         0.073       -0.035                                                0.067       -0.047                                       0.041
+3           1.00            2.0                                         0.025       -0.024                                                0.053       -0.047                                       0.038
+4           2.00           10.0                                           NaN          NaN                                                  NaN          NaN                                         NaN
+5          10.00         1000.0                                           NaN          NaN                                                  NaN          NaN                                         NaN
+   compound    iodine_treatment  energy_lo_MeV  energy_hi_MeV  additive_over_pstar_compound_minus1_max_abs   mean
+0       CsI      I = ICRU49 fit           0.03            0.1                                        0.000  0.000
+1       CsI      I = ICRU49 fit           0.10            0.3                                        0.004  0.001
+2       CsI      I = ICRU49 fit           0.30            1.0                                        0.015  0.001
+3       CsI      I = ICRU49 fit           1.00            2.0                                        0.081  0.055
+4       CsI      I = ICRU49 fit           2.00           10.0                                          NaN    NaN
+5       CsI      I = ICRU49 fit          10.00         1000.0                                          NaN    NaN
+6       CsI  I = Xe PSTAR proxy           0.03            0.1                                        0.026 -0.001
+7       CsI  I = Xe PSTAR proxy           0.10            0.3                                        0.048 -0.041
+8       CsI  I = Xe PSTAR proxy           0.30            1.0                                        0.036 -0.016
+9       CsI  I = Xe PSTAR proxy           1.00            2.0                                        0.068  0.043
+10      CsI  I = Xe PSTAR proxy           2.00           10.0                                          NaN    NaN
+11      CsI  I = Xe PSTAR proxy          10.00         1000.0                                          NaN    NaN
+12      NaI      I = ICRU49 fit           0.03            0.1                                        0.000  0.000
+13      NaI      I = ICRU49 fit           0.10            0.3                                        0.004  0.001
+14      NaI      I = ICRU49 fit           0.30            1.0                                        0.008  0.001
+15      NaI      I = ICRU49 fit           1.00            2.0                                        0.060  0.036
+16      NaI      I = ICRU49 fit           2.00           10.0                                          NaN    NaN
+17      NaI      I = ICRU49 fit          10.00         1000.0                                          NaN    NaN
+18      NaI  I = Xe PSTAR proxy           0.03            0.1                                        0.038 -0.001
+19      NaI  I = Xe PSTAR proxy           0.10            0.3                                        0.068 -0.060
+20      NaI  I = Xe PSTAR proxy           0.30            1.0                                        0.053 -0.024
+21      NaI  I = Xe PSTAR proxy           1.00            2.0                                        0.041  0.018
+22      NaI  I = Xe PSTAR proxy           2.00           10.0                                          NaN    NaN
+23      NaI  I = Xe PSTAR proxy          10.00         1000.0                                          NaN    NaN
+energy_lo_MeV   0.03   0.10   0.30   1.00
+compound                                 
+Al2O3          0.224  0.146  0.077  0.052
+CaF2           0.000  0.003  0.010  0.025
+Kapton         0.056  0.056  0.031  0.017
+LiF            0.000  0.004  0.014  0.011
+Nylon          0.041  0.041  0.021  0.008
+PET            0.049  0.049  0.034  0.020
+PMMA           0.041  0.041  0.050  0.032
+Polyethylene   0.119  0.110  0.043  0.016
+Polystyrene    0.081  0.121  0.093  0.025
+SiO2           0.150  0.084  0.043  0.038
+Water          0.221  0.180  0.083  0.027
+         icru49_electronic_vs_pstar_max_abs  zbl_nuclear_vs_pstar_nuclear_max_abs
+element                                                                          
+Ar                                    0.010                                 0.073
+Au                                    0.082                                 0.070
+C                                     0.129                                 0.111
+H                                     0.021                                 0.143
+Mo                                    0.051                                 0.034
+N                                     0.009                                 0.108
+O                                     0.015                                 0.104
+Pb                                    0.010                                 0.076
+Si                                    0.011                                 0.085
+Sn                                    0.027                                 0.027
+Xe                                    0.014                                 0.025
+     energy_MeV  u_iodine  u_sulfur  u_organic_additivity  u_oxide_additivity  range_linear_sum  range_quadrature
+0        0.0010    0.0220    0.0227                0.0514                 0.0            0.0961            0.0603
+25       0.0038    0.0220    0.0227                0.0514                 0.0            0.0961            0.0603
+50       0.0148    0.0224    0.0230                0.0502                 0.0            0.0956            0.0596
+75       0.0570    0.0237    0.0212                0.0477                 0.0            0.0926            0.0573
+100      0.2193    0.0403    0.0045                0.0412                 0.0            0.0860            0.0578
+125      0.8442    0.0345    0.0029                0.0193                 0.0            0.0567            0.0396
+150      3.2487    0.0352    0.0023                0.0077                 0.0            0.0452            0.0361
+175     12.5023    0.0364    0.0021                0.0058                 0.0            0.0443            0.0369
+200     48.1143    0.0370    0.0020                0.0043                 0.0            0.0434            0.0373
+225    185.1648    0.0374    0.0020                0.0036                 0.0            0.0430            0.0376
+250    712.5951    0.0376    0.0019                0.0035                 0.0            0.0430            0.0378
+275   2742.3766    0.0380    0.0019                0.0033                 0.0            0.0432            0.0382
+       variant  energy_MeV    total  electronic  nuclear  total_over_proxy  builtin_baseline_total
+1        proxy         0.1  299.994     299.465    0.511             1.000                  56.269
+3        proxy         0.3  199.725     199.528    0.225             1.000                  97.461
+5        proxy         1.0  103.263     103.175    0.085             1.000                 103.683
+7        proxy         3.0   53.348      53.311    0.033             1.000                  57.333
+11   icru49_IS         0.1  305.919     305.390    0.519             1.020                  56.269
+13   icru49_IS         0.3  207.563     207.319    0.227             1.039                  97.461
+15   icru49_IS         1.0  104.605     104.515    0.085             1.013                 103.683
+17   icru49_IS         3.0   53.887      53.850    0.034             1.010                  57.333
+21  icru49_all         0.1  301.731     301.228    0.503             1.006                  56.269
+23  icru49_all         0.3  206.419     206.198    0.221             1.034                  97.461
+25  icru49_all         1.0  104.944     104.860    0.084             1.016                 103.683
+27  icru49_all         3.0   54.090      54.057    0.033             1.014                  57.333

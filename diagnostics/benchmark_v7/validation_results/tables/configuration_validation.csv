@@ -1,0 +1,269 @@
+simulation,thickness_um,quantity,check,expected,found,status,source,note
+T005_planar,5,planar,C01 result file non-empty,fluence .mlo/.mlr with data,data,PASS,native_exports / blocks csv,
+T005_planar,5,planar,C02 'File Created' stamp equals the stamp stated by the user,15:44:51,15:44:51,PASS,dose .mlo / report header,
+T005_planar,5,planar,C03 planar MLO versions,"('tag ml-v01-26', 'geant4-10-01-patch-03')","(['tag ml-v01-26'], ['geant4-10-01-patch-03'])",PASS,diagnostics/benchmark_v7/native_exports/t05/t005_planar_mlo.txt.txt,
+T005_planar,5,planar,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T005_planar,5,planar,C03 Geant4 version,geant4-10-01-patch-03,geant4-10-01-patch-03,PASS,report/paste,
+T005_planar,5,planar,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 5 um,"[('Silicon_dioxide', 5.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 5.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T005_planar,5,planar,C05 total stack thickness (um),6.435,6.435,PASS,report geometry table,
+T005_planar,5,planar,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T005_planar,5,planar,C07 physics list,QBBC,QBBC,PASS,report,
+T005_planar,5,planar,C08 applied default cut printed by the report,10 nm,10 nm,PASS,report 'Applied default cuts',
+T005_planar,5,planar,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,"{'gamma': '1 um', 'electron': '1 um', 'positron': '1 um'}",PASS,report 'Production Cuts By Region',
+T005_planar,5,planar,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T005_planar,5,planar,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T005_planar,5,planar,C12 incident particle,proton,proton,PASS,report,
+T005_planar,5,planar,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T005_planar,5,planar,C12 incident position z (um) at/just ahead of the front face,-3.2175,-3.2,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T005_planar,5,planar,C13 beam direction,normal incidence,inferred only,NOT_VERIFIABLE,report/MLO data,"no macro or screenshot: the beam direction is not recorded; the boundary-1 forward fluence 8.5289e+09 equals the incident fluence 8.5289e+09 (ratio 0.999999) and the backward share is 0.0031 %, consistent with a mono-directional normal beam (a spherical-isotropic source would give about a quarter); inferred, not verified"
+T005_planar,5,planar,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T005_planar,5,planar,C15 fluence analysis settings,"planar/omni, boundaries 1 and 4, 100 log bins, 3 angle ranges","blocks present: 100 bins, boundaries 1 and 4, angles 0-180/0-90/90-180",PASS,scored .mlo blocks,bin edges equal the pipeline grid (checked by src.ddd_compare.check_edges)
+T005_planar,5,planar,"C17 simulation time (s, informational)",-,40.33,INFO,report,"reported, not checked"
+T005_planar,5,planar,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T005_planar,5,planar,C20 data provenance (informational; not a configuration check),documented,RECOVERED_ORIGINAL_OUTPUT_TEXT,INFO,inventory,recovered original MULASSIS output text (user-reported: recovered from Markdown attachments of an earlier ChatGPT conversation); not an independently authenticated native export
+T005_planar,5,planar,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it
+T005_planar,5,planar,C22 planar macro absent,,,LIMIT,,"documentation limitation: no macro for this run; the configuration was assessed from the report, the MLO blocks and the screenshots (if any), not from the macro"
+T005_dose,5,dose,C01 result file non-empty,7 dose rows,7,PASS,dose .mlo,
+T005_dose,5,dose,C02 'File Created' stamp equals the stamp stated by the user,15:48:49,15:48:49,PASS,dose .mlo / report header,
+T005_dose,5,dose,C02 dose MLO and MLR creation times,Thu Dec  3 15:48:49 2026,Thu Dec  3 15:48:49 2026,PASS,dose MLO and report,
+T005_dose,5,dose,C01a dose MLO and MLR agree,same layer scores,checked at printed precision,PASS,dose MLO and report,
+T005_dose,5,dose,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T005_dose,5,dose,C03 Geant4 version,geant4-10-01-patch-03,geant4-10-01-patch-03 (5-February-2016),PASS,dose .mlo header,
+T005_dose,5,dose,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 5 um,"[('Silicon_dioxide', 5.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 5.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T005_dose,5,dose,C05 total stack thickness (um),6.435,6.435,PASS,report geometry table,
+T005_dose,5,dose,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T005_dose,5,dose,C07 physics list,QBBC,QBBC,PASS,report,
+T005_dose,5,dose,C08 global cuts-in-range (um),"{'default': 0.01, 'gamma': 0.01, 'electron': 0.01, 'positron': 0.01}","{'default': 0.01, 'gamma': 0.01, 'electron': 0.01, 'positron': 0.01}",PASS,macro /phys/cuts/global,
+T005_dose,5,dose,"C09 region_01 cuts (um): gamma/e-/e+ = 1, default 0.01 (the reference set of the 5/25/50 um runs)","{'default': 0.01, 'gamma': 1, 'e-': 1, 'e+': 1}","{'default': 0.01, 'gamma': 1.0, 'e-': 1.0, 'e+': 1.0}",PASS,macro /phys/cuts/region,
+T005_dose,5,dose,C08 applied default cut printed by the report,10 nm,10 nm,PASS,report 'Applied default cuts',
+T005_dose,5,dose,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,"{'gamma': '1 um', 'electron': '1 um', 'positron': '1 um'}",PASS,report 'Production Cuts By Region',
+T005_dose,5,dose,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T005_dose,5,dose,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T005_dose,5,dose,C12 incident particle,proton,proton,PASS,report,
+T005_dose,5,dose,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T005_dose,5,dose,C12 incident position z (um) at/just ahead of the front face,-3.2175,-3.2,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T005_dose,5,dose,C13 beam direction (macro /gps/direction),"(0.0, 0.0, 1.0)","(0.0, 0.0, 1.0)",PASS,macro,"normal incidence; the spectrum itself is defined in spenvis_gps.g4mac, which is not part of any export"
+T005_dose,5,dose,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T005_dose,5,dose,"C16 dose analysis: unit rad, layers 1-7","rad, 1-7","rad, [1, 2, 3, 4, 5, 6, 7]",PASS,macro,
+T005_dose,5,dose,"C17 simulation time (s, informational)",-,38.68,INFO,report,"reported, not checked"
+T005_dose,5,dose,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T005_dose,5,dose,C19 statistical error of every layer dose below 1 %,< 1 %,0.215 % worst,PASS,dose table,MULASSIS 'Error' is assumed to be the 1-sigma statistical error of the mean (not defined in the export)
+T005_dose,5,dose,C20 data provenance (informational; not a configuration check),documented,RECOVERED_ORIGINAL_OUTPUT_TEXT,INFO,inventory,recovered original MULASSIS output text (user-reported: recovered from Markdown attachments of an earlier ChatGPT conversation); not an independently authenticated native export
+T005_dose,5,dose,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it
+T025_planar,25,planar,C01 result file non-empty,fluence .mlo/.mlr with data,data,PASS,native_exports / blocks csv,
+T025_planar,25,planar,C02 'File Created' stamp equals the stamp stated by the user,15:31:40,15:31:40,PASS,dose .mlo / report header,
+T025_planar,25,planar,C03 planar MLO versions,"('tag ml-v01-26', 'geant4-10-01-patch-03')","(['tag ml-v01-26'], ['geant4-10-01-patch-03'])",PASS,diagnostics/benchmark_v7/native_exports/t025/t025_planar_mlo.txt.txt,
+T025_planar,25,planar,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T025_planar,25,planar,C03 Geant4 version,geant4-10-01-patch-03,geant4-10-01-patch-03,PASS,report/paste,
+T025_planar,25,planar,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 25 um,"[('Silicon_dioxide', 25.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 25.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T025_planar,25,planar,C05 total stack thickness (um),26.435,26.435,PASS,report geometry table,
+T025_planar,25,planar,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T025_planar,25,planar,C07 physics list,QBBC,QBBC,PASS,report,
+T025_planar,25,planar,C08 global cuts-in-range (um),"{'default': 0.01, 'gamma': 0.01, 'electron': 0.01, 'positron': 0.01}","{'default': 0.01, 'gamma': 0.01, 'electron': 0.01, 'positron': 0.01}",PASS,macro /phys/cuts/global,
+T025_planar,25,planar,"C09 region_01 cuts (um): gamma/e-/e+ = 1, default 0.01 (the reference set of the 5/25/50 um runs)","{'default': 0.01, 'gamma': 1, 'e-': 1, 'e+': 1}","{'default': 0.01, 'gamma': 1.0, 'e-': 1.0, 'e+': 1.0}",PASS,macro /phys/cuts/region,
+T025_planar,25,planar,C08 applied default cut printed by the report,10 nm,10 nm,PASS,report 'Applied default cuts',
+T025_planar,25,planar,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,"{'gamma': '1 um', 'electron': '1 um', 'positron': '1 um'}",PASS,report 'Production Cuts By Region',
+T025_planar,25,planar,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T025_planar,25,planar,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T025_planar,25,planar,C12 incident particle,proton,proton,PASS,report,
+T025_planar,25,planar,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T025_planar,25,planar,C12 incident position z (um) at/just ahead of the front face,-13.2175,-13.2,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T025_planar,25,planar,C13 beam direction (macro /gps/direction),"(0.0, 0.0, 1.0)","(0.0, 0.0, 1.0)",PASS,macro,"normal incidence; the spectrum itself is defined in spenvis_gps.g4mac, which is not part of any export"
+T025_planar,25,planar,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T025_planar,25,planar,"C15 fluence analysis: PLANAR, proton, boundaries 1 and 4, log 100 bins 10 keV-1 GeV, default angles",as stated,"{'fluence_type': 'PLANAR', 'fluence_boundaries': [1, 4], 'energy_nbin': 100, 'energy_min_keV': 10.0, 'energy_max_keV': 1000000.0, 'angle': 'default'}",PASS,macro,
+T025_planar,25,planar,"C17 simulation time (s, informational)",-,29.2,INFO,report,"reported, not checked"
+T025_planar,25,planar,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T025_planar,25,planar,C20 data provenance (informational; not a configuration check),documented,RECOVERED_ORIGINAL_OUTPUT_TEXT,INFO,inventory,recovered original MULASSIS output text (user-reported: recovered from Markdown attachments of an earlier ChatGPT conversation); not an independently authenticated native export
+T025_planar,25,planar,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it
+T025_dose,25,dose,C01 result file non-empty,7 dose rows,7,PASS,dose .mlo,
+T025_dose,25,dose,C02 'File Created' stamp equals the stamp stated by the user,15:34:44,15:34:44,PASS,dose .mlo / report header,
+T025_dose,25,dose,C02 dose MLO and MLR creation times,Thu Dec  3 15:34:44 2026,Thu Dec  3 15:34:44 2026,PASS,dose MLO and report,
+T025_dose,25,dose,C01a dose MLO and MLR agree,same layer scores,checked at printed precision,PASS,dose MLO and report,
+T025_dose,25,dose,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T025_dose,25,dose,C03 Geant4 version,geant4-10-01-patch-03,geant4-10-01-patch-03 (5-February-2016),PASS,dose .mlo header,
+T025_dose,25,dose,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 25 um,"[('Silicon_dioxide', 25.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 25.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T025_dose,25,dose,C05 total stack thickness (um),26.435,26.435,PASS,report geometry table,
+T025_dose,25,dose,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T025_dose,25,dose,C07 physics list,QBBC,QBBC,PASS,report,
+T025_dose,25,dose,C08 global cuts-in-range (um),"{'default': 0.01, 'gamma': 0.01, 'electron': 0.01, 'positron': 0.01}","{'default': 0.01, 'gamma': 0.01, 'electron': 0.01, 'positron': 0.01}",PASS,macro /phys/cuts/global,
+T025_dose,25,dose,"C09 region_01 cuts (um): gamma/e-/e+ = 1, default 0.01 (the reference set of the 5/25/50 um runs)","{'default': 0.01, 'gamma': 1, 'e-': 1, 'e+': 1}","{'default': 0.01, 'gamma': 1.0, 'e-': 1.0, 'e+': 1.0}",PASS,macro /phys/cuts/region,
+T025_dose,25,dose,C08 applied default cut printed by the report,10 nm,10 nm,PASS,report 'Applied default cuts',
+T025_dose,25,dose,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,"{'gamma': '1 um', 'electron': '1 um', 'positron': '1 um'}",PASS,report 'Production Cuts By Region',
+T025_dose,25,dose,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T025_dose,25,dose,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T025_dose,25,dose,C12 incident particle,proton,proton,PASS,report,
+T025_dose,25,dose,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T025_dose,25,dose,C12 incident position z (um) at/just ahead of the front face,-13.2175,-13.2,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T025_dose,25,dose,C13 beam direction (macro /gps/direction),"(0.0, 0.0, 1.0)","(0.0, 0.0, 1.0)",PASS,macro,"normal incidence; the spectrum itself is defined in spenvis_gps.g4mac, which is not part of any export"
+T025_dose,25,dose,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T025_dose,25,dose,"C16 dose analysis: unit rad, layers 1-7","rad, 1-7","rad, [1, 2, 3, 4, 5, 6, 7]",PASS,macro,
+T025_dose,25,dose,"C17 simulation time (s, informational)",-,27.84,INFO,report,"reported, not checked"
+T025_dose,25,dose,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T025_dose,25,dose,C19 statistical error of every layer dose below 1 %,< 1 %,0.297 % worst,PASS,dose table,MULASSIS 'Error' is assumed to be the 1-sigma statistical error of the mean (not defined in the export)
+T025_dose,25,dose,C20 data provenance (informational; not a configuration check),documented,RECOVERED_ORIGINAL_OUTPUT_TEXT,INFO,inventory,recovered original MULASSIS output text (user-reported: recovered from Markdown attachments of an earlier ChatGPT conversation); not an independently authenticated native export
+T025_dose,25,dose,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it
+T050_planar,50,planar,C01 result file non-empty,fluence .mlo/.mlr with data,data,PASS,native_exports / blocks csv,
+T050_planar,50,planar,C02 'File Created' stamp equals the stamp stated by the user,15:09:48,15:09:48,PASS,dose .mlo / report header,
+T050_planar,50,planar,C03 planar MLO versions,"('tag ml-v01-26', 'geant4-10-01-patch-03')","(['tag ml-v01-26'], ['geant4-10-01-patch-03'])",PASS,diagnostics/benchmark_v7/native_exports/t050/t050_planar_mlo.txt.txt,
+T050_planar,50,planar,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T050_planar,50,planar,C03 Geant4 version,geant4-10-01-patch-03,geant4-10-01-patch-03,PASS,report/paste,
+T050_planar,50,planar,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 50 um,"[('Silicon_dioxide', 50.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 50.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T050_planar,50,planar,C05 total stack thickness (um),51.435,51.435,PASS,report geometry table,
+T050_planar,50,planar,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T050_planar,50,planar,C07 physics list,QBBC,QBBC,PASS,report,
+T050_planar,50,planar,C08 applied default cut printed by the report,10 nm,10 nm,PASS,report 'Applied default cuts',
+T050_planar,50,planar,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,"{'gamma': '1 um', 'electron': '1 um', 'positron': '1 um'}",PASS,report 'Production Cuts By Region',
+T050_planar,50,planar,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T050_planar,50,planar,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T050_planar,50,planar,C12 incident particle,proton,proton,PASS,report,
+T050_planar,50,planar,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T050_planar,50,planar,C12 incident position z (um) at/just ahead of the front face,-25.7175,-25.7,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T050_planar,50,planar,C13 beam direction,"parallel beam, 0 deg","parallel beam, incident angle 0.0 deg",PASS,screenshot source.png,
+T050_planar,50,planar,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T050_planar,50,planar,"C15 fluence analysis: PLANAR, proton, boundaries 1 and 4, log 100 bins 10 keV-1 GeV, default angles",as stated,"Fluence, proton, /cm2, planar, boundaries 1 and 4, logarithmic, 100 bins, 10 keV to 1 GeV, angle binning default",PASS,screenshot analysis.png,
+T050_planar,50,planar,"C17 simulation time (s, informational)",-,27.15,INFO,report,"reported, not checked"
+T050_planar,50,planar,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T050_planar,50,planar,C20 data provenance (informational; not a configuration check),documented,RECOVERED_ORIGINAL_OUTPUT_TEXT,INFO,inventory,recovered original MULASSIS output text (user-reported: recovered from Markdown attachments of an earlier ChatGPT conversation); not an independently authenticated native export
+T050_planar,50,planar,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it
+T050_planar,50,planar,C22 planar macro absent,,,LIMIT,,"documentation limitation: no macro for this run; the configuration was assessed from the report, the MLO blocks and the screenshots (if any), not from the macro"
+T050_dose,50,dose,C01 result file non-empty,7 dose rows,7,PASS,dose .mlo,
+T050_dose,50,dose,C02 'File Created' stamp equals the stamp stated by the user,15:23:31,15:23:31,PASS,dose .mlo / report header,
+T050_dose,50,dose,C02 dose MLO and MLR creation times,Thu Dec  3 15:23:31 2026,Thu Dec  3 15:23:31 2026,PASS,dose MLO and report,
+T050_dose,50,dose,C01a dose MLO and MLR agree,same layer scores,checked at printed precision,PASS,dose MLO and report,
+T050_dose,50,dose,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T050_dose,50,dose,C03 Geant4 version,geant4-10-01-patch-03,geant4-10-01-patch-03 (5-February-2016),PASS,dose .mlo header,
+T050_dose,50,dose,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 50 um,"[('Silicon_dioxide', 50.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 50.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T050_dose,50,dose,C05 total stack thickness (um),51.435,51.435,PASS,report geometry table,
+T050_dose,50,dose,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T050_dose,50,dose,C07 physics list,QBBC,QBBC,PASS,report,
+T050_dose,50,dose,C08 global cuts-in-range (um),"{'default': 0.01, 'gamma': 0.01, 'electron': 0.01, 'positron': 0.01}","{'default': 0.01, 'gamma': 0.01, 'electron': 0.01, 'positron': 0.01}",PASS,macro /phys/cuts/global,
+T050_dose,50,dose,"C09 region_01 cuts (um): gamma/e-/e+ = 1, default 0.01 (the reference set of the 5/25/50 um runs)","{'default': 0.01, 'gamma': 1, 'e-': 1, 'e+': 1}","{'default': 0.01, 'gamma': 1.0, 'e-': 1.0, 'e+': 1.0}",PASS,macro /phys/cuts/region,
+T050_dose,50,dose,C08 applied default cut printed by the report,10 nm,10 nm,PASS,report 'Applied default cuts',
+T050_dose,50,dose,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,"{'gamma': '1 um', 'electron': '1 um', 'positron': '1 um'}",PASS,report 'Production Cuts By Region',
+T050_dose,50,dose,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T050_dose,50,dose,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T050_dose,50,dose,C12 incident particle,proton,proton,PASS,report,
+T050_dose,50,dose,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T050_dose,50,dose,C12 incident position z (um) at/just ahead of the front face,-25.7175,-25.7,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T050_dose,50,dose,C13 beam direction (macro /gps/direction),"(0.0, 0.0, 1.0)","(0.0, 0.0, 1.0)",PASS,macro,"normal incidence; the spectrum itself is defined in spenvis_gps.g4mac, which is not part of any export"
+T050_dose,50,dose,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T050_dose,50,dose,"C16 dose analysis: unit rad, layers 1-7","rad, 1-7","rad, [1, 2, 3, 4, 5, 6, 7]",PASS,macro,
+T050_dose,50,dose,"C17 simulation time (s, informational)",-,24.54,INFO,report,"reported, not checked"
+T050_dose,50,dose,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T050_dose,50,dose,C19 statistical error of every layer dose below 1 %,< 1 %,0.384 % worst,PASS,dose table,MULASSIS 'Error' is assumed to be the 1-sigma statistical error of the mean (not defined in the export)
+T050_dose,50,dose,C20 data provenance (informational; not a configuration check),documented,NATIVE_EXPORT_USER_SAVED,INFO,inventory,
+T050_dose,50,dose,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it
+T100_planar_104157,100,planar,C01 result file non-empty,fluence .mlo/.mlr with data,data,PASS,native_exports / blocks csv,
+T100_planar_104157,100,planar,C02 'File Created' stamp equals the stamp stated by the user,no stamp stated,10:41:57,INFO,,informational: the user stated no stamp for this run
+T100_planar_104157,100,planar,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T100_planar_104157,100,planar,C03 Geant4 version,geant4-10-01-patch-03,geant4-10-01-patch-03,PASS,report/paste,
+T100_planar_104157,100,planar,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 100 um,"[('Silicon_dioxide', 100.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 100.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T100_planar_104157,100,planar,C05 total stack thickness (um),101.435,101.435,PASS,report geometry table,
+T100_planar_104157,100,planar,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T100_planar_104157,100,planar,C07 physics list,QBBC,QBBC,PASS,report,
+T100_planar_104157,100,planar,C08 applied default cut printed by the report,10 nm,10 nm,PASS,report 'Applied default cuts',
+T100_planar_104157,100,planar,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,no region_01 printed,FAIL,report 'Production Cuts By Region',
+T100_planar_104157,100,planar,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T100_planar_104157,100,planar,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T100_planar_104157,100,planar,C12 incident particle,proton,proton,PASS,report,
+T100_planar_104157,100,planar,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T100_planar_104157,100,planar,C12 incident position z (um) at/just ahead of the front face,-50.7175,-50.8,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T100_planar_104157,100,planar,C13 beam direction,normal incidence,inferred only,NOT_VERIFIABLE,report/MLO data,"for 100 um: boundary-1 planar = omnidirectional bin by bin => mono-directional normal beam (inferred, RUN_RECORD_t100.md)"
+T100_planar_104157,100,planar,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T100_planar_104157,100,planar,C15 fluence analysis settings,"planar/omni, boundaries 1 and 4, 100 log bins, 3 angle ranges","blocks present: 100 bins, boundaries 1 and 4, angles 0-180/0-90/90-180",PASS,scored .mlo blocks,bin edges equal the pipeline grid (checked by src.ddd_compare.check_edges)
+T100_planar_104157,100,planar,"C17 simulation time (s, informational)",-,36.34,INFO,report,"reported, not checked"
+T100_planar_104157,100,planar,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T100_planar_104157,100,planar,C20 data provenance (informational; not a configuration check),documented,PASTED_SESSION_TEXT,INFO,inventory,
+T100_planar_104157,100,planar,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it
+T100_planar_104157,100,planar,C22 planar macro absent,,,LIMIT,,"documentation limitation: no macro for this run; the configuration was assessed from the report, the MLO blocks and the screenshots (if any), not from the macro"
+T100_planar_104733,100,planar,C01 result file non-empty,fluence .mlo/.mlr with data,data,PASS,native_exports / blocks csv,
+T100_planar_104733,100,planar,C02 'File Created' stamp equals the stamp stated by the user,10:47:33,10:47:33,PASS,dose .mlo / report header,
+T100_planar_104733,100,planar,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T100_planar_104733,100,planar,C03 Geant4 version,geant4-10-01-patch-03,geant4-10-01-patch-03,PASS,report/paste,
+T100_planar_104733,100,planar,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 100 um,"[('Silicon_dioxide', 100.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 100.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T100_planar_104733,100,planar,C05 total stack thickness (um),101.435,101.435,PASS,report geometry table,
+T100_planar_104733,100,planar,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T100_planar_104733,100,planar,C07 physics list,QBBC,QBBC,PASS,report,
+T100_planar_104733,100,planar,C08 applied default cut printed by the report,10 nm,10 nm,PASS,report 'Applied default cuts',
+T100_planar_104733,100,planar,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,"{'gamma': '1 um', 'electron': '1 um', 'positron': '1 um'}",PASS,report 'Production Cuts By Region',
+T100_planar_104733,100,planar,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T100_planar_104733,100,planar,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T100_planar_104733,100,planar,C12 incident particle,proton,proton,PASS,report,
+T100_planar_104733,100,planar,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T100_planar_104733,100,planar,C12 incident position z (um) at/just ahead of the front face,-50.7175,-50.8,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T100_planar_104733,100,planar,C13 beam direction,normal incidence,inferred only,NOT_VERIFIABLE,report/MLO data,"for 100 um: boundary-1 planar = omnidirectional bin by bin => mono-directional normal beam (inferred, RUN_RECORD_t100.md)"
+T100_planar_104733,100,planar,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T100_planar_104733,100,planar,C15 fluence analysis settings,"planar/omni, boundaries 1 and 4, 100 log bins, 3 angle ranges","blocks present: 100 bins, boundaries 1 and 4, angles 0-180/0-90/90-180",PASS,scored .mlo blocks,bin edges equal the pipeline grid (checked by src.ddd_compare.check_edges)
+T100_planar_104733,100,planar,"C17 simulation time (s, informational)",-,36.02,INFO,report,"reported, not checked"
+T100_planar_104733,100,planar,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T100_planar_104733,100,planar,C20 data provenance (informational; not a configuration check),documented,PASTED_SESSION_TEXT,INFO,inventory,
+T100_planar_104733,100,planar,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it
+T100_planar_104733,100,planar,C22 planar macro absent,,,LIMIT,,"documentation limitation: no macro for this run; the configuration was assessed from the report, the MLO blocks and the screenshots (if any), not from the macro"
+T100_dose_105737,100,dose,C01 result file non-empty,7 dose rows,7,PASS,report dose table,
+T100_dose_105737,100,dose,C02 'File Created' stamp equals the stamp stated by the user,no stamp stated,10:57:37,INFO,,informational: the user stated no stamp for this run
+T100_dose_105737,100,dose,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T100_dose_105737,100,dose,C03 Geant4 version,geant4-10-01-patch-03,geant4-10-01-patch-03,PASS,report/paste,
+T100_dose_105737,100,dose,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 100 um,"[('Silicon_dioxide', 100.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 100.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T100_dose_105737,100,dose,C05 total stack thickness (um),101.435,101.435,PASS,report geometry table,
+T100_dose_105737,100,dose,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T100_dose_105737,100,dose,C07 physics list,QBBC,QBBC,PASS,report,
+T100_dose_105737,100,dose,C08 applied default cut printed by the report,10 nm,10 nm,PASS,report 'Applied default cuts',
+T100_dose_105737,100,dose,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,"{'gamma': '10 nm', 'electron': '10 nm', 'positron': '10 nm'}",FAIL,report 'Production Cuts By Region',
+T100_dose_105737,100,dose,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T100_dose_105737,100,dose,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T100_dose_105737,100,dose,C12 incident particle,proton,proton,PASS,report,
+T100_dose_105737,100,dose,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T100_dose_105737,100,dose,C12 incident position z (um) at/just ahead of the front face,-50.7175,-50.8,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T100_dose_105737,100,dose,C13 beam direction,normal incidence,inferred only,NOT_VERIFIABLE,report/MLO data,"for 100 um: boundary-1 planar = omnidirectional bin by bin => mono-directional normal beam (inferred, RUN_RECORD_t100.md)"
+T100_dose_105737,100,dose,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T100_dose_105737,100,dose,"C16 dose analysis: unit rad, layers 1-7","rad, 7 rows","rad, 7 rows",PASS,report,
+T100_dose_105737,100,dose,"C17 simulation time (s, informational)",-,32.6,INFO,report,"reported, not checked"
+T100_dose_105737,100,dose,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T100_dose_105737,100,dose,C19 statistical error of every layer dose below 1 %,< 1 %,0.446 % worst,PASS,dose table,MULASSIS 'Error' is assumed to be the 1-sigma statistical error of the mean (not defined in the export)
+T100_dose_105737,100,dose,C20 data provenance (informational; not a configuration check),documented,PASTED_SESSION_TEXT,INFO,inventory,
+T100_dose_105737,100,dose,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it
+T100_dose_110218,100,dose,C01 result file non-empty,7 dose rows,7,PASS,report dose table,
+T100_dose_110218,100,dose,C02 'File Created' stamp equals the stamp stated by the user,no stamp stated,11:02:18,INFO,,informational: the user stated no stamp for this run
+T100_dose_110218,100,dose,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T100_dose_110218,100,dose,C03 Geant4 version,geant4-10-01-patch-03,None,NOT_VERIFIABLE,report/paste,no source with the version line (only a dose .mlo or the pasted reports print it)
+T100_dose_110218,100,dose,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 100 um,"[('Silicon_dioxide', 100.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 100.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T100_dose_110218,100,dose,C05 total stack thickness (um),101.435,101.435,PASS,report geometry table,
+T100_dose_110218,100,dose,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T100_dose_110218,100,dose,C07 physics list,QBBC,QBBC,PASS,report,
+T100_dose_110218,100,dose,C08 applied default cut printed by the report,10 nm,10 Ang,FAIL,report 'Applied default cuts',
+T100_dose_110218,100,dose,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,"{'gamma': '10 Ang', 'electron': '10 Ang', 'positron': '10 Ang'}",FAIL,report 'Production Cuts By Region',
+T100_dose_110218,100,dose,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T100_dose_110218,100,dose,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T100_dose_110218,100,dose,C12 incident particle,proton,proton,PASS,report,
+T100_dose_110218,100,dose,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T100_dose_110218,100,dose,C12 incident position z (um) at/just ahead of the front face,-50.7175,-50.8,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T100_dose_110218,100,dose,C13 beam direction,normal incidence,inferred only,NOT_VERIFIABLE,report/MLO data,"for 100 um: boundary-1 planar = omnidirectional bin by bin => mono-directional normal beam (inferred, RUN_RECORD_t100.md)"
+T100_dose_110218,100,dose,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T100_dose_110218,100,dose,"C16 dose analysis: unit rad, layers 1-7","rad, 7 rows","rad, 7 rows",PASS,report,
+T100_dose_110218,100,dose,"C17 simulation time (s, informational)",-,32.66,INFO,report,"reported, not checked"
+T100_dose_110218,100,dose,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T100_dose_110218,100,dose,C19 statistical error of every layer dose below 1 %,< 1 %,0.446 % worst,PASS,dose table,MULASSIS 'Error' is assumed to be the 1-sigma statistical error of the mean (not defined in the export)
+T100_dose_110218,100,dose,C20 data provenance (informational; not a configuration check),documented,PASTED_SESSION_TEXT,INFO,inventory,
+T100_dose_110218,100,dose,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it
+T100_omni_111124,100,omni,C01 result file non-empty,fluence .mlo/.mlr with data,data,PASS,native_exports / blocks csv,
+T100_omni_111124,100,omni,C02 'File Created' stamp equals the stamp stated by the user,no stamp stated,11:11:24,INFO,,informational: the user stated no stamp for this run
+T100_omni_111124,100,omni,C03 MULASSIS tag,tag ml-v01-26,tag ml-v01-26,PASS,dose .mlo / report,
+T100_omni_111124,100,omni,C03 Geant4 version,geant4-10-01-patch-03,geant4-10-01-patch-03,PASS,report/paste,
+T100_omni_111124,100,omni,C04 seven layers: materials and thicknesses (um) as paper_stack.yaml with coverglass = 100 um,"[('Silicon_dioxide', 100.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]","[('Silicon_dioxide', 100.0), ('Gold', 0.08), ('Graphene', 0.025), ('ThMA2MA2Pb3I10', 0.6), ('MoS2', 0.03), ('FTO_Approx', 0.4), ('Silicon_dioxide', 0.3)]",PASS,report geometry table,
+T100_omni_111124,100,omni,C05 total stack thickness (um),101.435,101.435,PASS,report geometry table,
+T100_omni_111124,100,omni,C06 material densities (g/cm3),"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",PASS,report materials,
+T100_omni_111124,100,omni,C07 physics list,QBBC,QBBC,PASS,report,
+T100_omni_111124,100,omni,C08 applied default cut printed by the report,10 nm,10 nm,PASS,report 'Applied default cuts',
+T100_omni_111124,100,omni,C09 region_01 cuts: gamma/e-/e+ = 1 um (reference set of the 5/25/50 um runs),1 um,"{'gamma': '10 nm', 'electron': '10 nm', 'positron': '10 nm'}",FAIL,report 'Production Cuts By Region',
+T100_omni_111124,100,omni,C10 effective cut in the layers,,,LIMIT,,"the report prints energy cuts only for the world default region (e.g. e- 120.07 keV in SiO2); a macro line '/phys/region/add layer region_01 N' creates regions literally named 'layer region_01 N' (10 nm), so it is NOT known whether the layers use region_01 (1 um), those 10 nm regions or the world default (100 um): the effective cut in the layers is unverified for every run"
+T100_omni_111124,100,omni,C11 number of primaries,1000000,1000000,PASS,report 'particles fired',
+T100_omni_111124,100,omni,C12 incident particle,proton,proton,PASS,report,
+T100_omni_111124,100,omni,C12 incident fluence (cm-2),8528900000.0,8528900000.0,PASS,report 'incident particle fluence',AP9 one-year total of the pipeline spectrum is 8.528879e9 cm-2
+T100_omni_111124,100,omni,C12 incident position z (um) at/just ahead of the front face,-50.7175,-50.8,PASS,report 'incident position',printed to 0.1 um (4 decimals of mm); x = y = 0
+T100_omni_111124,100,omni,C13 beam direction,normal incidence,inferred only,NOT_VERIFIABLE,report/MLO data,"for 100 um: boundary-1 planar = omnidirectional bin by bin => mono-directional normal beam (inferred, RUN_RECORD_t100.md)"
+T100_omni_111124,100,omni,"C14 source spectrum shape (AP9 integral-derived table, SHA fe999c37ffc621b3)",,,LIMIT,,"the per-bin source spectrum / spenvis_gps.g4mac is not in any export; only the total incident fluence (report, C12) and, for 50 um planar, the first 10 table rows (screenshot, see source_spectrum_screenshot_check.csv) can be compared; for 100 um the shape is inferred from the data (RUN_RECORD_t100.md)"
+T100_omni_111124,100,omni,C15 fluence analysis settings,"planar/omni, boundaries 1 and 4, 100 log bins, 3 angle ranges","blocks present: 100 bins, boundaries 1 and 4, angles 0-180/0-90/90-180",PASS,scored .mlo blocks,bin edges equal the pipeline grid (checked by src.ddd_compare.check_edges)
+T100_omni_111124,100,omni,"C17 simulation time (s, informational)",-,41.05,INFO,report,"reported, not checked"
+T100_omni_111124,100,omni,C18 histories completed,1000000,1000000,PASS,report,"the report prints the number fired; finite errors confirm that results exist, not that every history terminated normally"
+T100_omni_111124,100,omni,C20 data provenance (informational; not a configuration check),documented,PASTED_SESSION_TEXT,INFO,inventory,
+T100_omni_111124,100,omni,C21 boundary numbering,,,LIMIT,,the export records only FLU_BDY = 4; that boundary 4 is the perovskite entrance (boundary k+1 behind layer k) is the project's convention and is NOT stated in any file; a boundary-5 run would settle it

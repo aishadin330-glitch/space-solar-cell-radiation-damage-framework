@@ -1,0 +1,5 @@
+rule,total_mulassis_over_rule,chi2_per_bin,max_abs_z,bins_beyond_4_sigma,bins_compared
+log-log integral (the pipeline's rule),0.9999968997895814,7.890059008183831,11.340637939235531,7,80
+linear integral (= piecewise-constant differential flux),1.0000230490003537,662.2592558697772,96.2488583747749,63,80
+semi-log integral (ln F linear in E),0.9999977995304539,244.34827378591248,43.368517464701036,46,80
+integral linear in ln E,1.0000187040752515,96.6442268695692,42.14795032317426,38,80

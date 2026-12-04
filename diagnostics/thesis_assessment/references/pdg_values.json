@@ -1,0 +1,23 @@
+{
+ "SiO2 (fused quartz)": {
+  "url": "https://pdg.lbl.gov/2023/AtomicNuclearProperties/HTML/silicon_dioxide_fused_quartz.html",
+  "density_g_cm3": "2.200",
+  "mean_excitation_eV": "139.2",
+  "radiation_length_g_cm2": "27.05",
+  "nuclear_interaction_length_g_cm2": "97.8"
+ },
+ "Au": {
+  "url": "https://pdg.lbl.gov/2023/AtomicNuclearProperties/HTML/gold_Au.html",
+  "density_g_cm3": "19.32",
+  "mean_excitation_eV": "790.0",
+  "radiation_length_g_cm2": "6.46",
+  "nuclear_interaction_length_g_cm2": "196.3"
+ },
+ "C (graphite)": {
+  "url": "https://pdg.lbl.gov/2023/AtomicNuclearProperties/HTML/carbon_graphite_C.html",
+  "density_g_cm3": "2.210",
+  "mean_excitation_eV": "78.0",
+  "radiation_length_g_cm2": "42.70",
+  "nuclear_interaction_length_g_cm2": "85.8"
+ }
+}

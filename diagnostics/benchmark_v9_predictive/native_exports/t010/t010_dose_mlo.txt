@@ -1,0 +1,18 @@
+'*',    10,     4,     0,     0,     5,     5,     7,     0
+'DOSE ANALYSIS'
+'MULASSIS tag ml-v01-26'
+'geant4-10-01-patch-03 (5-February-2016)'
+'File Created: Fri Dec  4 08:26:57 2026'
+'Layer',,1,'Layer number'
+'Thickness','cm',1,'Thickness of layer'
+'Density','g/cm3',1,'Density of layer'
+'Dose','rad',1,'Dose/energy deposition'
+'Error','rad',1,'Error dose/energy deposition'
+     1,1.000000e-03,2.200000e+00,2.023738e+04,1.189482e+01
+     2,8.000000e-06,1.930000e+01,3.990540e+03,6.096571e+00
+     3,2.500000e-06,2.250000e+00,1.531095e+04,4.337587e+01
+     4,6.000000e-05,1.850000e+00,6.856641e+03,1.070295e+01
+     5,3.000000e-06,4.780000e+00,8.277480e+03,1.817533e+01
+     6,4.000000e-05,3.380000e+00,7.298429e+03,1.094406e+01
+     7,3.000000e-05,2.200000e+00,1.199619e+04,1.879335e+01
+'End of File'

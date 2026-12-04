@@ -1,0 +1,2 @@
+thickness_um,dd_csda,power_csda_W,warnings_csda,power_csda_if_tail_counted_W,u_csda_W,margin_csda_W,status_csda,status_csda_if_tail_counted
+100.0,6627040697.011709,83.81099873689789,proton: 0.62% of the fluence and 29.0% of the Dd (NIEL clamped at the table edge) reach the active layer outside the energy grid and are not counted; lower spectrum.energy_min_MeV or decide how to treat the low-energy tail,79.91859598601708,0.4,-0.18900126310211363,unresolved,fail

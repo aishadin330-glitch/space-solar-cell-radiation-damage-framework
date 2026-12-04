@@ -1,0 +1,17 @@
+tested_set,limit_from_Gy_inclusive,limit_to_Gy_exclusive,csda_selects_um,mulassis_selects_um,agree,note
+"tested set {5, 25, 50} um (primary; the cut-incompatible 100 um dose is excluded)",0.0,22.059963879293186,,,True,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50} um (primary; the cut-incompatible 100 um dose is excluded)",22.059963879293186,24.59494,50.0,,False,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50} um (primary; the cut-incompatible 100 um dose is excluded)",24.59494,32.51436342547536,50.0,50.0,True,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50} um (primary; the cut-incompatible 100 um dose is excluded)",32.51436342547536,37.85787,25.0,50.0,False,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50} um (primary; the cut-incompatible 100 um dose is excluded)",37.85787,68.77501123264392,25.0,25.0,True,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50} um (primary; the cut-incompatible 100 um dose is excluded)",68.77501123264392,100.0819,5.0,25.0,False,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50} um (primary; the cut-incompatible 100 um dose is excluded)",100.0819,inf,5.0,5.0,True,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50, 100} um (100 um dose is cut-flagged: diagnostic only)",0.0,12.152217407655522,,,True,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50, 100} um (100 um dose is cut-flagged: diagnostic only)",12.152217407655522,12.825000000000001,100.0,,False,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50, 100} um (100 um dose is cut-flagged: diagnostic only)",12.825000000000001,22.059963879293186,100.0,100.0,True,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50, 100} um (100 um dose is cut-flagged: diagnostic only)",22.059963879293186,24.59494,50.0,100.0,False,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50, 100} um (100 um dose is cut-flagged: diagnostic only)",24.59494,32.51436342547536,50.0,50.0,True,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50, 100} um (100 um dose is cut-flagged: diagnostic only)",32.51436342547536,37.85787,25.0,50.0,False,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50, 100} um (100 um dose is cut-flagged: diagnostic only)",37.85787,68.77501123264392,25.0,25.0,True,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50, 100} um (100 um dose is cut-flagged: diagnostic only)",68.77501123264392,100.0819,5.0,25.0,False,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance
+"tested set {5, 25, 50, 100} um (100 um dose is cut-flagged: diagnostic only)",100.0819,inf,5.0,5.0,True,HYPOTHETICAL dose limit on the perovskite layer; not a material tolerance

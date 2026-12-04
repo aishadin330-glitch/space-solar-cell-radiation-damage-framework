@@ -1,0 +1,67 @@
+study:
+  name: paper_stack_skeleton
+  description: 2D-RP perovskite stack from the paper, ISS AP9 spectrum from the user's
+    SPENVIS run; placeholders for NIEL/degradation
+mission:
+  orbit_type: ISS
+  duration_years: 1
+  spectra:
+  - particle: proton
+    type: integral
+    file: E:\An Integrated Radiation Damage Assessment Framework for Space Solar Cells\data\spenvis\protons_integral.dat
+    energy_col: 0
+    value_col: 2
+cell:
+  technology: 2D-RP perovskite (ThMA)2(MA)2Pb3I10, MoS2 ETL, graphene HTL
+  active_layer: perovskite
+  layers:
+  - name: coverglass
+    material: SiO2
+    thickness_um: 200.0
+    density_g_cm3: 2.2
+  - name: Au
+    material: Au
+    thickness_um: 0.08
+    density_g_cm3: 19.3
+  - name: graphene
+    material: graphene
+    thickness_um: 0.025
+    density_g_cm3: 2.25
+  - name: perovskite
+    material: ThMA2MA2Pb3I10
+    thickness_um: 0.6
+    density_g_cm3: 1.85
+  - name: MoS2
+    material: MoS2
+    thickness_um: 0.03
+    density_g_cm3: 4.78
+  - name: FTO
+    material: FTO
+    thickness_um: 0.4
+    density_g_cm3: 3.38
+  - name: substrate_glass
+    material: SiO2
+    thickness_um: 0.3
+    density_g_cm3: 2.2
+spectrum:
+  energy_min_MeV: 0.01
+  energy_max_MeV: 1000
+  bins_per_decade: 20
+  rebin_tolerance: 0.01
+transport:
+  mode: csda
+  omni_to_planar_factor: 1.0
+  points_per_decade: 6400
+  geometry: normal_planar
+damage:
+  method: NRL_Dd
+  niel_files:
+    proton: E:\An Integrated Radiation Damage Assessment Framework for Space Solar
+      Cells\data\demo\niel_proton_GaAs_SYNTHETIC.csv
+  degradation_file: E:\An Integrated Radiation Damage Assessment Framework for Space
+    Solar Cells\data\demo\degradation_SYNTHETIC.csv
+array:
+  bol_power_W: 313.3
+run:
+  output_dir: E:\An Integrated Radiation Damage Assessment Framework for Space Solar
+    Cells\results

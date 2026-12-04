@@ -1,0 +1,13 @@
+run finished; tables in diagnostics/benchmark_v7/validation_results/tables
+            simulation  thickness_um quantity created_stamp user_stamp  native_files  result_data classification                                                                  reason  n_pass  n_fail  n_not_verifiable
+0          T005_planar             5   planar                 15:44:51          True        False     NO_RESULTS                                                          no result data       0       1                13
+1            T005_dose             5     dose      15:48:49   15:48:49          True         True    PROVISIONAL                                                           C12; C18; C20      14       0                 3
+2          T025_planar            25   planar                 15:31:40          True        False     NO_RESULTS                                                          no result data       9       1                 6
+3            T025_dose            25     dose      15:34:44   15:34:44          True         True    PROVISIONAL                                                           C12; C18; C20      14       0                 3
+4          T050_planar            50   planar      15:09:48   15:09:48         False         True    PROVISIONAL                                                                     C20      17       0                 1
+5            T050_dose            50     dose      15:23:31   15:23:31          True         True      VALIDATED  all checks pass (LIMIT items remain, see configuration_validation.csv)      21       0                 0
+6   T100_planar_104157           100   planar      10:41:57                    False         True   INCOMPATIBLE                                                              C09 failed      14       1                 2
+7   T100_planar_104733           100   planar      10:47:33   10:47:33         False         True    PROVISIONAL                                                                C13; C20      16       0                 2
+8     T100_dose_105737           100     dose      10:57:37                    False         True   INCOMPATIBLE                                                              C09 failed      15       1                 2
+9     T100_dose_110218           100     dose      11:02:18                    False         True   INCOMPATIBLE                                                  C08 failed; C09 failed      14       2                 2
+10    T100_omni_111124           100     omni      11:11:24                    False         True   INCOMPATIBLE                                                              C09 failed      14       1                 2

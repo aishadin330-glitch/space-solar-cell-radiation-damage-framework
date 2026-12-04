@@ -1,0 +1,2 @@
+statement,thickness_um,limit_from_Gy_inclusive,limit_to_Gy_exclusive,note
+CSDA-only,100,12.152217407655522,22.059963879293186,"CSDA alone would select 100 um in this range; there is NO validated MULASSIS 100 um dose to compare with (cut-incompatible run), so no claim is made about what MULASSIS would select there"

@@ -1,0 +1,2 @@
+check,expected,found,status,note
+macro file present,t005_planar_macro.txt or t005_planar_macro.txt.txt,absent,NOT_VERIFIED_MACRO_ABSENT,"beam direction (macro /gps/direction), planar fluence type and boundaries stay inferred (C13) until the macro is restored; the 15:44:51 report, MLO blocks and boundary-1 data are unaffected"

@@ -1,0 +1,134 @@
+{
+  "created_utc": "2026-12-03T13:13:19+00:00",
+  "command": "python -m src.mulassis_case paper_stack.yaml --layer coverglass --thickness-um 200 --run-id MULASSIS-ISS-T200-001 --out-dir diagnostics/benchmark_v6/mulassis_case_t200 --verify-benchmark diagnostics/benchmark_v5/paper_stack_run/benchmark_paper_stack_skeleton_20261203-000947",
+  "run_id": "MULASSIS-ISS-T200-001",
+  "case": {
+    "layer_varied": "coverglass",
+    "thickness_um": 200.0,
+    "scoring_layer": "perovskite",
+    "scoring_boundary": 4,
+    "scoring_surface": "entrance",
+    "geometry": "normal_planar",
+    "omni_to_planar_factor": 1.0,
+    "fluence_basis": "mission_total_cm2",
+    "stack": "coverglass|SiO2|200|2.2; Au|Au|0.08|19.3; graphene|graphene|0.025|2.25; perovskite|ThMA2MA2Pb3I10|0.6|1.85; MoS2|MoS2|0.03|4.78; FTO|FTO|0.4|3.38; substrate_glass|SiO2|0.3|2.2",
+    "incident_total_fluence_cm2": 8528879228.320243,
+    "energy_grid_MeV": [
+      0.01,
+      1000.0
+    ],
+    "bins_per_decade": 20,
+    "incident_nonzero_range_MeV": [
+      0.1,
+      1000.0
+    ],
+    "incident_spectrum_sha256_16": "fe999c37ffc621b3"
+  },
+  "synthetic_inputs": [
+    "E:\\An Integrated Radiation Damage Assessment Framework for Space Solar Cells\\data\\demo\\niel_proton_GaAs_SYNTHETIC.csv",
+    "E:\\An Integrated Radiation Damage Assessment Framework for Space Solar Cells\\data\\demo\\degradation_SYNTHETIC.csv"
+  ],
+  "stopping_power_sources": {
+    "coverglass": "NIST PSTAR table",
+    "Au": "NIST PSTAR table",
+    "graphene": "NIST PSTAR table",
+    "perovskite": "Bethe formula (built-in)",
+    "MoS2": "Bethe formula (built-in)",
+    "FTO": "Bethe formula (built-in)",
+    "substrate_glass": "NIST PSTAR table"
+  },
+  "software": {
+    "python": "3.12.10",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1"
+  },
+  "inputs": {
+    "config": {
+      "path": "paper_stack.yaml",
+      "sha256": "70846befad4daee7dc756e866e8afbc24ab43652f93bf49f0ccdbf83f1522877",
+      "bytes": 2698
+    },
+    "spectrum_proton": {
+      "path": "data/spenvis/protons_integral.dat",
+      "sha256": "fe999c37ffc621b38507423a4690d1ad5013910d16ade8f6e7049f1acd9b4085",
+      "bytes": 1187
+    },
+    "niel_proton": {
+      "path": "data/demo/niel_proton_GaAs_SYNTHETIC.csv",
+      "sha256": "9a0f757959a404beb0af504c3ae257b6e7272ec07494695fd2e3df3267df6528",
+      "bytes": 1152
+    },
+    "degradation": {
+      "path": "data/demo/degradation_SYNTHETIC.csv",
+      "sha256": "c79f571a64ee9d98acbb25b8a809d551f305913a076d63d1c336024669d309e0",
+      "bytes": 1041
+    },
+    "pstar_SiO2": {
+      "path": "data/reference/pstar_SiO2.csv",
+      "sha256": "75608e0b023312b7c8500c480ed8aeb2aba8ca13161e0ee4c9ffe5ceea16dd81",
+      "bytes": 9459
+    },
+    "pstar_Au": {
+      "path": "data/reference/pstar_Au.csv",
+      "sha256": "cefd8931699b158e060a6d989c101587813ca647b15826aad7fe7ef8d5a8038a",
+      "bytes": 9450
+    },
+    "pstar_graphene": {
+      "path": "data/reference/pstar_graphite.csv",
+      "sha256": "5365b882b93d9548f0f5ce5fa60889998cff78bac0187bb9bc0aa7d30b93c4b6",
+      "bytes": 9534
+    }
+  },
+  "builtin_reference": {
+    "shielded_fluence_cm2": 1171709032.7990055,
+    "dd_MeV_g": 1520697719.7030067,
+    "eol_power_W": 297.1613711560689,
+    "total_dose_active_Gy": 6.42857600380609,
+    "electronic_dose_active_Gy": 6.428576003806089,
+    "warnings": [
+      "proton: 0.11% of the fluence and 12.2% of the Dd (NIEL clamped at the table edge) reach the active layer outside the energy grid and are not counted; lower spectrum.energy_min_MeV or decide how to treat the low-energy tail"
+    ]
+  },
+  "verification": {
+    "against": "diagnostics/benchmark_v5/paper_stack_run/benchmark_paper_stack_skeleton_20261203-000947",
+    "tolerance_rel": 1e-09,
+    "checks": [
+      {
+        "quantity": "shielded_fluence_cm2",
+        "package": 1171709032.7990055,
+        "benchmark": 1171709032.7990055,
+        "rel_diff": 0.0,
+        "ok": true
+      },
+      {
+        "quantity": "dd_MeV_g",
+        "package": 1520697719.7030067,
+        "benchmark": 1520697719.7030067,
+        "rel_diff": 0.0,
+        "ok": true
+      },
+      {
+        "quantity": "eol_power_W",
+        "package": 297.1613711560689,
+        "benchmark": 297.1613711560689,
+        "rel_diff": 0.0,
+        "ok": true
+      }
+    ],
+    "all_ok": true
+  },
+  "package_files": {
+    "builtin_reference_values.csv": "be5e6da59689346b271df3b1c798e4137f8ce042d6506934ee4c74023a7c223a",
+    "builtin_run/damage.csv": "be8da5036b8ed3dbc9f6d931edf660581ff87e15330e097118274fcf2cb9b1f2",
+    "builtin_run/dose_by_layer.csv": "3c726b775b1003f192616f9a94498a603b40534b7ce2991fad54d1967d0f9007",
+    "builtin_run/lost_outside_grid_proton.csv": "fe622f05308027d250c8b8e944096d03d355a731d5cb4d663a9aba85f6a21cd2",
+    "builtin_run/remaining_vs_time.csv": "2f58e4b6a3be03e435d66dcef655fffc57c6f327e6ed03f28f9e218e31ec8c34",
+    "builtin_run/resolved_config.yaml": "502979b8d5461604949ba5cb420a539611a95b231b837be9c457ecf18a3f6afe",
+    "builtin_run/spectra_proton.csv": "06032f50a533409bda7f229761a1776f893f781b9fa9fdba19008c4aace7fe83",
+    "builtin_shielded_spectrum_at_entrance.csv": "78ae27e8996424d6e2c05bde50b1b104f487cf66e00f6f7b44aa3b959fb46bdd",
+    "CASE_SPEC.md": "521c8080a4bc597a210ed47500d5581e088b40b8a910ec0bb6364ebff232f7a6",
+    "header_dose_by_layer.txt": "b9997b031834fc96587d007ba3756d5eb5a0026cdb688bac0c8bef95eb83c321",
+    "header_shielded_proton.txt": "ec7ae9fb239fd750c69e138eeb529592cce73e17d47bfaf7ae46591c164ddae8",
+    "incident_proton_spectrum.csv": "a756b17762720053fc2ab7b1ef69489d0113b99acab2c1004b4d11496b8a83a1"
+  }
+}

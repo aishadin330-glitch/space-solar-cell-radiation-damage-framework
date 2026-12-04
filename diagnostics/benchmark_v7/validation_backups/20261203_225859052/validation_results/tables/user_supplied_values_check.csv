@@ -1,0 +1,13 @@
+quantity,thickness_um,user_value,traceable_value,source,status
+perovskite dose Gy,5,100.0819,100.0819,diagnostics/benchmark_v7/native_exports/t05/t005_native_exports.zip::diagnostics/benchmark_v7/native_exports/t005/t005_dose_mlo.txt,MATCHES native dose .mlo (rad x 0.01)
+"perovskite dose rad (value, error)",5,"(10008.19, 13.20519)","(np.float64(10008.19), np.float64(13.20519))",diagnostics/benchmark_v7/native_exports/t05/t005_native_exports.zip::diagnostics/benchmark_v7/native_exports/t005/t005_dose_mlo.txt,MATCHES native dose .mlo
+CSDA forward fluence cm-2,5,5940000000.0,5936120534.031701,recomputed here (ppd 51200),agrees within 3-digit rounding
+'preliminary MULASSIS' forward fluence cm-2,5,5821309000.0,,none: t005_planar_mlo/mlr missing,"UNVERIFIED, NOT USED in any table or figure"
+perovskite dose Gy,25,37.85787,37.85787,diagnostics/benchmark_v7/native_exports/t025/t025_native_exports.zip::t025/t025_dose_mlo.txt,MATCHES native dose .mlo (rad x 0.01)
+"perovskite dose rad (value, error)",25,"(3785.787, 7.809316)","(np.float64(3785.787), np.float64(7.809316))",diagnostics/benchmark_v7/native_exports/t025/t025_native_exports.zip::t025/t025_dose_mlo.txt,MATCHES native dose .mlo
+CSDA forward fluence cm-2,25,3390000000.0,3390017764.0038557,recomputed here (ppd 51200),agrees within 3-digit rounding
+'preliminary MULASSIS' forward fluence cm-2,25,3332913000.0,,none: t025_planar_mlo/mlr missing,"UNVERIFIED, NOT USED in any table or figure"
+perovskite dose Gy,50,24.59494,24.59494,diagnostics/benchmark_v7/native_exports/t050/t050_dose_mlo.txt,MATCHES native dose .mlo (rad x 0.01)
+"perovskite dose rad (value, error)",50,"(2459.494, 6.126591)","(np.float64(2459.494), np.float64(6.126591))",diagnostics/benchmark_v7/native_exports/t050/t050_dose_mlo.txt,MATCHES native dose .mlo
+CSDA forward fluence cm-2,50,2550000000.0,2553657627.3363705,recomputed here (ppd 51200),agrees within 3-digit rounding
+'preliminary MULASSIS' forward fluence cm-2,50,2500941000.0,2500941151.0,diagnostics/benchmark_v7/validation_results/processed_data/provenance/pasted_50um_planar_text.txt,"MATCHES the pasted 50 um planar text (b4, 0-90 deg) to 1e-7; non-native, the native .mlo is 0 bytes"

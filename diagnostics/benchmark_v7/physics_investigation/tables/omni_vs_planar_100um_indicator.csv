@@ -1,0 +1,2 @@
+thickness_um,run_planar,run_omni,forward_fluence_omni_over_planar,perovskite_dose_omni_over_planar_reference_stopping,note
+100,10:47:33,11:11:24,0.0048332206908510145,0.01833819465284625,indicator only: the omnidirectional and planar blocks come from different 100 um runs whose production cuts were not verified compatible; the omnidirectional fluence weights each crossing by 1/cos(theta)

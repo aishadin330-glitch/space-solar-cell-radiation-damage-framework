@@ -1,0 +1,158 @@
+{
+  "config": "paper_stack_skeleton",
+  "layer_varied": "coverglass",
+  "candidates_um": [
+    5.0,
+    25.0,
+    50.0,
+    100.0,
+    200.0
+  ],
+  "requirement_W": 263.17,
+  "requirement_is_illustrative": true,
+  "bol_power_W": 313.3,
+  "convergence_source": "diagnostics/benchmark_v5/paper_stack_run/benchmark_paper_stack_skeleton_20261203-000947/convergence.csv",
+  "synthetic_inputs": [
+    "niel_proton_GaAs_SYNTHETIC.csv",
+    "degradation_SYNTHETIC.csv"
+  ],
+  "warnings": {
+    "csda_t5": [
+      "proton: 1.64% of the fluence and 28.3% of the Dd (NIEL clamped at the table edge) reach the active layer outside the energy grid and are not counted; lower spectrum.energy_min_MeV or decide how to treat the low-energy tail"
+    ],
+    "csda_t25": [
+      "proton: 0.47% of the fluence and 18.1% of the Dd (NIEL clamped at the table edge) reach the active layer outside the energy grid and are not counted; lower spectrum.energy_min_MeV or decide how to treat the low-energy tail"
+    ],
+    "csda_t50": [
+      "proton: 0.32% of the fluence and 15.7% of the Dd (NIEL clamped at the table edge) reach the active layer outside the energy grid and are not counted; lower spectrum.energy_min_MeV or decide how to treat the low-energy tail"
+    ],
+    "csda_t100": [
+      "proton: 0.12% of the fluence and 9.4% of the Dd (NIEL clamped at the table edge) reach the active layer outside the energy grid and are not counted; lower spectrum.energy_min_MeV or decide how to treat the low-energy tail"
+    ],
+    "csda_t200": [
+      "proton: 0.11% of the fluence and 12.2% of the Dd (NIEL clamped at the table edge) reach the active layer outside the energy grid and are not counted; lower spectrum.energy_min_MeV or decide how to treat the low-energy tail"
+    ],
+    "mulassis_t100": []
+  },
+  "methods": {
+    "csda": {
+      "available": true,
+      "outcome": "selected",
+      "selected": 100.0,
+      "reason": "100 um passes and every thinner candidate fails",
+      "scenario_robust": true,
+      "statuses": {
+        "5": {
+          "status": "fail",
+          "reason": ""
+        },
+        "25": {
+          "status": "fail",
+          "reason": ""
+        },
+        "50": {
+          "status": "fail",
+          "reason": ""
+        },
+        "100": {
+          "status": "pass",
+          "reason": ""
+        },
+        "200": {
+          "status": "pass",
+          "reason": ""
+        }
+      },
+      "ignored_unresolved_thicker": [],
+      "scenario_selections": {
+        "stopping x0.95, tail excluded": {
+          "selected": 100.0,
+          "outcome": "selected"
+        },
+        "stopping x0.95, tail counted": {
+          "selected": 100.0,
+          "outcome": "selected"
+        },
+        "stopping x1, tail excluded": {
+          "selected": 100.0,
+          "outcome": "selected"
+        },
+        "stopping x1, tail counted": {
+          "selected": 100.0,
+          "outcome": "selected"
+        },
+        "stopping x1.05, tail excluded": {
+          "selected": 100.0,
+          "outcome": "selected"
+        },
+        "stopping x1.05, tail counted": {
+          "selected": 100.0,
+          "outcome": "selected"
+        }
+      }
+    },
+    "mulassis": {
+      "available": true,
+      "outcome": "unresolved",
+      "selected": null,
+      "reason": "5 um is unresolved (no result for this thickness: no matched MULASSIS export directory); it could be the minimum, so no thinner/thicker choice is definitive",
+      "scenario_robust": null,
+      "ignored_unresolved_thicker": [],
+      "statuses": {
+        "5": {
+          "status": "unresolved",
+          "reason": "no result for this thickness: no matched MULASSIS export directory"
+        },
+        "25": {
+          "status": "unresolved",
+          "reason": "no result for this thickness: no matched MULASSIS export directory"
+        },
+        "50": {
+          "status": "unresolved",
+          "reason": "no result for this thickness: no matched MULASSIS export directory"
+        },
+        "100": {
+          "status": "pass",
+          "reason": ""
+        },
+        "200": {
+          "status": "unresolved",
+          "reason": "no result for this thickness: no matched MULASSIS export directory"
+        }
+      },
+      "coverage": {
+        "valid": [
+          100.0
+        ],
+        "missing": [
+          5.0,
+          25.0,
+          50.0,
+          200.0
+        ],
+        "rejected": {}
+      },
+      "spectrum_comparison": {
+        "100": {
+          "total_csda_cm2": 1735925213.6714046,
+          "total_mulassis_cm2": 1705814533.900012,
+          "total_ratio": 0.9826543911372139,
+          "below_1MeV_csda_cm2": 130687279.34838313,
+          "below_1MeV_mulassis_cm2": 121920446.90000063,
+          "below_0p5MeV_csda_cm2": 41417904.1819323,
+          "below_0p5MeV_mulassis_cm2": 38721246.90000014,
+          "dd_total_csda": 3185299672.303798,
+          "dd_total_mulassis": 2828996255.789473,
+          "dd_below_1MeV_share_csda": 0.4248307450025305,
+          "dd_below_1MeV_share_mulassis": 0.3689636415087684,
+          "lowest_energy_bin_above_1pct_of_peak_csda_MeV": 0.07079457843841393,
+          "lowest_energy_bin_above_1pct_of_peak_mulassis_MeV": 0.07943282347242832
+        }
+      }
+    }
+  },
+  "agreement": {
+    "verdict": "cannot be established",
+    "reason": "MULASSIS: unresolved (5 um is unresolved (no result for this thickness: no matched MULASSIS export directory); it could be the minimum, so no thinner/thicker choice is definitive)"
+  }
+}

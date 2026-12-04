@@ -1,0 +1,10 @@
+input_varied,value,eta_pct,Voc_V,Jsc_mA_cm2,FF_pct
+"none (reference: 450 nm, NT 1e14)",-,12.7152,1.151433,26.71268471,56.23830000000001
+interface defect density cm-2 (Table S1 missing),100000000.0,14.5703,1.243666,26.75232074,59.5758
+interface defect density cm-2 (Table S1 missing),1000000000000.0,10.0876,1.074848,25.36332014,50.33879999999999
+absorption alpha0 cm-1 (measured curves missing),50000.0,10.2822,1.142656,21.20106519,57.7406
+absorption alpha0 cm-1 (measured curves missing),200000.0,12.9746,1.160579,28.89023685,52.6422
+contact recombination velocity cm/s (not stated),100000.0,12.713,1.150431,26.7144176,56.2739
+temperature K (27 C vs the 290 K of Fig. 4a); rerun after fixing the script order,290,12.7427,1.151647,26.72836088,56.31660000000001
+series resistance ohm cm2 (optimised value in Table S2),2.0,13.4702,1.151433,26.79789265,59.3885
+shunt resistance ohm cm2 (optimised value in Table S2),100000.0,13.1418,1.161542,26.81819872,57.392900000000004

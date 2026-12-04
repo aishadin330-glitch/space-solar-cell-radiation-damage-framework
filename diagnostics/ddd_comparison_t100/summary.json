@@ -1,0 +1,24 @@
+{
+ "match_verified": false,
+ "unverified_items": [
+  "AP9 source spectrum shape, bin by bin",
+  "Boundary index 4 = entrance of the perovskite"
+ ],
+ "nominal_points_per_decade": 204800,
+ "model_below_grid_fluence_cm2_not_counted": 2485692.9451220175,
+ "effective_coverglass_scale": {
+  "coverglass_areal_density_factor": 1.0350967407226563,
+  "fluence_model_cm2": 1705764191.6633234,
+  "fluence_mulassis_planar_cm2": 1705814533.9,
+  "pct_diff_ddd_coulomb_srim": 7.050774376418367,
+  "pct_diff_ddd_total_srim": 7.009243284227273,
+  "pct_diff_ddd_coulomb_aimd": 7.176769399839067,
+  "pct_diff_ddd_total_aimd": 7.139353172613139
+ },
+ "pairing_A_pct_diff": {
+  "coulomb_srim": 9.720642384054546,
+  "total_srim": 9.667851719444197,
+  "coulomb_aimd": 9.852410878322093,
+  "total_aimd": 9.804991480513547
+ }
+}

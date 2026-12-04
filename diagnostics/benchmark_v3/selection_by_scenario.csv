@@ -1,0 +1,9 @@
+glass_stopping_scale,tail,selected_thickness_um,outcome,statuses
+0.93,counted_clamped_NIEL,25,selected,5:fail 25:pass 50:pass 100:pass 200:pass
+0.93,excluded,25,selected,5:fail 25:pass 50:pass 100:pass 200:pass
+1.0,counted_clamped_NIEL,25,selected,5:fail 25:pass 50:pass 100:pass 200:pass
+1.0,excluded,25,selected,5:fail 25:pass 50:pass 100:pass 200:pass
+1.28,counted_clamped_NIEL,25,selected,5:fail 25:pass 50:pass 100:pass 200:pass
+1.28,excluded,25,selected,5:fail 25:pass 50:pass 100:pass 200:pass
+1.5,counted_clamped_NIEL,25,selected,5:fail 25:pass 50:pass 100:pass 200:pass
+1.5,excluded,25,selected,5:fail 25:pass 50:pass 100:pass 200:pass

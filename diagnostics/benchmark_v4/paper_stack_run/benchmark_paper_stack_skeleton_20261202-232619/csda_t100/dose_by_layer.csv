@@ -1,0 +1,8 @@
+layer,particle,dose_Gy
+coverglass,proton,61.44386254733362
+Au,proton,8.243089899059914
+graphene,proton,26.196432524852597
+perovskite,proton,12.152224699771693
+MoS2,proton,15.227280773378137
+FTO,proton,13.738001317710115
+substrate_glass,proton,22.04516228011872

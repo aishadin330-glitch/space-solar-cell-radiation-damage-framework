@@ -1,0 +1,12 @@
+limit_Gy,original CSDA | primary,original CSDA | sens. +100um,alternative CSDA (Bragg PSTAR) | primary,alternative CSDA (Bragg PSTAR) | sens. +100um,MULASSIS | primary,MULASSIS | sens. +100um
+20.0,none passes,100 um,none passes,100 um,none passes,100 um
+22.06,50 um,50 um,none passes,100 um,none passes,100 um
+24.0,50 um,50 um,none passes,100 um,none passes,100 um
+30.0,50 um,50 um,50 um,50 um,50 um,50 um
+35.0,25 um,25 um,50 um,50 um,50 um,50 um
+37.5,25 um,25 um,25 um,25 um,50 um,50 um
+50.0,25 um,25 um,25 um,25 um,25 um,25 um
+75.0,5 um,5 um,25 um,25 um,25 um,25 um
+90.0,5 um,5 um,25 um,25 um,25 um,25 um
+100.0,5 um,5 um,5 um,5 um,25 um,25 um
+150.0,5 um,5 um,5 um,5 um,5 um,5 um

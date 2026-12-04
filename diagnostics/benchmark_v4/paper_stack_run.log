@@ -1,0 +1,4 @@
+built-in: selected 100.0 | robust to low-energy scenarios: True
+MULASSIS: not evaluated: no --mulassis-dir given: no matched MULASSIS export
+agreement: cannot be established: MULASSIS: not available (no --mulassis-dir given: no matched MULASSIS export)
+diagnostics\benchmark_v4\paper_stack_run\benchmark_paper_stack_skeleton_20261202-232619

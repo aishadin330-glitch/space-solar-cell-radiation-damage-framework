@@ -1,0 +1,51 @@
+study:
+  name: demo_synthetic_baseline
+  description: Pipeline smoke case - not a real orbit or cell
+mission:
+  orbit_type: LEO
+  duration_years: 5
+  spectra:
+  - particle: proton
+    type: differential
+    file: E:\An Integrated Radiation Damage Assessment Framework for Space Solar Cells\data\demo\protons_SYNTHETIC.dat
+cell:
+  technology: triple_junction
+  active_layer: active_junctions
+  layers:
+  - name: coverglass
+    material: SiO2
+    thickness_um: 100.0
+    density_g_cm3: 2.2
+  - name: adhesive
+    material: silicone
+    thickness_um: 25
+    density_g_cm3: 1.1
+  - name: active_junctions
+    material: GaAs
+    thickness_um: 5
+    density_g_cm3: 5.32
+  - name: substrate
+    material: Ge
+    thickness_um: 140
+    density_g_cm3: 5.32
+spectrum:
+  energy_min_MeV: 0.01
+  energy_max_MeV: 1000
+  bins_per_decade: 10
+  rebin_tolerance: 0.01
+transport:
+  mode: csda
+  omni_to_planar_factor: 1.0
+  points_per_decade: 6400
+damage:
+  method: NRL_Dd
+  niel_files:
+    proton: E:\An Integrated Radiation Damage Assessment Framework for Space Solar
+      Cells\data\demo\niel_proton_GaAs_SYNTHETIC.csv
+  degradation_file: E:\An Integrated Radiation Damage Assessment Framework for Space
+    Solar Cells\data\demo\degradation_SYNTHETIC.csv
+array:
+  bol_power_W: 100
+run:
+  output_dir: E:\An Integrated Radiation Damage Assessment Framework for Space Solar
+    Cells\results

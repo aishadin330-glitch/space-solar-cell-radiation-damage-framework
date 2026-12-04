@@ -1,0 +1,119 @@
+hypothetical_limit_Gy,candidate_set,original CSDA,alternative CSDA,alt envelope low,alt envelope high,"alt ICRU49 I,S variant",alt ICRU49 elemental variant,MULASSIS
+12.003991,"primary {5, 10, 25, 50, 75} um",none passes,none passes,none passes,none passes,none passes,none passes,none passes
+12.003991,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",none passes,none passes,100 um,none passes,none passes,none passes,none passes
+12.152217,"primary {5, 10, 25, 50, 75} um",none passes,none passes,none passes,none passes,none passes,none passes,none passes
+12.152217,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",none passes,none passes,100 um,none passes,none passes,none passes,none passes
+12.664095,"primary {5, 10, 25, 50, 75} um",none passes,none passes,none passes,none passes,none passes,none passes,none passes
+12.664095,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",100 um,100 um,100 um,none passes,none passes,none passes,none passes
+12.817535,"primary {5, 10, 25, 50, 75} um",none passes,none passes,none passes,none passes,none passes,none passes,none passes
+12.817535,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",100 um,100 um,100 um,none passes,100 um,none passes,none passes
+12.825,"primary {5, 10, 25, 50, 75} um",none passes,none passes,none passes,none passes,none passes,none passes,none passes
+12.825,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",100 um,100 um,100 um,none passes,100 um,none passes,none passes
+12.83444,"primary {5, 10, 25, 50, 75} um",none passes,none passes,none passes,none passes,none passes,none passes,none passes
+12.83444,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",100 um,100 um,100 um,none passes,100 um,none passes,100 um
+13.323784,"primary {5, 10, 25, 50, 75} um",none passes,none passes,none passes,none passes,none passes,none passes,none passes
+13.323784,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",100 um,100 um,100 um,100 um,100 um,100 um,100 um
+15.641009,"primary {5, 10, 25, 50, 75} um",75 um,none passes,none passes,none passes,none passes,none passes,none passes
+15.641009,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",75 um,100 um,100 um,100 um,100 um,100 um,100 um
+15.904456,"primary {5, 10, 25, 50, 75} um",75 um,none passes,75 um,none passes,none passes,none passes,none passes
+15.904456,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",75 um,100 um,75 um,100 um,100 um,100 um,100 um
+16.811048,"primary {5, 10, 25, 50, 75} um",75 um,75 um,75 um,none passes,none passes,none passes,none passes
+16.811048,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",75 um,75 um,75 um,100 um,100 um,100 um,100 um
+16.84219,"primary {5, 10, 25, 50, 75} um",75 um,75 um,75 um,none passes,none passes,none passes,75 um
+16.84219,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",75 um,75 um,75 um,100 um,100 um,100 um,75 um
+17.031848,"primary {5, 10, 25, 50, 75} um",75 um,75 um,75 um,none passes,75 um,none passes,75 um
+17.031848,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",75 um,75 um,75 um,100 um,75 um,100 um,75 um
+17.045771,"primary {5, 10, 25, 50, 75} um",75 um,75 um,75 um,none passes,75 um,75 um,75 um
+17.045771,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",75 um,75 um,75 um,100 um,75 um,75 um,75 um
+17.716859,"primary {5, 10, 25, 50, 75} um",75 um,75 um,75 um,75 um,75 um,75 um,75 um
+17.716859,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",75 um,75 um,75 um,75 um,75 um,75 um,75 um
+20.0,"primary {5, 10, 25, 50, 75} um",75 um,75 um,75 um,75 um,75 um,75 um,75 um
+20.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",75 um,75 um,75 um,75 um,75 um,75 um,75 um
+22.059964,"primary {5, 10, 25, 50, 75} um",50 um,75 um,75 um,75 um,75 um,75 um,75 um
+22.059964,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,75 um,75 um,75 um,75 um,75 um,75 um
+22.06,"primary {5, 10, 25, 50, 75} um",50 um,75 um,75 um,75 um,75 um,75 um,75 um
+22.06,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,75 um,75 um,75 um,75 um,75 um,75 um
+23.0,"primary {5, 10, 25, 50, 75} um",50 um,75 um,75 um,75 um,75 um,75 um,75 um
+23.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,75 um,75 um,75 um,75 um,75 um,75 um
+23.169228,"primary {5, 10, 25, 50, 75} um",50 um,75 um,50 um,75 um,75 um,75 um,75 um
+23.169228,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,75 um,50 um,75 um,75 um,75 um,75 um
+24.0,"primary {5, 10, 25, 50, 75} um",50 um,75 um,50 um,75 um,75 um,75 um,75 um
+24.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,75 um,50 um,75 um,75 um,75 um,75 um
+24.542635,"primary {5, 10, 25, 50, 75} um",50 um,75 um,50 um,75 um,75 um,75 um,75 um
+24.542635,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,75 um,50 um,75 um,75 um,75 um,75 um
+24.59494,"primary {5, 10, 25, 50, 75} um",50 um,50 um,50 um,75 um,75 um,75 um,50 um
+24.59494,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,50 um,50 um,75 um,75 um,75 um,50 um
+24.892039,"primary {5, 10, 25, 50, 75} um",50 um,50 um,50 um,75 um,50 um,75 um,50 um
+24.892039,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,50 um,50 um,75 um,50 um,75 um,50 um
+24.899198,"primary {5, 10, 25, 50, 75} um",50 um,50 um,50 um,75 um,50 um,75 um,50 um
+24.899198,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,50 um,50 um,75 um,50 um,75 um,50 um
+25.0,"primary {5, 10, 25, 50, 75} um",50 um,50 um,50 um,75 um,50 um,50 um,50 um
+25.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,50 um,50 um,75 um,50 um,50 um,50 um
+25.914559,"primary {5, 10, 25, 50, 75} um",50 um,50 um,50 um,50 um,50 um,50 um,50 um
+25.914559,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,50 um,50 um,50 um,50 um,50 um,50 um
+30.0,"primary {5, 10, 25, 50, 75} um",50 um,50 um,50 um,50 um,50 um,50 um,50 um
+30.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,50 um,50 um,50 um,50 um,50 um,50 um
+32.514363,"primary {5, 10, 25, 50, 75} um",50 um,50 um,50 um,50 um,50 um,50 um,50 um
+32.514363,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",50 um,50 um,50 um,50 um,50 um,50 um,50 um
+35.0,"primary {5, 10, 25, 50, 75} um",25 um,50 um,50 um,50 um,50 um,50 um,50 um
+35.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",25 um,50 um,50 um,50 um,50 um,50 um,50 um
+35.15696,"primary {5, 10, 25, 50, 75} um",25 um,50 um,50 um,50 um,50 um,50 um,50 um
+35.15696,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",25 um,50 um,50 um,50 um,50 um,50 um,50 um
+37.297698,"primary {5, 10, 25, 50, 75} um",25 um,50 um,25 um,50 um,50 um,50 um,50 um
+37.297698,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",25 um,50 um,25 um,50 um,50 um,50 um,50 um
+37.5,"primary {5, 10, 25, 50, 75} um",25 um,25 um,25 um,50 um,50 um,50 um,50 um
+37.5,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",25 um,25 um,25 um,50 um,50 um,50 um,50 um
+37.845008,"primary {5, 10, 25, 50, 75} um",25 um,25 um,25 um,50 um,50 um,50 um,50 um
+37.845008,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",25 um,25 um,25 um,50 um,50 um,50 um,50 um
+37.850605,"primary {5, 10, 25, 50, 75} um",25 um,25 um,25 um,50 um,50 um,25 um,50 um
+37.850605,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",25 um,25 um,25 um,50 um,50 um,25 um,50 um
+37.85787,"primary {5, 10, 25, 50, 75} um",25 um,25 um,25 um,50 um,25 um,25 um,25 um
+37.85787,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",25 um,25 um,25 um,50 um,25 um,25 um,25 um
+39.434805,"primary {5, 10, 25, 50, 75} um",25 um,25 um,25 um,50 um,25 um,25 um,25 um
+39.434805,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",25 um,25 um,25 um,50 um,25 um,25 um,25 um
+40.0,"primary {5, 10, 25, 50, 75} um",25 um,25 um,25 um,25 um,25 um,25 um,25 um
+40.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",25 um,25 um,25 um,25 um,25 um,25 um,25 um
+50.0,"primary {5, 10, 25, 50, 75} um",25 um,25 um,25 um,25 um,25 um,25 um,25 um
+50.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",25 um,25 um,25 um,25 um,25 um,25 um,25 um
+52.254319,"primary {5, 10, 25, 50, 75} um",10 um,25 um,25 um,25 um,25 um,25 um,25 um
+52.254319,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",10 um,25 um,25 um,25 um,25 um,25 um,25 um
+60.0,"primary {5, 10, 25, 50, 75} um",10 um,25 um,25 um,25 um,25 um,25 um,25 um
+60.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",10 um,25 um,25 um,25 um,25 um,25 um,25 um
+62.650894,"primary {5, 10, 25, 50, 75} um",10 um,25 um,10 um,25 um,25 um,25 um,25 um
+62.650894,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",10 um,25 um,10 um,25 um,25 um,25 um,25 um
+66.832475,"primary {5, 10, 25, 50, 75} um",10 um,25 um,10 um,25 um,25 um,25 um,25 um
+66.832475,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",10 um,25 um,10 um,25 um,25 um,25 um,25 um
+67.79962,"primary {5, 10, 25, 50, 75} um",10 um,10 um,10 um,25 um,25 um,25 um,25 um
+67.79962,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",10 um,10 um,10 um,25 um,25 um,25 um,25 um
+67.938137,"primary {5, 10, 25, 50, 75} um",10 um,10 um,10 um,25 um,25 um,10 um,25 um
+67.938137,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",10 um,10 um,10 um,25 um,25 um,10 um,25 um
+68.56641,"primary {5, 10, 25, 50, 75} um",10 um,10 um,10 um,25 um,10 um,10 um,10 um
+68.56641,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",10 um,10 um,10 um,25 um,10 um,10 um,10 um
+68.775011,"primary {5, 10, 25, 50, 75} um",10 um,10 um,10 um,25 um,10 um,10 um,10 um
+68.775011,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",10 um,10 um,10 um,25 um,10 um,10 um,10 um
+70.0,"primary {5, 10, 25, 50, 75} um",5 um,10 um,10 um,25 um,10 um,10 um,10 um
+70.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,10 um,10 um,25 um,10 um,10 um,10 um
+71.002485,"primary {5, 10, 25, 50, 75} um",5 um,10 um,10 um,25 um,10 um,10 um,10 um
+71.002485,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,10 um,10 um,25 um,10 um,10 um,10 um
+75.0,"primary {5, 10, 25, 50, 75} um",5 um,10 um,10 um,10 um,10 um,10 um,10 um
+75.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,10 um,10 um,10 um,10 um,10 um,10 um
+89.988631,"primary {5, 10, 25, 50, 75} um",5 um,10 um,10 um,10 um,10 um,10 um,10 um
+89.988631,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,10 um,10 um,10 um,10 um,10 um,10 um
+90.0,"primary {5, 10, 25, 50, 75} um",5 um,10 um,5 um,10 um,10 um,10 um,10 um
+90.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,10 um,5 um,10 um,10 um,10 um,10 um
+96.340633,"primary {5, 10, 25, 50, 75} um",5 um,5 um,5 um,10 um,10 um,10 um,10 um
+96.340633,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,5 um,5 um,10 um,10 um,10 um,10 um
+97.70019,"primary {5, 10, 25, 50, 75} um",5 um,5 um,5 um,10 um,10 um,10 um,10 um
+97.70019,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,5 um,5 um,10 um,10 um,10 um,10 um
+98.038307,"primary {5, 10, 25, 50, 75} um",5 um,5 um,5 um,10 um,10 um,5 um,10 um
+98.038307,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,5 um,5 um,10 um,10 um,5 um,10 um
+100.0,"primary {5, 10, 25, 50, 75} um",5 um,5 um,5 um,10 um,5 um,5 um,10 um
+100.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,5 um,5 um,10 um,5 um,5 um,10 um
+100.0819,"primary {5, 10, 25, 50, 75} um",5 um,5 um,5 um,10 um,5 um,5 um,5 um
+100.0819,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,5 um,5 um,10 um,5 um,5 um,5 um
+102.667324,"primary {5, 10, 25, 50, 75} um",5 um,5 um,5 um,10 um,5 um,5 um,5 um
+102.667324,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,5 um,5 um,10 um,5 um,5 um,5 um
+120.0,"primary {5, 10, 25, 50, 75} um",5 um,5 um,5 um,5 um,5 um,5 um,5 um
+120.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,5 um,5 um,5 um,5 um,5 um,5 um
+150.0,"primary {5, 10, 25, 50, 75} um",5 um,5 um,5 um,5 um,5 um,5 um,5 um
+150.0,"sensitivity {5, 10, 25, 50, 75, 100} um (100 um MULASSIS dose CONDITIONALLY COMPATIBLE)",5 um,5 um,5 um,5 um,5 um,5 um,5 um

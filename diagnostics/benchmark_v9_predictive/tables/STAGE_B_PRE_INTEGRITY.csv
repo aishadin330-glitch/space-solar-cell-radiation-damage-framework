@@ -1,0 +1,10 @@
+check,evidence,result,note
+"model freeze (218 files), prediction manifest (16 files), ledger, reproduction of the frozen predictions",s03_verify_freeze.py --reproduce,PASS,ALL VERIFIED
+acceptance criteria unchanged since locking,ledger 2026-12-03T23:12:49Z,PASS,abb9065c3cce1b09d59af4a1a966e19a93b51d2aacb612a5548adfa8badcb8a8
+erratum 1 unchanged,ledger,PASS,943fb1ce91e7a681ec40786421fc1bd7fab2f710881606ad43a3b55d7d508997
+ordering in the ledger: freeze <= criteria < predictions,2026-12-03T23:11:25Z <= 2026-12-03T23:12:49Z < 2026-12-03T23:13:44Z,PASS,
+twelve native files present,12 found; two carry a doubled .txt.txt extension (kept unrenamed); extra files []; zip files 0,PASS,NATIVE_INPUT_MANIFEST.sha256
+"run stamps equal in MLO, MLR and the user's list; runtimes equal",stamps equal: True; runtimes equal: True,PASS,
+time zone of the SPENVIS stamps,"local machine UTC+6; if the stamps were UTC the files would have been saved BEFORE the runs were created (lag -57 to -51 min); with server = UTC+1 (CET, Brussels in December) the save lags are 2.8 to 8.7 min",INFERRED UTC+1,server offset not recorded in any file; inference from the file save times
+predictions and criteria precede every new simulation,"predictions 2026-12-03T23:13:44Z UTC; earliest run stamp Fri Dec  4 08:16:39 2026 (server time) = 9.0 h after the predictions if read as UTC, 8.0 h if UTC+1; the ordering would fail only for a server offset above +9.0 h",PASS (given the inferred offset),the simulations were run after the Stage A hand-over by construction of the workflow
+standalone GPS source macro (spenvis_gps.g4mac) available,"not found in the repository, Downloads, Desktop, Documents or D:/Study",NOT AVAILABLE,see Deviation B

@@ -1,0 +1,49 @@
+# DEMO configuration. Orbit, cell and all data files are SYNTHETIC placeholders (see data/demo).
+# Replace them with your baseline orbit/cell before reporting anything.
+study:
+  name: "demo_synthetic_baseline"
+  description: "Pipeline smoke case - not a real orbit or cell"
+
+mission:
+  orbit_type: "LEO"            # informational; the spectrum files define the environment
+  duration_years: 5
+  spectra:
+    - particle: proton
+      type: differential        # differential (cm-2 MeV-1) or integral (cm-2); never guessed
+      file: data/demo/protons_SYNTHETIC.dat
+      # energy_col: 0
+      # value_col: 1
+
+cell:
+  technology: "triple_junction"
+  active_layer: active_junctions   # damage is evaluated for the spectrum entering this layer
+  layers:                          # front (sun side) first
+    - {name: coverglass, material: SiO2, thickness_um: 100, density_g_cm3: 2.20}
+    - {name: adhesive, material: silicone, thickness_um: 25, density_g_cm3: 1.10}
+    - {name: active_junctions, material: GaAs, thickness_um: 5, density_g_cm3: 5.32}
+    - {name: substrate, material: Ge, thickness_um: 140, density_g_cm3: 5.32}
+
+spectrum:
+  energy_min_MeV: 0.01
+  energy_max_MeV: 1000
+  bins_per_decade: 10
+  rebin_tolerance: 0.01
+
+transport:
+  mode: csda                       # csda = built-in stand-in (protons only); import = MULASSIS CSVs
+  # Isotropic omnidirectional fluence vs planar source. 1.0 = treat as normally incident (conservative);
+  # 0.25 = fluence through one face of a flat plate. A physics decision: state it in the thesis.
+  omni_to_planar_factor: 1.0
+
+damage:
+  method: NRL_Dd
+  niel_files:
+    proton: data/demo/niel_proton_GaAs_SYNTHETIC.csv
+  degradation_file: data/demo/degradation_SYNTHETIC.csv
+  # ref_electron_niel_MeV_cm2_g: 1.0e-3   # optional: enables equivalent 1 MeV electron fluence
+
+array:
+  bol_power_W: 100
+
+run:
+  output_dir: results

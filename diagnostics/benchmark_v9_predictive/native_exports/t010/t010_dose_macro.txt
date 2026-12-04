@@ -1,0 +1,84 @@
+# SPENVIS generated macrofile for MULASSIS
+/geometry/layer/delete  0
+/geometry/material/add Silicon_dioxide Si-O2    2.200E+00
+/geometry/material/add Gold Au    1.930E+01
+/geometry/material/add Graphene C    2.250E+00
+/geometry/material/add MoS2 Mo-S2    4.780E+00
+/geometry/material/add ThMA2MA2Pb3I10 C12-H28-N4-S2-Pb3-I10    1.850E+00
+/geometry/material/add FTO_Approx Sn-O2    3.380E+00
+/geometry/layer/shape slab
+/geometry/layer/add  0 Silicon_dioxide   8    1.000E+01 um
+/geometry/layer/add  1 Gold   1    8.000E-02 um
+/geometry/layer/add  2 Graphene   1    2.500E-02 um
+/geometry/layer/add  3 ThMA2MA2Pb3I10   1    6.000E-01 um
+/geometry/layer/add  4 MoS2   1    3.000E-02 um
+/geometry/layer/add  5 FTO_Approx   1    4.000E-01 um
+/geometry/layer/add  6 Silicon_dioxide   1    3.000E-01 um
+# Total thickness =      0.011 mm
+/analysis/file spenvis
+#
+# Analysis definition
+#
+/analysis/dose/add   1
+/analysis/dose/add   2
+/analysis/dose/add   3
+/analysis/dose/add   4
+/analysis/dose/add   5
+/analysis/dose/add   6
+/analysis/dose/add   7
+/analysis/dose/unit rad
+/geometry/update
+#
+# Physics scenario
+#
+/phys/scenario QBBC
+/phys/showscen
+#
+# Global cuts-in-range
+#
+/phys/cuts/global/default    1.000E-02 um
+/phys/cuts/global/gamma    1.000E-02 um
+/phys/cuts/global/electron    1.000E-02 um
+/phys/cuts/global/positron    1.000E-02 um
+#
+# Region cuts-in-range
+#
+/phys/region/add region_01
+/phys/region/add layer region_01 1
+/phys/region/add layer region_01 2
+/phys/region/add layer region_01 3
+/phys/region/add layer region_01 4
+/phys/region/add layer region_01 5
+/phys/region/add layer region_01 6
+/phys/region/add layer region_01 7
+/phys/cuts/region/setcut region_01    1.000E-02 um
+/phys/cuts/region/cutperparticle region_01 gamma    1.000E+00 um
+/phys/cuts/region/cutperparticle region_01 e-    1.000E+00 um
+/phys/cuts/region/cutperparticle region_01 e+    1.000E+00 um
+#
+# Source definition
+#
+/control/execute spenvis_gps.g4mac
+/gps/direction    0.000E+00    0.000E+00    1.000E+00
+#
+# Normalisation
+#
+/control/multiply  NORM_FACTOR {NORM_FACTOR_SPECTRUM}{NORM_FACTOR_ANGULAR}
+/control/listAlias
+/analysis/normalise {NORM_FACTOR} cm2
+#
+# Visualisation
+#
+/vis/open DAWNFILE
+/vis/scene/create
+/vis/viewer/zoom    20.00
+/vis/viewer/set/viewpointThetaPhi 90. 180.
+/vis/viewer/set/style s
+/vis/drawVolume
+/vis/scene/endOfEventAction accumulate
+#
+# Run control
+#
+/event/printModulo     100000
+/run/cputime    1.410E+02
+/run/beamOn    1000000

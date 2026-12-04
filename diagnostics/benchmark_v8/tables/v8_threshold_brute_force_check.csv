@@ -1,0 +1,148 @@
+candidate_set,model,endpoint_dose_Gy,probe,probe_limit_Gy,selected_by_rule,selected_by_table,consistent
+"primary {5, 25, 50} um",original CSDA,68.77501123264392,just below,68.7750112326439,25.0,25.0,True
+"primary {5, 25, 50} um",original CSDA,68.77501123264392,at (inclusive),68.77501123264392,5.0,5.0,True
+"primary {5, 25, 50} um",original CSDA,68.77501123264392,just above,68.77501123264393,5.0,5.0,True
+"primary {5, 25, 50} um",original CSDA,32.51436342547536,just below,32.51436342547535,50.0,50.0,True
+"primary {5, 25, 50} um",original CSDA,32.51436342547536,at (inclusive),32.51436342547536,25.0,25.0,True
+"primary {5, 25, 50} um",original CSDA,32.51436342547536,just above,32.514363425475366,25.0,25.0,True
+"primary {5, 25, 50} um",original CSDA,22.059963879293186,just below,22.059963879293182,,,True
+"primary {5, 25, 50} um",original CSDA,22.059963879293186,at (inclusive),22.059963879293186,50.0,50.0,True
+"primary {5, 25, 50} um",original CSDA,22.059963879293186,just above,22.05996387929319,50.0,50.0,True
+"primary {5, 25, 50} um",alternative CSDA (Bragg PSTAR),96.34063289163056,just below,96.34063289163055,25.0,25.0,True
+"primary {5, 25, 50} um",alternative CSDA (Bragg PSTAR),96.34063289163056,at (inclusive),96.34063289163056,5.0,5.0,True
+"primary {5, 25, 50} um",alternative CSDA (Bragg PSTAR),96.34063289163056,just above,96.34063289163058,5.0,5.0,True
+"primary {5, 25, 50} um",alternative CSDA (Bragg PSTAR),37.29769831244074,just below,37.29769831244073,50.0,50.0,True
+"primary {5, 25, 50} um",alternative CSDA (Bragg PSTAR),37.29769831244074,at (inclusive),37.29769831244074,25.0,25.0,True
+"primary {5, 25, 50} um",alternative CSDA (Bragg PSTAR),37.29769831244074,just above,37.297698312440744,25.0,25.0,True
+"primary {5, 25, 50} um",alternative CSDA (Bragg PSTAR),24.542635193590762,just below,24.54263519359076,,,True
+"primary {5, 25, 50} um",alternative CSDA (Bragg PSTAR),24.542635193590762,at (inclusive),24.542635193590762,50.0,50.0,True
+"primary {5, 25, 50} um",alternative CSDA (Bragg PSTAR),24.542635193590762,just above,24.542635193590765,50.0,50.0,True
+"primary {5, 25, 50} um",MULASSIS,100.0819,just below,100.08189999999999,25.0,25.0,True
+"primary {5, 25, 50} um",MULASSIS,100.0819,at (inclusive),100.0819,5.0,5.0,True
+"primary {5, 25, 50} um",MULASSIS,100.0819,just above,100.08190000000002,5.0,5.0,True
+"primary {5, 25, 50} um",MULASSIS,37.85787,just below,37.85786999999999,50.0,50.0,True
+"primary {5, 25, 50} um",MULASSIS,37.85787,at (inclusive),37.85787,25.0,25.0,True
+"primary {5, 25, 50} um",MULASSIS,37.85787,just above,37.857870000000005,25.0,25.0,True
+"primary {5, 25, 50} um",MULASSIS,24.59494,just below,24.594939999999998,,,True
+"primary {5, 25, 50} um",MULASSIS,24.59494,at (inclusive),24.59494,50.0,50.0,True
+"primary {5, 25, 50} um",MULASSIS,24.59494,just above,24.594940000000005,50.0,50.0,True
+"primary {5, 25, 50} um",alt envelope low (S x (1 - r)),89.98863115851849,just below,89.98863115851847,25.0,25.0,True
+"primary {5, 25, 50} um",alt envelope low (S x (1 - r)),89.98863115851849,at (inclusive),89.98863115851849,5.0,5.0,True
+"primary {5, 25, 50} um",alt envelope low (S x (1 - r)),89.98863115851849,just above,89.9886311585185,5.0,5.0,True
+"primary {5, 25, 50} um",alt envelope low (S x (1 - r)),35.15696044664564,just below,35.156960446645634,50.0,50.0,True
+"primary {5, 25, 50} um",alt envelope low (S x (1 - r)),35.15696044664564,at (inclusive),35.15696044664564,25.0,25.0,True
+"primary {5, 25, 50} um",alt envelope low (S x (1 - r)),35.15696044664564,just above,35.15696044664565,25.0,25.0,True
+"primary {5, 25, 50} um",alt envelope low (S x (1 - r)),23.169227574375217,just below,23.169227574375213,,,True
+"primary {5, 25, 50} um",alt envelope low (S x (1 - r)),23.169227574375217,at (inclusive),23.169227574375217,50.0,50.0,True
+"primary {5, 25, 50} um",alt envelope low (S x (1 - r)),23.169227574375217,just above,23.16922757437522,50.0,50.0,True
+"primary {5, 25, 50} um",alt envelope high (S x (1 + r)),102.6673241698807,just below,102.66732416988069,25.0,25.0,True
+"primary {5, 25, 50} um",alt envelope high (S x (1 + r)),102.6673241698807,at (inclusive),102.6673241698807,5.0,5.0,True
+"primary {5, 25, 50} um",alt envelope high (S x (1 + r)),102.6673241698807,just above,102.66732416988071,5.0,5.0,True
+"primary {5, 25, 50} um",alt envelope high (S x (1 + r)),39.43480549549883,just below,39.43480549549882,50.0,50.0,True
+"primary {5, 25, 50} um",alt envelope high (S x (1 + r)),39.43480549549883,at (inclusive),39.43480549549883,25.0,25.0,True
+"primary {5, 25, 50} um",alt envelope high (S x (1 + r)),39.43480549549883,just above,39.434805495498836,25.0,25.0,True
+"primary {5, 25, 50} um",alt envelope high (S x (1 + r)),25.91455890493396,just below,25.914558904933955,,,True
+"primary {5, 25, 50} um",alt envelope high (S x (1 + r)),25.91455890493396,at (inclusive),25.91455890493396,50.0,50.0,True
+"primary {5, 25, 50} um",alt envelope high (S x (1 + r)),25.91455890493396,just above,25.914558904933962,50.0,50.0,True
+"primary {5, 25, 50} um","alt ICRU49 I,S variant",98.03830722839616,just below,98.03830722839615,25.0,25.0,True
+"primary {5, 25, 50} um","alt ICRU49 I,S variant",98.03830722839616,at (inclusive),98.03830722839616,5.0,5.0,True
+"primary {5, 25, 50} um","alt ICRU49 I,S variant",98.03830722839616,just above,98.03830722839618,5.0,5.0,True
+"primary {5, 25, 50} um","alt ICRU49 I,S variant",37.85060518782438,just below,37.85060518782437,50.0,50.0,True
+"primary {5, 25, 50} um","alt ICRU49 I,S variant",37.85060518782438,at (inclusive),37.85060518782438,25.0,25.0,True
+"primary {5, 25, 50} um","alt ICRU49 I,S variant",37.85060518782438,just above,37.850605187824385,25.0,25.0,True
+"primary {5, 25, 50} um","alt ICRU49 I,S variant",24.89203858591932,just below,24.892038585919316,,,True
+"primary {5, 25, 50} um","alt ICRU49 I,S variant",24.89203858591932,at (inclusive),24.89203858591932,50.0,50.0,True
+"primary {5, 25, 50} um","alt ICRU49 I,S variant",24.89203858591932,just above,24.892038585919323,50.0,50.0,True
+"primary {5, 25, 50} um",alt ICRU49 elemental variant,97.70019021143163,just below,97.70019021143162,25.0,25.0,True
+"primary {5, 25, 50} um",alt ICRU49 elemental variant,97.70019021143163,at (inclusive),97.70019021143163,5.0,5.0,True
+"primary {5, 25, 50} um",alt ICRU49 elemental variant,97.70019021143163,just above,97.70019021143165,5.0,5.0,True
+"primary {5, 25, 50} um",alt ICRU49 elemental variant,37.84500840969058,just below,37.84500840969057,50.0,50.0,True
+"primary {5, 25, 50} um",alt ICRU49 elemental variant,37.84500840969058,at (inclusive),37.84500840969058,25.0,25.0,True
+"primary {5, 25, 50} um",alt ICRU49 elemental variant,37.84500840969058,just above,37.845008409690585,25.0,25.0,True
+"primary {5, 25, 50} um",alt ICRU49 elemental variant,24.89919816774281,just below,24.899198167742806,,,True
+"primary {5, 25, 50} um",alt ICRU49 elemental variant,24.89919816774281,at (inclusive),24.89919816774281,50.0,50.0,True
+"primary {5, 25, 50} um",alt ICRU49 elemental variant,24.89919816774281,just above,24.899198167742814,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,68.77501123264392,just below,68.7750112326439,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,68.77501123264392,at (inclusive),68.77501123264392,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,68.77501123264392,just above,68.77501123264393,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,32.51436342547536,just below,32.51436342547535,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,32.51436342547536,at (inclusive),32.51436342547536,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,32.51436342547536,just above,32.514363425475366,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,22.059963879293186,just below,22.059963879293182,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,22.059963879293186,at (inclusive),22.059963879293186,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,22.059963879293186,just above,22.05996387929319,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,12.152217407655522,just below,12.15221740765552,,,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,12.152217407655522,at (inclusive),12.152217407655522,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",original CSDA,12.152217407655522,just above,12.152217407655524,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),96.34063289163056,just below,96.34063289163055,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),96.34063289163056,at (inclusive),96.34063289163056,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),96.34063289163056,just above,96.34063289163058,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),37.29769831244074,just below,37.29769831244073,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),37.29769831244074,at (inclusive),37.29769831244074,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),37.29769831244074,just above,37.297698312440744,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),24.542635193590762,just below,24.54263519359076,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),24.542635193590762,at (inclusive),24.542635193590762,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),24.542635193590762,just above,24.542635193590765,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),12.664094506894301,just below,12.6640945068943,,,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),12.664094506894301,at (inclusive),12.664094506894301,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alternative CSDA (Bragg PSTAR),12.664094506894301,just above,12.664094506894303,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,100.0819,just below,100.08189999999999,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,100.0819,at (inclusive),100.0819,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,100.0819,just above,100.08190000000002,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,37.85787,just below,37.85786999999999,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,37.85787,at (inclusive),37.85787,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,37.85787,just above,37.857870000000005,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,24.59494,just below,24.594939999999998,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,24.59494,at (inclusive),24.59494,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,24.59494,just above,24.594940000000005,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,12.825000000000001,just below,12.825,,,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,12.825000000000001,at (inclusive),12.825000000000001,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",MULASSIS,12.825000000000001,just above,12.825000000000003,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),89.98863115851849,just below,89.98863115851847,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),89.98863115851849,at (inclusive),89.98863115851849,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),89.98863115851849,just above,89.9886311585185,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),35.15696044664564,just below,35.156960446645634,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),35.15696044664564,at (inclusive),35.15696044664564,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),35.15696044664564,just above,35.15696044664565,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),23.169227574375217,just below,23.169227574375213,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),23.169227574375217,at (inclusive),23.169227574375217,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),23.169227574375217,just above,23.16922757437522,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),12.003990940981462,just below,12.00399094098146,,,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),12.003990940981462,at (inclusive),12.003990940981462,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope low (S x (1 - r)),12.003990940981462,just above,12.003990940981463,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),102.6673241698807,just below,102.66732416988069,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),102.6673241698807,at (inclusive),102.6673241698807,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),102.6673241698807,just above,102.66732416988071,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),39.43480549549883,just below,39.43480549549882,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),39.43480549549883,at (inclusive),39.43480549549883,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),39.43480549549883,just above,39.434805495498836,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),25.91455890493396,just below,25.914558904933955,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),25.91455890493396,at (inclusive),25.91455890493396,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),25.91455890493396,just above,25.914558904933962,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),13.32378358221272,just below,13.323783582212718,,,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),13.32378358221272,at (inclusive),13.32378358221272,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt envelope high (S x (1 + r)),13.32378358221272,just above,13.323783582212721,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",98.03830722839616,just below,98.03830722839615,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",98.03830722839616,at (inclusive),98.03830722839616,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",98.03830722839616,just above,98.03830722839618,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",37.85060518782438,just below,37.85060518782437,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",37.85060518782438,at (inclusive),37.85060518782438,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",37.85060518782438,just above,37.850605187824385,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",24.89203858591932,just below,24.892038585919316,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",24.89203858591932,at (inclusive),24.89203858591932,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",24.89203858591932,just above,24.892038585919323,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",12.817534899818,just below,12.817534899817998,,,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",12.817534899818,at (inclusive),12.817534899818,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)","alt ICRU49 I,S variant",12.817534899818,just above,12.817534899818002,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,97.70019021143163,just below,97.70019021143162,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,97.70019021143163,at (inclusive),97.70019021143163,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,97.70019021143163,just above,97.70019021143165,5.0,5.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,37.84500840969058,just below,37.84500840969057,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,37.84500840969058,at (inclusive),37.84500840969058,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,37.84500840969058,just above,37.845008409690585,25.0,25.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,24.89919816774281,just below,24.899198167742806,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,24.89919816774281,at (inclusive),24.89919816774281,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,24.89919816774281,just above,24.899198167742814,50.0,50.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,12.834440484123538,just below,12.834440484123537,,,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,12.834440484123538,at (inclusive),12.834440484123538,100.0,100.0,True
+"sensitivity {5, 25, 50, 100} um (100 um MULASSIS dose: CONDITIONALLY COMPATIBLE)",alt ICRU49 elemental variant,12.834440484123538,just above,12.83444048412354,100.0,100.0,True

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.claude/
+gui_runs/
+# published papers (copyright): only the list, notes and extracted data tables are kept
+literature/*.pdf
+literature/*.zip
+# personal planning notes, not part of the project
+project-guideline-and-pipeline.md
+# scratch scripts that point at a local temporary folder
+diagnostics/benchmark_v4/inspect_existing_mulassis.py
+diagnostics/benchmark_v5/boundary2_check.py
+diagnostics/benchmark_v5/source_check.py

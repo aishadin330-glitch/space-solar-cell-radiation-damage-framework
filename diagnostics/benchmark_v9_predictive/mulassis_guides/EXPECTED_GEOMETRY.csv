@@ -1,0 +1,15 @@
+case,layer,material,start_um,thickness_um,incident_position_mm,total_thickness_um
+T010,Layer-1,Silicon_dioxide,-5.7175,10.0,-0.0057175,11.435
+T010,Layer-2,Gold,4.2825,0.08,-0.0057175,11.435
+T010,Layer-3,Graphene,4.3625,0.025,-0.0057175,11.435
+T010,Layer-4,ThMA2MA2Pb3I10,4.3875,0.6,-0.0057175,11.435
+T010,Layer-5,MoS2,4.9875,0.03,-0.0057175,11.435
+T010,Layer-6,FTO_Approx,5.0175,0.4,-0.0057175,11.435
+T010,Layer-7,Silicon_dioxide,5.4175,0.3,-0.0057175,11.435
+T075,Layer-1,Silicon_dioxide,-38.2175,75.0,-0.0382175,76.435
+T075,Layer-2,Gold,36.7825,0.08,-0.0382175,76.435
+T075,Layer-3,Graphene,36.8625,0.025,-0.0382175,76.435
+T075,Layer-4,ThMA2MA2Pb3I10,36.887499999999996,0.6,-0.0382175,76.435
+T075,Layer-5,MoS2,37.4875,0.03,-0.0382175,76.435
+T075,Layer-6,FTO_Approx,37.5175,0.4,-0.0382175,76.435
+T075,Layer-7,Silicon_dioxide,37.9175,0.3,-0.0382175,76.435

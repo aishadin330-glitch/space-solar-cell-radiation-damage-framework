@@ -1,0 +1,581 @@
+[
+ {
+  "tag": "tag ml-v01-26",
+  "time": "Thu Dec  3 10:41:57 2026",
+  "scenario": "QBBC",
+  "cuts": "10 nm",
+  "particle": "proton",
+  "position_mm": [
+   0.0,
+   0.0,
+   -0.0508
+  ],
+  "histories": 1000000.0,
+  "fluence_cm2": 8528900000.0,
+  "layers": [
+   {
+    "index": 2,
+    "name": "Layer-1",
+    "thickness_um": 100.0,
+    "material": "Silicon_dioxide"
+   },
+   {
+    "index": 3,
+    "name": "Layer-2",
+    "thickness_um": 0.08,
+    "material": "Gold"
+   },
+   {
+    "index": 4,
+    "name": "Layer-3",
+    "thickness_um": 0.025,
+    "material": "Graphene"
+   },
+   {
+    "index": 5,
+    "name": "Layer-4",
+    "thickness_um": 0.6,
+    "material": "ThMA2MA2Pb3I10"
+   },
+   {
+    "index": 6,
+    "name": "Layer-5",
+    "thickness_um": 0.03,
+    "material": "MoS2"
+   },
+   {
+    "index": 7,
+    "name": "Layer-6",
+    "thickness_um": 0.4,
+    "material": "FTO_Approx"
+   },
+   {
+    "index": 8,
+    "name": "Layer-7",
+    "thickness_um": 0.3,
+    "material": "Silicon_dioxide"
+   }
+  ],
+  "materials": {
+   "Vacuum": 0.0,
+   "Silicon_dioxide": 2.2,
+   "Gold": 19.3,
+   "Graphene": 2.25,
+   "ThMA2MA2Pb3I10": 1.85,
+   "MoS2": 4.78,
+   "FTO_Approx": 3.38
+  },
+  "regions": 2,
+  "geant4": "geant4-10-01-patch-03",
+  "dose": null
+ },
+ {
+  "tag": "tag ml-v01-26",
+  "time": "Thu Dec  3 10:47:33 2026",
+  "scenario": "QBBC",
+  "cuts": "10 nm",
+  "particle": "proton",
+  "position_mm": [
+   0.0,
+   0.0,
+   -0.0508
+  ],
+  "histories": 1000000.0,
+  "fluence_cm2": 8528900000.0,
+  "layers": [
+   {
+    "index": 2,
+    "name": "Layer-1",
+    "thickness_um": 100.0,
+    "material": "Silicon_dioxide"
+   },
+   {
+    "index": 3,
+    "name": "Layer-2",
+    "thickness_um": 0.08,
+    "material": "Gold"
+   },
+   {
+    "index": 4,
+    "name": "Layer-3",
+    "thickness_um": 0.025,
+    "material": "Graphene"
+   },
+   {
+    "index": 5,
+    "name": "Layer-4",
+    "thickness_um": 0.6,
+    "material": "ThMA2MA2Pb3I10"
+   },
+   {
+    "index": 6,
+    "name": "Layer-5",
+    "thickness_um": 0.03,
+    "material": "MoS2"
+   },
+   {
+    "index": 7,
+    "name": "Layer-6",
+    "thickness_um": 0.4,
+    "material": "FTO_Approx"
+   },
+   {
+    "index": 8,
+    "name": "Layer-7",
+    "thickness_um": 0.3,
+    "material": "Silicon_dioxide"
+   }
+  ],
+  "materials": {
+   "Vacuum": 0.0,
+   "Silicon_dioxide": 2.2,
+   "Gold": 19.3,
+   "Graphene": 2.25,
+   "ThMA2MA2Pb3I10": 1.85,
+   "MoS2": 4.78,
+   "FTO_Approx": 3.38
+  },
+  "regions": 10,
+  "geant4": "geant4-10-01-patch-03",
+  "dose": null
+ },
+ {
+  "tag": "tag ml-v01-26",
+  "time": "Thu Dec  3 10:57:37 2026",
+  "scenario": "QBBC",
+  "cuts": "10 nm",
+  "particle": "proton",
+  "position_mm": [
+   0.0,
+   0.0,
+   -0.0508
+  ],
+  "histories": 1000000.0,
+  "fluence_cm2": 8528900000.0,
+  "layers": [
+   {
+    "index": 2,
+    "name": "Layer-1",
+    "thickness_um": 100.0,
+    "material": "Silicon_dioxide"
+   },
+   {
+    "index": 3,
+    "name": "Layer-2",
+    "thickness_um": 0.08,
+    "material": "Gold"
+   },
+   {
+    "index": 4,
+    "name": "Layer-3",
+    "thickness_um": 0.025,
+    "material": "Graphene"
+   },
+   {
+    "index": 5,
+    "name": "Layer-4",
+    "thickness_um": 0.6,
+    "material": "ThMA2MA2Pb3I10"
+   },
+   {
+    "index": 6,
+    "name": "Layer-5",
+    "thickness_um": 0.03,
+    "material": "MoS2"
+   },
+   {
+    "index": 7,
+    "name": "Layer-6",
+    "thickness_um": 0.4,
+    "material": "FTO_Approx"
+   },
+   {
+    "index": 8,
+    "name": "Layer-7",
+    "thickness_um": 0.3,
+    "material": "Silicon_dioxide"
+   }
+  ],
+  "materials": {
+   "Vacuum": 0.0,
+   "Silicon_dioxide": 2.2,
+   "Gold": 19.3,
+   "Graphene": 2.25,
+   "ThMA2MA2Pb3I10": 1.85,
+   "MoS2": 4.78,
+   "FTO_Approx": 3.38
+  },
+  "regions": 10,
+  "geant4": null,
+  "dose": {
+   "units": "rad",
+   "rows": [
+    {
+     "layer": 1,
+     "thickness_um": 100.0,
+     "density_g_cm3": 2.2,
+     "dose": 6199.0,
+     "error": 4.9953
+    },
+    {
+     "layer": 2,
+     "thickness_um": 0.08,
+     "density_g_cm3": 19.3,
+     "dose": 796.77,
+     "error": 2.424
+    },
+    {
+     "layer": 3,
+     "thickness_um": 0.025,
+     "density_g_cm3": 2.25,
+     "dose": 2583.3,
+     "error": 11.523
+    },
+    {
+     "layer": 4,
+     "thickness_um": 0.6,
+     "density_g_cm3": 1.85,
+     "dose": 1282.5,
+     "error": 4.2954
+    },
+    {
+     "layer": 5,
+     "thickness_um": 0.03,
+     "density_g_cm3": 4.78,
+     "dose": 1538.1,
+     "error": 6.1768
+    },
+    {
+     "layer": 6,
+     "thickness_um": 0.4,
+     "density_g_cm3": 3.38,
+     "dose": 1384.6,
+     "error": 4.404
+    },
+    {
+     "layer": 7,
+     "thickness_um": 0.3,
+     "density_g_cm3": 2.2,
+     "dose": 2188.2,
+     "error": 7.5094
+    }
+   ]
+  }
+ },
+ {
+  "tag": "tag ml-v01-26",
+  "time": "Thu Dec  3 11:02:18 2026",
+  "scenario": "QBBC",
+  "cuts": "10 Ang",
+  "particle": "proton",
+  "position_mm": [
+   0.0,
+   0.0,
+   -0.0508
+  ],
+  "histories": 1000000.0,
+  "fluence_cm2": 8528900000.0,
+  "layers": [
+   {
+    "index": 2,
+    "name": "Layer-1",
+    "thickness_um": 100.0,
+    "material": "Silicon_dioxide"
+   },
+   {
+    "index": 3,
+    "name": "Layer-2",
+    "thickness_um": 0.08,
+    "material": "Gold"
+   },
+   {
+    "index": 4,
+    "name": "Layer-3",
+    "thickness_um": 0.025,
+    "material": "Graphene"
+   },
+   {
+    "index": 5,
+    "name": "Layer-4",
+    "thickness_um": 0.6,
+    "material": "ThMA2MA2Pb3I10"
+   },
+   {
+    "index": 6,
+    "name": "Layer-5",
+    "thickness_um": 0.03,
+    "material": "MoS2"
+   },
+   {
+    "index": 7,
+    "name": "Layer-6",
+    "thickness_um": 0.4,
+    "material": "FTO_Approx"
+   },
+   {
+    "index": 8,
+    "name": "Layer-7",
+    "thickness_um": 0.3,
+    "material": "Silicon_dioxide"
+   }
+  ],
+  "materials": {
+   "Vacuum": 0.0,
+   "Silicon_dioxide": 2.2,
+   "Gold": 19.3,
+   "Graphene": 2.25,
+   "ThMA2MA2Pb3I10": 1.85,
+   "MoS2": 4.78,
+   "FTO_Approx": 3.38
+  },
+  "regions": 10,
+  "geant4": null,
+  "dose": {
+   "units": "rad",
+   "rows": [
+    {
+     "layer": 1,
+     "thickness_um": 100.0,
+     "density_g_cm3": 2.2,
+     "dose": 6199.0,
+     "error": 4.9953
+    },
+    {
+     "layer": 2,
+     "thickness_um": 0.08,
+     "density_g_cm3": 19.3,
+     "dose": 796.77,
+     "error": 2.424
+    },
+    {
+     "layer": 3,
+     "thickness_um": 0.025,
+     "density_g_cm3": 2.25,
+     "dose": 2583.3,
+     "error": 11.523
+    },
+    {
+     "layer": 4,
+     "thickness_um": 0.6,
+     "density_g_cm3": 1.85,
+     "dose": 1282.5,
+     "error": 4.2954
+    },
+    {
+     "layer": 5,
+     "thickness_um": 0.03,
+     "density_g_cm3": 4.78,
+     "dose": 1538.1,
+     "error": 6.1768
+    },
+    {
+     "layer": 6,
+     "thickness_um": 0.4,
+     "density_g_cm3": 3.38,
+     "dose": 1384.6,
+     "error": 4.404
+    },
+    {
+     "layer": 7,
+     "thickness_um": 0.3,
+     "density_g_cm3": 2.2,
+     "dose": 2188.2,
+     "error": 7.5094
+    }
+   ]
+  }
+ },
+ {
+  "tag": "tag ml-v01-26",
+  "time": "Thu Dec  3 11:02:18 2026",
+  "scenario": "QBBC",
+  "cuts": "10 Ang",
+  "particle": "proton",
+  "position_mm": [
+   0.0,
+   0.0,
+   -0.0508
+  ],
+  "histories": 1000000.0,
+  "fluence_cm2": 8528900000.0,
+  "layers": [
+   {
+    "index": 2,
+    "name": "Layer-1",
+    "thickness_um": 100.0,
+    "material": "Silicon_dioxide"
+   },
+   {
+    "index": 3,
+    "name": "Layer-2",
+    "thickness_um": 0.08,
+    "material": "Gold"
+   },
+   {
+    "index": 4,
+    "name": "Layer-3",
+    "thickness_um": 0.025,
+    "material": "Graphene"
+   },
+   {
+    "index": 5,
+    "name": "Layer-4",
+    "thickness_um": 0.6,
+    "material": "ThMA2MA2Pb3I10"
+   },
+   {
+    "index": 6,
+    "name": "Layer-5",
+    "thickness_um": 0.03,
+    "material": "MoS2"
+   },
+   {
+    "index": 7,
+    "name": "Layer-6",
+    "thickness_um": 0.4,
+    "material": "FTO_Approx"
+   },
+   {
+    "index": 8,
+    "name": "Layer-7",
+    "thickness_um": 0.3,
+    "material": "Silicon_dioxide"
+   }
+  ],
+  "materials": {
+   "Vacuum": 0.0,
+   "Silicon_dioxide": 2.2,
+   "Gold": 19.3,
+   "Graphene": 2.25,
+   "ThMA2MA2Pb3I10": 1.85,
+   "MoS2": 4.78,
+   "FTO_Approx": 3.38
+  },
+  "regions": 10,
+  "geant4": null,
+  "dose": {
+   "units": "rad",
+   "rows": [
+    {
+     "layer": 1,
+     "thickness_um": 100.0,
+     "density_g_cm3": 2.2,
+     "dose": 6199.0,
+     "error": 4.9953
+    },
+    {
+     "layer": 2,
+     "thickness_um": 0.08,
+     "density_g_cm3": 19.3,
+     "dose": 796.77,
+     "error": 2.424
+    },
+    {
+     "layer": 3,
+     "thickness_um": 0.025,
+     "density_g_cm3": 2.25,
+     "dose": 2583.3,
+     "error": 11.523
+    },
+    {
+     "layer": 4,
+     "thickness_um": 0.6,
+     "density_g_cm3": 1.85,
+     "dose": 1282.5,
+     "error": 4.2954
+    },
+    {
+     "layer": 5,
+     "thickness_um": 0.03,
+     "density_g_cm3": 4.78,
+     "dose": 1538.1,
+     "error": 6.1768
+    },
+    {
+     "layer": 6,
+     "thickness_um": 0.4,
+     "density_g_cm3": 3.38,
+     "dose": 1384.6,
+     "error": 4.404
+    },
+    {
+     "layer": 7,
+     "thickness_um": 0.3,
+     "density_g_cm3": 2.2,
+     "dose": 2188.2,
+     "error": 7.5094
+    }
+   ]
+  }
+ },
+ {
+  "tag": "tag ml-v01-26",
+  "time": "Thu Dec  3 11:11:24 2026",
+  "scenario": "QBBC",
+  "cuts": "10 nm",
+  "particle": "proton",
+  "position_mm": [
+   0.0,
+   0.0,
+   -0.0508
+  ],
+  "histories": 1000000.0,
+  "fluence_cm2": 8528900000.0,
+  "layers": [
+   {
+    "index": 2,
+    "name": "Layer-1",
+    "thickness_um": 100.0,
+    "material": "Silicon_dioxide"
+   },
+   {
+    "index": 3,
+    "name": "Layer-2",
+    "thickness_um": 0.08,
+    "material": "Gold"
+   },
+   {
+    "index": 4,
+    "name": "Layer-3",
+    "thickness_um": 0.025,
+    "material": "Graphene"
+   },
+   {
+    "index": 5,
+    "name": "Layer-4",
+    "thickness_um": 0.6,
+    "material": "ThMA2MA2Pb3I10"
+   },
+   {
+    "index": 6,
+    "name": "Layer-5",
+    "thickness_um": 0.03,
+    "material": "MoS2"
+   },
+   {
+    "index": 7,
+    "name": "Layer-6",
+    "thickness_um": 0.4,
+    "material": "FTO_Approx"
+   },
+   {
+    "index": 8,
+    "name": "Layer-7",
+    "thickness_um": 0.3,
+    "material": "Silicon_dioxide"
+   }
+  ],
+  "materials": {
+   "Vacuum": 0.0,
+   "Silicon_dioxide": 2.2,
+   "Gold": 19.3,
+   "Graphene": 2.25,
+   "ThMA2MA2Pb3I10": 1.85,
+   "MoS2": 4.78,
+   "FTO_Approx": 3.38
+  },
+  "regions": 10,
+  "geant4": "geant4-10-01-patch-03",
+  "dose": null
+ }
+]

@@ -1,0 +1,4 @@
+# SHA-256 of the three files supplied for the T010_PLANAR repeat (attempt 2), computed 2026-12-04T11:54:37Z UTC. File names carry a doubled .txt.txt. Provenance of the copies not stated by the user (earlier Stage B files were recovered text supplied through ChatGPT); not byte-authenticated.
+60744b1d78fe926504cb24132710fb4b1e5de85227a99e3c43daf29470fd68cd  native_exports/t010_repeat/t010_planar_r2_macro.txt.txt
+788d630da38b0f0a3c73fcbe5513047ecd3577a4cfad56245b029cef2caf329b  native_exports/t010_repeat/t010_planar_r2_mlo.txt.txt
+bdc59794cbb05ff018c81efc3fc1f4de2706f263cf042f82e8c38dab0583e444  native_exports/t010_repeat/t010_planar_r2_mlr.txt.txt

@@ -1,0 +1,8 @@
+case,inputs,published_PCE_pct,scaps_PCE_pct,published_Voc_V,scaps_Voc_V,published_Jsc_mA_cm2,scaps_Jsc_mA_cm2,published_FF_pct,scaps_FF_pct,published_source
+"pre-optimised, Table 1 as given (450 nm, NT 5e16)","{'nm': 450, 'nt': 5e+16}",5.17,4.5974,1.24,1.140072,,15.22206229,,36.0387,"text: 'poor PV performance with 5.17 % PCE', Voc 1.24 V"
+NT = 1e14 cm-3 (450 nm),"{'nm': 450, 'nt': 100000000000000.0}",17.37,12.7152,1.32,1.151433,27.61,26.71268471,64.4,56.23830000000001,"text: 'optimal defect density 1e14: PCE 17.37 %, Jsc 27.61, Voc 1.32, FF 64.4 %'"
+thickness 300 nm (NT 1e14),"{'nm': 300, 'nt': 100000000000000.0}",14.72,11.5518,,1.14599,24.8,23.66455826,61.0,57.947700000000005,"text: Jsc 24.8 and FF 61 % at 300 nm, PCE 14.72 %"
+thickness 600 nm (NT 1e14),"{'nm': 600, 'nt': 100000000000000.0}",18.63,12.4796,,1.155747,,28.29323131,,51.91870000000001,text: PCE 18.63 % at 600 nm and NA 1e16
+thickness 700 nm (NT 1e14),"{'nm': 700, 'nt': 100000000000000.0}",,11.9304,,1.158125,29.79,28.9198065,65.0,48.4586,text: Jsc 29.79 and FF 65 % at 700 nm
+"600 nm, NA 1e15","{'nm': 600, 'nt': 100000000000000.0, 'na': 1000000000000000.0}",,10.2086,1.325,1.099884,29.22,27.98825102,,45.1141,"text: Jsc 29.22, Voc 1.325 at NA 1e15"
+"600 nm, NA 1e19","{'nm': 600, 'nt': 100000000000000.0, 'na': 1e+19}",,15.4631,1.435,1.273668,21.68,21.37419358,,77.2712,"text: Jsc 21.68, Voc 1.435 at NA 1e19"

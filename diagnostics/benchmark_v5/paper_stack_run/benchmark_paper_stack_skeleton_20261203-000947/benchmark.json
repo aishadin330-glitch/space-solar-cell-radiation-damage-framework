@@ -1,0 +1,85 @@
+{
+  "config": "paper_stack_skeleton",
+  "layer_varied": "coverglass",
+  "candidates_um": [
+    5.0,
+    25.0,
+    50.0,
+    100.0,
+    200.0
+  ],
+  "requirement_W": 263.17,
+  "requirement_is_illustrative": true,
+  "bol_power_W": 313.3,
+  "convergence_source": "diagnostics\\benchmark_v5\\paper_stack_run\\benchmark_paper_stack_skeleton_20261203-000947\\convergence.csv",
+  "synthetic_inputs": [
+    "niel_proton_GaAs_SYNTHETIC.csv",
+    "degradation_SYNTHETIC.csv"
+  ],
+  "methods": {
+    "csda": {
+      "available": true,
+      "outcome": "selected",
+      "selected": 100.0,
+      "reason": "100 um passes and every thinner candidate fails",
+      "scenario_robust": true,
+      "statuses": {
+        "5": {
+          "status": "fail",
+          "reason": ""
+        },
+        "25": {
+          "status": "fail",
+          "reason": ""
+        },
+        "50": {
+          "status": "fail",
+          "reason": ""
+        },
+        "100": {
+          "status": "pass",
+          "reason": ""
+        },
+        "200": {
+          "status": "pass",
+          "reason": ""
+        }
+      },
+      "ignored_unresolved_thicker": [],
+      "scenario_selections": {
+        "stopping x0.95, tail excluded": {
+          "selected": 100.0,
+          "outcome": "selected"
+        },
+        "stopping x0.95, tail counted": {
+          "selected": 100.0,
+          "outcome": "selected"
+        },
+        "stopping x1, tail excluded": {
+          "selected": 100.0,
+          "outcome": "selected"
+        },
+        "stopping x1, tail counted": {
+          "selected": 100.0,
+          "outcome": "selected"
+        },
+        "stopping x1.05, tail excluded": {
+          "selected": 100.0,
+          "outcome": "selected"
+        },
+        "stopping x1.05, tail counted": {
+          "selected": 100.0,
+          "outcome": "selected"
+        }
+      }
+    },
+    "mulassis": {
+      "available": false,
+      "reason": "no --mulassis-dir given: no matched MULASSIS export"
+    }
+  },
+  "agreement": {
+    "verdict": "cannot be established",
+    "reason": "MULASSIS: not available (no --mulassis-dir given: no matched MULASSIS export)"
+  }
+}

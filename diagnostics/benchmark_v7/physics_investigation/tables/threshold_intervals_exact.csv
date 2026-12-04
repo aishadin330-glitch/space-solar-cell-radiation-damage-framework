@@ -1,0 +1,13 @@
+method,limit_from_Gy_inclusive,limit_from_exact,limit_to_Gy_exclusive,limit_to_exact,selected_thickness_um,outcome,monotone_dose_thickness
+CSDA (built-in),0.0,0,22.059963879293186,11029981939646593/500000000000000,,no configuration-matched candidate passes,True
+CSDA (built-in),22.059963879293186,11029981939646593/500000000000000,32.51436342547536,203214771409221/6250000000000,50.0,50 um is the thinnest passing candidate,True
+CSDA (built-in),32.51436342547536,203214771409221/6250000000000,68.77501123264392,859687640408049/12500000000000,25.0,25 um is the thinnest passing candidate,True
+CSDA (built-in),68.77501123264392,859687640408049/12500000000000,inf,inf,5.0,5 um is the thinnest passing candidate,True
+MULASSIS (configuration-matched),0.0,0,24.59494,1229747/50000,,no configuration-matched candidate passes,True
+MULASSIS (configuration-matched),24.59494,1229747/50000,37.85787,3785787/100000,50.0,50 um is the thinnest passing candidate,True
+MULASSIS (configuration-matched),37.85787,3785787/100000,100.0819,1000819/10000,25.0,25 um is the thinnest passing candidate,True
+MULASSIS (configuration-matched),100.0819,1000819/10000,inf,inf,5.0,5 um is the thinnest passing candidate,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),0.0,0,24.543249435163588,6135812358790897/250000000000000,,no configuration-matched candidate passes,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),24.543249435163588,6135812358790897/250000000000000,37.298696798211154,18649348399105577/500000000000000,50.0,50 um is the thinnest passing candidate,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),37.298696798211154,18649348399105577/500000000000000,96.34380404175248,602148775260953/6250000000000,25.0,25 um is the thinnest passing candidate,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),96.34380404175248,602148775260953/6250000000000,inf,inf,5.0,5 um is the thinnest passing candidate,True

@@ -1,0 +1,9 @@
+boundary,interpretation_under_the_project_convention,MULASSIS_forward_fluence_cm2,MULASSIS_stat,MULASSIS_backward_fluence_cm2,CSDA_fluence_at_layer_entrance_cm2,delta_pct_MULASSIS_vs_CSDA,tier
+1,entrance surface of layer 1 (coverglass),8528880563,8528845.13243,153520.4,8528879228.32,1.56489478652e-05,EXPLORATORY (T010_PLANAR ineligible; not preregistered)
+2,entrance surface of layer 2 (Au),4785399963,6388618.08586,6243124.5,4808148042.16,-0.473115198676,EXPLORATORY (T010_PLANAR ineligible; not preregistered)
+3,entrance surface of layer 3 (graphene),4703113493,6333442.32862,895532.4,4788324982.8,-1.77956780505,EXPLORATORY (T010_PLANAR ineligible; not preregistered)
+4,entrance surface of layer 4 (perovskite),4700349273,6331544.63875,912596.7,4781792427.2,-1.70319300649,EXPLORATORY (T010_PLANAR ineligible; not preregistered)
+5,entrance surface of layer 5 (MoS2),4664812943,6307573.5304,904064.8,4776353893.42,-2.33527399586,EXPLORATORY (T010_PLANAR ineligible; not preregistered)
+6,entrance surface of layer 6 (FTO),4659984623,6304288.8389,528789.2,4775131350.01,-2.41138344835,EXPLORATORY (T010_PLANAR ineligible; not preregistered)
+7,entrance surface of layer 7 (substrate_glass),4612385413,6272038.04225,579972.5,4765105972.53,-3.20497719056,EXPLORATORY (T010_PLANAR ineligible; not preregistered)
+8,rear surface (last layer + 1),0,0,0,,,EXPLORATORY (T010_PLANAR ineligible; not preregistered)

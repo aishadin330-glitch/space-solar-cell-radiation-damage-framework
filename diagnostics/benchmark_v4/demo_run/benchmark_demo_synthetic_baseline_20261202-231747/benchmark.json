@@ -1,0 +1,80 @@
+{
+  "config": "demo_synthetic_baseline",
+  "layer_varied": "coverglass",
+  "candidates_um": [
+    50.0,
+    100.0,
+    150.0,
+    200.0
+  ],
+  "requirement_W": 84.0,
+  "requirement_is_illustrative": true,
+  "bol_power_W": 100,
+  "convergence_source": "diagnostics\\benchmark_v4\\demo_run\\benchmark_demo_synthetic_baseline_20261202-231747\\convergence.csv",
+  "synthetic_inputs": [
+    "niel_proton_GaAs_SYNTHETIC.csv",
+    "degradation_SYNTHETIC.csv"
+  ],
+  "methods": {
+    "csda": {
+      "available": true,
+      "outcome": "selected",
+      "selected": 150.0,
+      "reason": "150 um passes and every thinner candidate fails",
+      "scenario_robust": true,
+      "statuses": {
+        "50": {
+          "status": "fail",
+          "reason": ""
+        },
+        "100": {
+          "status": "fail",
+          "reason": ""
+        },
+        "150": {
+          "status": "pass",
+          "reason": ""
+        },
+        "200": {
+          "status": "pass",
+          "reason": ""
+        }
+      },
+      "ignored_unresolved_thicker": [],
+      "scenario_selections": {
+        "stopping x0.95, tail excluded": {
+          "selected": 150.0,
+          "outcome": "selected"
+        },
+        "stopping x0.95, tail counted": {
+          "selected": 150.0,
+          "outcome": "selected"
+        },
+        "stopping x1, tail excluded": {
+          "selected": 150.0,
+          "outcome": "selected"
+        },
+        "stopping x1, tail counted": {
+          "selected": 150.0,
+          "outcome": "selected"
+        },
+        "stopping x1.05, tail excluded": {
+          "selected": 150.0,
+          "outcome": "selected"
+        },
+        "stopping x1.05, tail counted": {
+          "selected": 150.0,
+          "outcome": "selected"
+        }
+      }
+    },
+    "mulassis": {
+      "available": false,
+      "reason": "no --mulassis-dir given: no matched MULASSIS export"
+    }
+  },
+  "agreement": {
+    "verdict": "cannot be established",
+    "reason": "MULASSIS: not available (no --mulassis-dir given: no matched MULASSIS export)"
+  }
+}

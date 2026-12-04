@@ -1,0 +1,169 @@
+curve,thickness_um,method,scored_quantity,thresholds,damage_model,n_add_m1_cm3,n_fail_cm3,breakeven_multiplier
+calibrated_midgap_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,11381229023301.691,4451856526396.356,0.39115780178763804
+calibrated_midgap_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,3303120715864.948,4451856526396.356,1.3477728818731962
+calibrated_midgap_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,2022474336438.3906,4451856526396.356,2.201193086205557
+calibrated_midgap_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,903241361793.9515,4451856526396.356,4.928756271252245
+calibrated_midgap_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,436209864113.52563,4451856526396.356,10.205767665166187
+calibrated_midgap_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,thin,823535647032.0309,4451856526396.356,5.405784852714705
+calibrated_midgap_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,thin,882251817179.6559,4451856526396.356,5.0460157062955755
+calibrated_midgap_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,12184503501794.113,4451856526396.356,0.36537036783984184
+calibrated_midgap_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,3450089436562.6724,4451856526396.356,1.2903597452336615
+calibrated_midgap_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,2098239000093.949,4451856526396.356,2.121710885269516
+calibrated_midgap_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,927207782768.4098,4451856526396.356,4.801358022582845
+calibrated_midgap_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,446294205702.3142,4451856526396.356,9.975160935353529
+calibrated_midgap_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,track,837647749405.6508,4451856526396.356,5.314711977146899
+calibrated_midgap_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,track,904333591629.5001,4451856526396.356,4.922803451738034
+calibrated_midgap_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,34467479458882.45,4451856526396.356,0.12916106997922908
+calibrated_midgap_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,9987126450970.885,4451856526396.356,0.4457595033217563
+calibrated_midgap_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,6110279363543.054,4451856526396.356,0.7285847768202437
+calibrated_midgap_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,2725501002683.918,4451856526396.356,1.6334085080183136
+calibrated_midgap_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,1314354937829.476,4451856526396.356,3.3871037405985223
+calibrated_midgap_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),thin,2481880579825.139,4451856526396.356,1.7937432455795321
+calibrated_midgap_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),thin,2660864441108.931,4451856526396.356,1.6730865569916138
+calibrated_midgap_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,36985021438007.78,4451856526396.356,0.12036917523106776
+calibrated_midgap_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,10446329849524.611,4451856526396.356,0.42616465213368215
+calibrated_midgap_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,6346721444007.681,4451856526396.356,0.7014419280366591
+calibrated_midgap_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,2800251912204.2246,4451856526396.356,1.5898057267612282
+calibrated_midgap_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,1345804714477.624,4451856526396.356,3.30795135319789
+calibrated_midgap_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),track,2525175302656.7417,4451856526396.356,1.7629890969203406
+calibrated_midgap_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),track,2729354557501.82,4451856526396.356,1.6311023110427778
+calibrated_paper,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,11381229023301.691,394585170277400.56,34.669820760968356
+calibrated_paper,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,3303120715864.948,394585170277400.56,119.45829541808777
+calibrated_paper,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,2022474336438.3906,394585170277400.56,195.1002112453359
+calibrated_paper,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,903241361793.9515,394585170277400.56,436.854629302742
+calibrated_paper,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,436209864113.52563,394585170277400.56,904.5764498684238
+calibrated_paper,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,thin,823535647032.0309,394585170277400.56,479.13550761215976
+calibrated_paper,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,thin,882251817179.6559,394585170277400.56,447.247784129018
+calibrated_paper,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,12184503501794.113,394585170277400.56,32.38418128562232
+calibrated_paper,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,3450089436562.6724,394585170277400.56,114.36954824873357
+calibrated_paper,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,2098239000093.949,394585170277400.56,188.05539800744003
+calibrated_paper,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,927207782768.4098,394585170277400.56,425.56283242065575
+calibrated_paper,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,446294205702.3142,394585170277400.56,884.136888258405
+calibrated_paper,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,track,837647749405.6508,394585170277400.56,471.0633682921929
+calibrated_paper,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,track,904333591629.5001,394585170277400.56,436.3270080086328
+calibrated_paper,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,34467479458882.45,394585170277400.56,11.448042516370135
+calibrated_paper,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,9987126450970.885,394585170277400.56,39.509379621306536
+calibrated_paper,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,6110279363543.054,394585170277400.56,64.57727164353412
+calibrated_paper,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,2725501002683.918,394585170277400.56,144.7752798068449
+calibrated_paper,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,1314354937829.476,394585170277400.56,300.21203475601345
+calibrated_paper,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),thin,2481880579825.139,394585170277400.56,158.98636440646192
+calibrated_paper,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),thin,2660864441108.931,394585170277400.56,148.29209792925596
+calibrated_paper,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,36985021438007.78,394585170277400.56,10.66878306232111
+calibrated_paper,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,10446329849524.611,394585170277400.56,37.772612578891255
+calibrated_paper,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,6346721444007.681,394585170277400.56,62.17149653699581
+calibrated_paper,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,2800251912204.2246,394585170277400.56,140.91059756363202
+calibrated_paper,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,1345804714477.624,394585170277400.56,293.19645416055727
+calibrated_paper,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),track,2525175302656.7417,394585170277400.56,156.26050589923668
+calibrated_paper,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),track,2729354557501.82,394585170277400.56,144.57087269693704
+calibrated_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,11381229023301.691,4451856526396.356,0.39115780178763804
+calibrated_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,3303120715864.948,4451856526396.356,1.3477728818731962
+calibrated_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,2022474336438.3906,4451856526396.356,2.201193086205557
+calibrated_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,903241361793.9515,4451856526396.356,4.928756271252245
+calibrated_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,436209864113.52563,4451856526396.356,10.205767665166187
+calibrated_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,thin,823535647032.0309,4451856526396.356,5.405784852714705
+calibrated_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,thin,882251817179.6559,4451856526396.356,5.0460157062955755
+calibrated_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,12184503501794.113,4451856526396.356,0.36537036783984184
+calibrated_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,3450089436562.6724,4451856526396.356,1.2903597452336615
+calibrated_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,2098239000093.949,4451856526396.356,2.121710885269516
+calibrated_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,927207782768.4098,4451856526396.356,4.801358022582845
+calibrated_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,446294205702.3142,4451856526396.356,9.975160935353529
+calibrated_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,track,837647749405.6508,4451856526396.356,5.314711977146899
+calibrated_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,track,904333591629.5001,4451856526396.356,4.922803451738034
+calibrated_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,34467479458882.45,4451856526396.356,0.12916106997922908
+calibrated_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,9987126450970.885,4451856526396.356,0.4457595033217563
+calibrated_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,6110279363543.054,4451856526396.356,0.7285847768202437
+calibrated_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,2725501002683.918,4451856526396.356,1.6334085080183136
+calibrated_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,1314354937829.476,4451856526396.356,3.3871037405985223
+calibrated_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),thin,2481880579825.139,4451856526396.356,1.7937432455795321
+calibrated_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),thin,2660864441108.931,4451856526396.356,1.6730865569916138
+calibrated_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,36985021438007.78,4451856526396.356,0.12036917523106776
+calibrated_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,10446329849524.611,4451856526396.356,0.42616465213368215
+calibrated_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,6346721444007.681,4451856526396.356,0.7014419280366591
+calibrated_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,2800251912204.2246,4451856526396.356,1.5898057267612282
+calibrated_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,1345804714477.624,4451856526396.356,3.30795135319789
+calibrated_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),track,2525175302656.7417,4451856526396.356,1.7629890969203406
+calibrated_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),track,2729354557501.82,4451856526396.356,1.6311023110427778
+documented_midgap_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,11381229023301.691,89255495142491.39,7.84234241835847
+documented_midgap_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,3303120715864.948,89255495142491.39,27.021566215789704
+documented_midgap_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,2022474336438.3906,89255495142491.39,44.131830765117016
+documented_midgap_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,903241361793.9515,89255495142491.39,98.81688208478262
+documented_midgap_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,436209864113.52563,89255495142491.39,204.61594861885615
+documented_midgap_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,thin,823535647032.0309,89255495142491.39,108.3808520786713
+documented_midgap_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,thin,882251817179.6559,89255495142491.39,101.16782238864576
+documented_midgap_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,12184503501794.113,89255495142491.39,7.325328859674005
+documented_midgap_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,3450089436562.6724,89255495142491.39,25.870487355080492
+documented_midgap_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,2098239000093.949,89255495142491.39,42.538288125659165
+documented_midgap_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,927207782768.4098,89255495142491.39,96.26266819719403
+documented_midgap_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,446294205702.3142,89255495142491.39,199.9925027080148
+documented_midgap_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,track,837647749405.6508,89255495142491.39,106.55492742124865
+documented_midgap_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,track,904333591629.5001,89255495142491.39,98.69753370729461
+documented_midgap_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,34467479458882.45,89255495142491.39,2.589556780586977
+documented_midgap_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,9987126450970.885,89255495142491.39,8.937054675403107
+documented_midgap_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,6110279363543.054,89255495142491.39,14.607432791867714
+documented_midgap_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,2725501002683.918,89255495142491.39,32.7482892336483
+documented_midgap_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,1314354937829.476,89255495142491.39,67.90821305079722
+documented_midgap_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),thin,2481880579825.139,89255495142491.39,35.96284844163609
+documented_midgap_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),thin,2660864441108.931,89255495142491.39,33.543796430792106
+documented_midgap_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,36985021438007.78,89255495142491.39,2.4132876411088864
+documented_midgap_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,10446329849524.611,89255495142491.39,8.544196519560716
+documented_midgap_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,6346721444007.681,89255495142491.39,14.06324445304951
+documented_midgap_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,2800251912204.2246,89255495142491.39,31.874094881782877
+documented_midgap_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,1345804714477.624,89255495142491.39,66.32128285947938
+documented_midgap_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),track,2525175302656.7417,89255495142491.39,35.34625697019352
+documented_midgap_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),track,2729354557501.82,89255495142491.39,32.70205217463099
+documented_paper,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,11381229023301.691,1167839490635055.0,102.6110175134904
+documented_paper,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,3303120715864.948,1167839490635055.0,353.5564065297102
+documented_paper,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,2022474336438.3906,1167839490635055.0,577.4310554128656
+documented_paper,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,903241361793.9515,1167839490635055.0,1292.942883301511
+documented_paper,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,436209864113.52563,1167839490635055.0,2677.2422788016534
+documented_paper,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,thin,823535647032.0309,1167839490635055.0,1418.0800732110054
+documented_paper,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,thin,882251817179.6559,1167839490635055.0,1323.7031286241534
+documented_paper,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,12184503501794.113,1167839490635055.0,95.84629283114374
+documented_paper,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,3450089436562.6724,1167839490635055.0,338.49542515007226
+documented_paper,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,2098239000093.949,1167839490635055.0,556.5807758709874
+documented_paper,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,927207782768.4098,1167839490635055.0,1259.5229595120302
+documented_paper,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,446294205702.3142,1167839490635055.0,2616.748045826129
+documented_paper,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,track,837647749405.6508,1167839490635055.0,1394.1892537330762
+documented_paper,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,track,904333591629.5001,1167839490635055.0,1291.3813015955197
+documented_paper,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,34467479458882.45,1167839490635055.0,33.88235835545255
+documented_paper,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,9987126450970.885,1167839490635055.0,116.9344852464069
+documented_paper,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,6110279363543.054,1167839490635055.0,191.12702073868545
+documented_paper,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,2725501002683.918,1167839490635055.0,428.48617171119486
+documented_paper,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,1314354937829.476,1167839490635055.0,888.5267267026238
+documented_paper,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),thin,2481880579825.139,1167839490635055.0,470.54620602145775
+documented_paper,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),thin,2660864441108.931,1167839490635055.0,438.89477141058376
+documented_paper,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,36985021438007.78,1167839490635055.0,31.576012267358614
+documented_paper,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,10446329849524.611,1167839490635055.0,111.794238498816
+documented_paper,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,6346721444007.681,1167839490635055.0,184.00673496355856
+documented_paper,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,2800251912204.2246,1167839490635055.0,417.048011125466
+documented_paper,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,1345804714477.624,1167839490635055.0,867.7629659577716
+documented_paper,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),track,2525175302656.7417,1167839490635055.0,462.478580954902
+documented_paper,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),track,2729354557501.82,1167839490635055.0,427.8811953636318
+documented_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,11381229023301.691,89255495142491.39,7.84234241835847
+documented_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,3303120715864.948,89255495142491.39,27.021566215789704
+documented_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,2022474336438.3906,89255495142491.39,44.131830765117016
+documented_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,903241361793.9515,89255495142491.39,98.81688208478262
+documented_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,thin,436209864113.52563,89255495142491.39,204.61594861885615
+documented_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,thin,823535647032.0309,89255495142491.39,108.3808520786713
+documented_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,thin,882251817179.6559,89255495142491.39,101.16782238864576
+documented_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,12184503501794.113,89255495142491.39,7.325328859674005
+documented_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,3450089436562.6724,89255495142491.39,25.870487355080492
+documented_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,2098239000093.949,89255495142491.39,42.538288125659165
+documented_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,927207782768.4098,89255495142491.39,96.26266819719403
+documented_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),SRIM thresholds,track,446294205702.3142,89255495142491.39,199.9925027080148
+documented_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),SRIM thresholds,track,837647749405.6508,89255495142491.39,106.55492742124865
+documented_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,SRIM thresholds,track,904333591629.5001,89255495142491.39,98.69753370729461
+documented_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,34467479458882.45,89255495142491.39,2.589556780586977
+documented_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,9987126450970.885,89255495142491.39,8.937054675403107
+documented_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,6110279363543.054,89255495142491.39,14.607432791867714
+documented_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,2725501002683.918,89255495142491.39,32.7482892336483
+documented_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),thin,1314354937829.476,89255495142491.39,67.90821305079722
+documented_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),thin,2481880579825.139,89255495142491.39,35.96284844163609
+documented_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),thin,2660864441108.931,89255495142491.39,33.543796430792106
+documented_sigma1e-15,5,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,36985021438007.78,89255495142491.39,2.4132876411088864
+documented_sigma1e-15,25,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,10446329849524.611,89255495142491.39,8.544196519560716
+documented_sigma1e-15,50,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,6346721444007.681,89255495142491.39,14.06324445304951
+documented_sigma1e-15,100,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,2800251912204.2246,89255495142491.39,31.874094881782877
+documented_sigma1e-15,200,built-in model,normal-incidence planar (= omnidirectional),AIMD thresholds (partly transferred; S assumed),track,1345804714477.624,89255495142491.39,66.32128285947938
+documented_sigma1e-15,100,MULASSIS,planar forward 0-90 deg (like-for-like),AIMD thresholds (partly transferred; S assumed),track,2525175302656.7417,89255495142491.39,35.34625697019352
+documented_sigma1e-15,100,MULASSIS,omnidirectional forward 0-90 deg,AIMD thresholds (partly transferred; S assumed),track,2729354557501.82,89255495142491.39,32.70205217463099

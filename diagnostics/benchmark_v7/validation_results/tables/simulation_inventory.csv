@@ -1,0 +1,50 @@
+thickness_um,simulation,file_kind,expected_name,status,found_path,size_bytes,mtime_local,sha256_16,note,provenance,sha256
+5,planar,mlo,t005_planar_mlo.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t05/t005_planar_mlo.txt.txt,40079,2026-12-03 23:51:46,d59e0010837d366c,stored as 't005_planar_mlo.txt.txt' (duplicated extension),RECOVERED_ORIGINAL_OUTPUT_TEXT,d59e0010837d366cd8e564a3700566ec9c22042bcc1ca8827ade8a754c7a9595
+5,planar,mlr,t005_planar_mlr.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t05/t005_planar_mlr.txt.txt,13403,2026-12-03 23:52:40,339564f77bd1e7ae,stored as 't005_planar_mlr.txt.txt' (duplicated extension),RECOVERED_ORIGINAL_OUTPUT_TEXT,339564f77bd1e7ae48eb5d6f564786cfc7f6d29434365a2ee36cab0c56ed6209
+5,planar,macro,t005_planar_macro.txt,MISSING,,,,,"documentation limitation: planar macro not available; configuration assessed from the report, the MLO blocks and the screenshots (50 um) - not a reason to discard the recovered results",,
+5,dose,mlo,t005_dose_mlo.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t05/t005_dose_mlo.txt,802,2026-12-04 00:02:06,e6bd8498753b8342,,NATIVE_EXPORT_USER_SAVED,e6bd8498753b834286667bfe81e11dded5a526cbab6435dcad6c33287074b1b7
+5,dose,mlr,t005_dose_mlr.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t05/t005_dose_mlr.txt.txt,13864,2026-12-03 23:53:33,6bce091bc3a9c810,stored as 't005_dose_mlr.txt.txt' (duplicated extension),RECOVERED_ORIGINAL_OUTPUT_TEXT,6bce091bc3a9c8101462311d04847ef7cd7befc36bb9e0d27c17a82ea5c84487
+5,dose,macro,t005_dose_macro.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t05/t005_dose_macro.txt,2439,2026-12-04 00:02:06,30940ae3a0c43a55,,NATIVE_EXPORT_USER_SAVED,30940ae3a0c43a555d98a3747178527795bbb1a360f4f67eacbf4b114f84c623
+5,planar,source,t005_planar_source.png,MISSING,,,,,not found,,
+5,planar,geometry,t005_planar_geometry.png,MISSING,,,,,not found,,
+5,planar,analysis,t005_planar_analysis.png,MISSING,,,,,not found,,
+5,planar,cuts,t005_planar_cuts.png,MISSING,,,,,not found,,
+5,dose,analysis,t005_dose_analysis.png,MISSING,,,,,not found,,
+25,planar,mlo,t025_planar_mlo.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t025/t025_planar_mlo.txt.txt,40079,2026-12-03 23:54:12,834592805ffebd43,stored as 't025_planar_mlo.txt.txt' (duplicated extension),RECOVERED_ORIGINAL_OUTPUT_TEXT,834592805ffebd43755d2f1bc2ce34b7cbdca6ae87ca7a9be067b83db02e1254
+25,planar,mlr,t025_planar_mlr.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t025/t025_planar_mlr.txt.txt,13403,2026-12-03 23:54:47,9d25300166e36376,stored as 't025_planar_mlr.txt.txt' (duplicated extension),RECOVERED_ORIGINAL_OUTPUT_TEXT,9d25300166e363765d4e51bbce89ca8ac280698c95efcc0bba9b4762dadd7061
+25,planar,macro,t025_planar_macro.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t025/t025_planar_macro.txt,2591,2026-12-04 00:02:06,3a95a154ac0a05dd,,NATIVE_EXPORT_USER_SAVED,3a95a154ac0a05dd3e7079c33187038f58ad3dd71f4143c4bea4c56ec4403f69
+25,dose,mlo,t025_dose_mlo.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t025/t025_dose_mlo.txt,802,2026-12-04 00:02:06,a272abbf6c48e90e,,NATIVE_EXPORT_USER_SAVED,a272abbf6c48e90e6f871c03866088c85ceb3be6538a147c37e6fa273e8c457d
+25,dose,mlr,t025_dose_mlr.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t025/t025_dose_mlr.txt.txt,13864,2026-12-03 23:55:26,ef066523739a1f34,stored as 't025_dose_mlr.txt.txt' (duplicated extension),RECOVERED_ORIGINAL_OUTPUT_TEXT,ef066523739a1f34c798080ede98cc70d6dfe6e35ca0b8694ec3f218545ec533
+25,dose,macro,t025_dose_macro.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t025/t025_dose_macro.txt,2439,2026-12-04 00:02:06,432df62d42bb56ce,,NATIVE_EXPORT_USER_SAVED,432df62d42bb56ce6a955aeeb51747f9c542c74b5845c69dc610a02d32331b9d
+25,planar,source,t025_planar_source.png,MISSING,,,,,not found,,
+25,planar,geometry,t025_planar_geometry.png,MISSING,,,,,not found,,
+25,planar,analysis,t025_planar_analysis.png,MISSING,,,,,not found,,
+25,planar,cuts,t025_planar_cuts.png,MISSING,,,,,not found,,
+25,dose,analysis,t025_dose_analysis.png,MISSING,,,,,not found,,
+50,planar,mlo,t050_planar_mlo.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t050/t050_planar_mlo.txt.txt,40079,2026-12-03 23:56:14,41579db8fabe4504,stored as 't050_planar_mlo.txt.txt' (duplicated extension),RECOVERED_ORIGINAL_OUTPUT_TEXT,41579db8fabe450471e49894d6e8b9b29a67b896e9ec978a3b06ab58d97f3dec
+50,planar,mlr,t050_planar_mlr.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t050/t050_planar_mlr.txt.txt,13403,2026-12-03 23:56:34,30f68885512d2348,stored as 't050_planar_mlr.txt.txt' (duplicated extension),RECOVERED_ORIGINAL_OUTPUT_TEXT,30f68885512d23489609ab8b4d06b5a40c2e24e614c122ace0425435f3fc8add
+50,planar,macro,t050_planar_macro.txt,MISSING,,,,,"documentation limitation: planar macro not available; configuration assessed from the report, the MLO blocks and the screenshots (50 um) - not a reason to discard the recovered results",,
+50,dose,mlo,t050_dose_mlo.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t050/t050_dose_mlo.txt,802,2026-12-03 20:25:52,2f2448239cc46179,,NATIVE_EXPORT_USER_SAVED,2f2448239cc46179aefa1e4beae52ba97e0902b9c923d3f144973ba4ea8488ac
+50,dose,mlr,t050_dose_mlr.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t050/t050_dose_mlr.txt,13581,2026-12-03 20:25:52,70289e29037888aa,,NATIVE_EXPORT_USER_SAVED,70289e29037888aa474c41b81fae660c0893b57f8f060e01dbdd33f5f205fab3
+50,dose,macro,t050_dose_macro.txt,PRESENT,diagnostics/benchmark_v7/native_exports/t050/t050_dose_macro.txt,2439,2026-12-03 20:22:48,4125fbbb26b0870b,,NATIVE_EXPORT_USER_SAVED,4125fbbb26b0870b61c1f028e6d2561a879e080e102fc7cac47ff91084c0d5f4
+50,planar,source,t050_planar_source.png,PRESENT,diagnostics/benchmark_v7/native_exports/t050/t050_planar_source.png.png,143733,2026-12-03 19:52:44,95e322607f1d7292,stored as 't050_planar_source.png.png' (duplicated extension),NATIVE_EXPORT_USER_SAVED,95e322607f1d729268b434c4810bf7a54a05a4fdbe044431c7b17dea2ed75430
+50,planar,geometry,t050_planar_geometry.png,PRESENT,diagnostics/benchmark_v7/native_exports/t050/t050_planar_geometry.png.png,109274,2026-12-03 19:57:22,1094c467ebc07f73,stored as 't050_planar_geometry.png.png' (duplicated extension),NATIVE_EXPORT_USER_SAVED,1094c467ebc07f73e9d92201ddf73c1b09a62d94afe16379035b2b8d492c911c
+50,planar,analysis,t050_planar_analysis.png,PRESENT,diagnostics/benchmark_v7/native_exports/t050/t050_planar_analysis.png.png,93828,2026-12-03 20:01:56,061c1b3cf8cab306,stored as 't050_planar_analysis.png.png' (duplicated extension),NATIVE_EXPORT_USER_SAVED,061c1b3cf8cab30606ab19715dac950cd6f300dee6ec26ec96b3509677eee1f4
+50,planar,cuts,t050_planar_cuts.png,PRESENT,diagnostics/benchmark_v7/native_exports/t050/t050_planar_cuts.png.png,77350,2026-12-03 20:06:22,6a3e40e4ab3264c6,stored as 't050_planar_cuts.png.png' (duplicated extension),NATIVE_EXPORT_USER_SAVED,6a3e40e4ab3264c6906c670c4a3e9d3f3e9a5205b079ddff8af2a534ba41e66c
+50,dose,analysis,t050_dose_analysis.png,PRESENT,diagnostics/benchmark_v7/native_exports/t050/t050_dose_analysis.png.png,64501,2026-12-03 20:17:16,ea6e0083c1e35083,stored as 't050_dose_analysis.png.png' (duplicated extension),NATIVE_EXPORT_USER_SAVED,ea6e0083c1e3508347b56ddd6c84467bb12419f9371a0890a93af6f048b03246
+100,planar,mlo,t100_planar_mlo.txt,MISSING,,,,,absent from native_exports,,
+100,planar,mlr,t100_planar_mlr.txt,MISSING,,,,,absent from native_exports,,
+100,planar,macro,t100_planar_macro.txt,MISSING,,,,,absent from native_exports,,
+100,dose,mlo,t100_dose_mlo.txt,MISSING,,,,,absent from native_exports,,
+100,dose,mlr,t100_dose_mlr.txt,MISSING,,,,,absent from native_exports,,
+100,dose,macro,t100_dose_macro.txt,MISSING,,,,,absent from native_exports,,
+100,planar,source,t100_planar_source.png,MISSING,,,,,absent from native_exports,,
+100,planar,geometry,t100_planar_geometry.png,MISSING,,,,,absent from native_exports,,
+100,planar,analysis,t100_planar_analysis.png,MISSING,,,,,absent from native_exports,,
+100,planar,cuts,t100_planar_cuts.png,MISSING,,,,,absent from native_exports,,
+100,dose,analysis,t100_dose_analysis.png,MISSING,,,,,absent from native_exports,,
+100,all,pasted_text,(not a native file),NON_NATIVE_PASTED_TEXT,diagnostics/benchmark_v7/validation_results/processed_data/provenance/pasted_100um_mulassis_text.txt,198199,,14dd614c2c613b45,"verbatim copy of the text pasted into the session (5 reports + the .mlo blocks of 3 simulation days' runs, 10:41:57-11:11:24); copied from the session scratchpad, parsed into inputs/mulassis_blocks.csv",PASTED_SESSION_TEXT,14dd614c2c613b45d2ccc91e3ecd3a565f3d00d9daf89f87e016b2f705391cab
+100,planar+omni,parsed_blocks,(derived),DERIVED,diagnostics/ddd_comparison_t100/inputs/mulassis_blocks.csv,236888,,1b0b31a636f165af,parsed programmatically from the pasted text,NATIVE_EXPORT_USER_SAVED,1b0b31a636f165af741c72cafb7e7aec6a815b8b71c5f19b973dcc1a3ceb21f3
+50,planar,pasted_text,(not a native file),NON_NATIVE_PASTED_TEXT,diagnostics/benchmark_v7/validation_results/processed_data/provenance/pasted_50um_planar_text.txt,52517,,cc078128f6276e37,verbatim planar .mlo blocks + .mlr report of run 15:09:47/48 pasted into the session (recovered from the session transcript),PASTED_SESSION_TEXT,cc078128f6276e37861381baeb5d9cc68c0aa07532b64e5d0af6e0529f53d2b5
+5,planar,excluded_run_18:37:02,(not used),EXCLUDED_INCOMPLETE_RUN,diagnostics/benchmark_v7/validation_results/processed_data/provenance/pasted_5um_planar_183702_mlr.txt,13401,,0a6f83075b68f527,"5 um planar run stamped 18:37:02: scored boundaries 1, 2, 3 (no boundary 4) and the .mlo is truncated; NOT used. The 5 um planar run used is 15:44:51",PASTED_SESSION_TEXT,0a6f83075b68f5274c69d210a06a41b2d9f55edeea365197df8762017409cd13
+5,planar,excluded_run_18:37:02,(not used),EXCLUDED_INCOMPLETE_RUN,diagnostics/benchmark_v7/validation_results/processed_data/provenance/pasted_5um_planar_183702_mlo_partial.txt,56684,,d1fae83e92e0ae90,"5 um planar run stamped 18:37:02: scored boundaries 1, 2, 3 (no boundary 4) and the .mlo is truncated; NOT used. The 5 um planar run used is 15:44:51",PASTED_SESSION_TEXT,d1fae83e92e0ae90c7a6680c6f9bb8299b8383de27d84a40bc727c8500c616fb

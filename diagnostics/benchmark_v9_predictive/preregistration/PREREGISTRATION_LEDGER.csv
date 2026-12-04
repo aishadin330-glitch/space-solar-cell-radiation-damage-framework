@@ -1,0 +1,14 @@
+utc_time,event,file,sha256
+2026-12-03T23:11:25Z,model freeze manifest written (218 files),preregistration/MODEL_FREEZE_MANIFEST.sha256,13e43197fcb1f988a1d91932bb6621fd4e534bb3967af5044c9b70da1492d0a3
+2026-12-03T23:11:25Z,environment versions recorded,preregistration/ENVIRONMENT_VERSIONS.txt,1d958a22006b1354eead46abf1cb1f91ee7d9c919080e6dfda090084d4d22c2f
+2026-12-03T23:12:49Z,ACCEPTANCE_CRITERIA.md locked,preregistration/ACCEPTANCE_CRITERIA.md,abb9065c3cce1b09d59af4a1a966e19a93b51d2aacb612a5548adfa8badcb8a8
+2026-12-03T23:12:49Z,PREDICTIVE_VALIDATION_PROTOCOL.md locked,preregistration/PREDICTIVE_VALIDATION_PROTOCOL.md,4e52dcfb9e3d2fd9feeb9ee3fa82c930b8fa10241b48d67df10f31a4bd9a3838
+2026-12-03T23:13:44Z,frozen predictions and prediction manifest written (776 records),frozen_predictions/PREDICTION_MANIFEST.sha256,12d19d14e4ca303e023fe2924f926cbc9c87530b8dcf2f9f278fd69f0ee87135
+2026-12-03T23:16:21Z,erratum 1 (incident-position expectation) written,preregistration/ERRATUM_1_incident_position.md,943fb1ce91e7a681ec40786421fc1bd7fab2f710881606ad43a3b55d7d508997
+2026-12-04T10:45:20Z,stage B started: preservation verified; 12 native files hashed,native_exports/NATIVE_INPUT_MANIFEST.sha256,e0c119fa456ad800c435afc642d84a7652a7acbe24d8de9772856c5c064f5905
+2026-12-04T10:46:23Z,stage B run classification locked BEFORE the comparison with the frozen predictions,tables/SIMULATION_CLASSIFICATION.csv,3be8b8f12c4f50ec6da877369323a1f6ae0fd74c325d3083609188ade70ba9e7
+2026-12-04T10:46:23Z,stage B per-run check table locked,tables/SIMULATION_CHECKS.csv,c8d45f0a3d8626da7859167f854b2e1944c8fa24440bbef8fab8da1e78e991ad
+2026-12-04T11:29:07Z,repeat guide for T010_PLANAR written after stage B (no repeat run exists yet),mulassis_guides/T010_PLANAR_REPEAT_GUIDE.md,83767e3bcda18b77325fb4c7bf97fd0180c80e0296a145a5b97affbe0b835972
+2026-12-04T11:53:50Z,stage B repeat run T010_PLANAR_R2 classification locked BEFORE any comparison,tables/REPEAT_SIMULATION_CLASSIFICATION.csv,9f393e96f6dc612ce09a96f29487dde1de33b144dba98808acaac223c8ce3673
+2026-12-04T11:53:50Z,stage B repeat run check table locked,tables/REPEAT_SIMULATION_CHECKS.csv,73155e5578b3980888d946013e229cf1b273f9de44bdcbd134cc5eaa2beb87d2
+2026-12-04T11:54:37Z,stage B repeat: 3 native files of T010_PLANAR attempt 2 hashed,native_exports/NATIVE_REPEAT_MANIFEST.sha256,b36b6d0fd185114ba6aef1688c7941e11a89dbee7712a7894fa6e69070993b4c

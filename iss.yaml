@@ -1,0 +1,54 @@
+# ISS baseline. The SPENVIS file must be supplied (data/spenvis/README.md). Cell stack, NIEL and
+# degradation data are still SYNTHETIC placeholders (data/demo): replace before reporting anything.
+study:
+  name: "iss_baseline"
+  description: "ISS orbit (~410 km, 51.6 deg); cell, array, NIEL and degradation data are still placeholders"
+
+mission:
+  orbit_type: "ISS"            # ISS, ~410 km, 51.6 deg inclination (informational; the SPENVIS file defines the environment)
+  duration_years: 1          # matches the 365-day SPENVIS run
+  spectra:
+    - particle: proton
+      type: integral            # integral fluence is SPENVIS's own total; the sparse differential table integrates 6-13% high
+      file: data/spenvis/protons_integral.dat
+      # Adjust to the real file: column indices and unit scales.
+      energy_col: 0
+      value_col: 2               # column 3 = total-mission integral fluence above E (cm-2)
+      # energy_scale: 1.0      # 1e-3 if the file is in keV
+      # value_scale: 1.0       # if the file is a flux (cm-2 s-1 MeV-1): mission seconds, 5 y = 1.5779e8
+
+cell:
+  technology: "2D perovskite, MoS2 / (ThMA)2(MA)2Pb3I10 / graphene"   # glass/FTO/MoS2/perovskite/graphene/Au
+  active_layer: perovskite         # damage is evaluated for the spectrum entering this layer
+  layers:                          # front (sun side) first. [P] = from the user's table, [A] = ASSUMPTION to confirm
+    - {name: glass, material: SiO2, thickness_um: 100, density_g_cm3: 2.20}        # [A] thickness: this is the coverglass sweep variable; soda-lime is ~2.5 g/cm3
+    - {name: FTO, material: FTO, thickness_um: 0.4, density_g_cm3: 6.0}           # [A] 400 nm, film density below SnO2 bulk 6.95
+    - {name: MoS2, material: MoS2, thickness_um: 0.030, density_g_cm3: 5.06}      # [P] 30 nm, bulk MoS2 density
+    - {name: perovskite, material: ThMA2MA2Pb3I10, thickness_um: 0.450, density_g_cm3: 3.8}  # [P] 450 nm; [A] density (MAPbI3 is 4.16, 2D RP phases lighter)
+    - {name: graphene, material: graphene, thickness_um: 0.025, density_g_cm3: 2.2}  # [P] 25 nm, graphite-like density
+    - {name: Au, material: Au, thickness_um: 0.1, density_g_cm3: 19.3}            # [A] 100 nm
+
+spectrum:
+  energy_min_MeV: 0.01   # DECISION: keep; protons arriving below this are reported, not counted, until real low-energy NIEL exists
+  energy_max_MeV: 1000
+  bins_per_decade: 10
+  rebin_tolerance: 0.01
+
+transport:
+  mode: csda                       # csda = built-in stand-in (protons only); import = MULASSIS CSVs
+  # Isotropic omnidirectional fluence vs planar source. 1.0 = treat as normally incident (conservative);
+  # 0.25 = fluence through one face of a flat plate. A physics decision: state it in the thesis.
+  omni_to_planar_factor: 1.0
+
+damage:
+  method: NRL_Dd
+  niel_files:
+    proton: data/demo/niel_proton_GaAs_SYNTHETIC.csv
+  degradation_file: data/demo/degradation_SYNTHETIC.csv
+  # ref_electron_niel_MeV_cm2_g: 1.0e-3   # optional: enables equivalent 1 MeV electron fluence
+
+array:
+  bol_power_W: 100
+
+run:
+  output_dir: results

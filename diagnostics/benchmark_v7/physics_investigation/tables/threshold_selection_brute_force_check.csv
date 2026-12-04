@@ -1,0 +1,28 @@
+method,endpoint_dose_Gy,endpoint_of_thickness_um,probe,limit_probe_Gy,selected_by_rule,selected_by_interval_table,consistent
+CSDA (built-in),68.77501123264392,5,just below,68.7750112326439,25.0,25.0,True
+CSDA (built-in),68.77501123264392,5,at (inclusive),68.77501123264392,5.0,5.0,True
+CSDA (built-in),68.77501123264392,5,just above,68.77501123264393,5.0,5.0,True
+CSDA (built-in),32.51436342547536,25,just below,32.51436342547535,50.0,50.0,True
+CSDA (built-in),32.51436342547536,25,at (inclusive),32.51436342547536,25.0,25.0,True
+CSDA (built-in),32.51436342547536,25,just above,32.514363425475366,25.0,25.0,True
+CSDA (built-in),22.059963879293186,50,just below,22.059963879293182,,,True
+CSDA (built-in),22.059963879293186,50,at (inclusive),22.059963879293186,50.0,50.0,True
+CSDA (built-in),22.059963879293186,50,just above,22.05996387929319,50.0,50.0,True
+MULASSIS (configuration-matched),100.0819,5,just below,100.08189999999999,25.0,25.0,True
+MULASSIS (configuration-matched),100.0819,5,at (inclusive),100.0819,5.0,5.0,True
+MULASSIS (configuration-matched),100.0819,5,just above,100.08190000000002,5.0,5.0,True
+MULASSIS (configuration-matched),37.85787,25,just below,37.85786999999999,50.0,50.0,True
+MULASSIS (configuration-matched),37.85787,25,at (inclusive),37.85787,25.0,25.0,True
+MULASSIS (configuration-matched),37.85787,25,just above,37.857870000000005,25.0,25.0,True
+MULASSIS (configuration-matched),24.59494,50,just below,24.594939999999998,,,True
+MULASSIS (configuration-matched),24.59494,50,at (inclusive),24.59494,50.0,50.0,True
+MULASSIS (configuration-matched),24.59494,50,just above,24.594940000000005,50.0,50.0,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),96.34380404175248,5,just below,96.34380404175246,25.0,25.0,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),96.34380404175248,5,at (inclusive),96.34380404175248,5.0,5.0,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),96.34380404175248,5,just above,96.34380404175249,5.0,5.0,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),37.298696798211154,25,just below,37.29869679821115,50.0,50.0,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),37.298696798211154,25,at (inclusive),37.298696798211154,25.0,25.0,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),37.298696798211154,25,just above,37.29869679821116,25.0,25.0,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),24.543249435163588,50,just below,24.543249435163585,,,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),24.543249435163588,50,at (inclusive),24.543249435163588,50.0,50.0,True
+CSDA with PSTAR-based reference stopping in the perovskite (what-if),24.543249435163588,50,just above,24.54324943516359,50.0,50.0,True

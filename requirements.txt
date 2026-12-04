@@ -1,0 +1,8 @@
+numpy>=2
+scipy
+pandas
+pyyaml
+matplotlib
+h5py
+streamlit
+pytest

@@ -1,0 +1,57 @@
+component,parameter,value,unit,source,note
+graphene,d_nm,25,nm,T1,
+graphene,eps,6.0,-,T1,
+graphene,chi,3.9,eV,T1,
+graphene,eg,1.8,eV,T1,
+graphene,nc,1e+21,cm-3,T1,
+graphene,nv,1e+21,cm-3,T1,
+graphene,mu_n,281,cm2/Vs,T1,
+graphene,mu_p,365,cm2/Vs,T1,
+graphene,na,3.6e+16,cm-3,T1,
+graphene,nd,0.0,cm-3,T1,
+graphene,nt,5e+17,cm-3,T1,
+graphene,et_above_ev,0.6,eV above Ev,TX,
+graphene,sig_n,1e-17,cm2,TX,
+graphene,sig_p,1e-17,cm2,TX,
+graphene,alpha0,100000.0,cm-1,AS,
+2DRP,d_nm,600,nm,T1,Table 1 gives 450 nm; 600 nm is the paper's optimum (TX sec. 3). Both are run.
+2DRP,eps,25.0,-,T1,
+2DRP,chi,3.95,eV,T1,
+2DRP,eg,1.59,eV,T1,
+2DRP,nc,2.2e+18,cm-3,T1,
+2DRP,nv,1.8e+19,cm-3,T1,
+2DRP,mu_n,0.00176,cm2/Vs,T1,
+2DRP,mu_p,0.00178,cm2/Vs,T1,
+2DRP,na,1e+16,cm-3,T1,
+2DRP,nd,0.0,cm-3,T1,
+2DRP,nt,100000000000000.0,cm-3,T1,Table 1 gives 5e16; the paper's sweep adopts 1e14 (TX sec. 3); the optimised value is in SI Table S2 (missing)
+2DRP,et_above_ev,0.6,eV above Ev,TX,
+2DRP,sig_n,1e-17,cm2,TX,
+2DRP,sig_p,1e-17,cm2,TX,
+2DRP,alpha0,100000.0,cm-1,AS,
+MoS2,d_nm,30,nm,T1,
+MoS2,eps,4.0,-,T1,
+MoS2,chi,4.2,eV,T1,
+MoS2,eg,2.3,eV,T1,
+MoS2,nc,7.5e+17,cm-3,T1,
+MoS2,nv,1.8e+18,cm-3,T1,
+MoS2,mu_n,40,cm2/Vs,T1,
+MoS2,mu_p,26,cm2/Vs,T1,
+MoS2,na,0.0,cm-3,T1,
+MoS2,nd,8e+17,cm-3,T1,
+MoS2,nt,9e+18,cm-3,T1,
+MoS2,et_above_ev,0.6,eV above Ev,TX,
+MoS2,sig_n,1e-17,cm2,TX,
+MoS2,sig_p,1e-17,cm2,TX,
+MoS2,alpha0,100000.0,cm-1,AS,
+interface graphene / 2DRP,defect density,10000000000.0,cm-2,AS,paper Table S1 missing; sensitivity run
+interface graphene / 2DRP,capture cross-section,1e-17,cm2,AS,TX says 1e-17 for all layers
+interface 2DRP / MoS2,defect density,10000000000.0,cm-2,AS,paper Table S1 missing; sensitivity run
+interface 2DRP / MoS2,capture cross-section,1e-17,cm2,AS,TX says 1e-17 for all layers
+front contact (FTO),work function,4.4,eV,TX,
+back contact (Au),work function,5.2,eV,TX,
+contacts,surface recombination velocity,10000000.0,cm/s,SCAPS,not stated in the paper
+all layers,thermal velocity,10000000.0,cm/s,TX,
+cell,series / shunt resistance,4.0 / 1000.0,ohm cm2,TX,optimised values in SI Table S2 (missing)
+cell,temperature,300,K,TX,Fig. 4a says 290 K
+cell,illumination,"AM0, 136.04 mW/cm2",-,TX,"SCAPS AM0.spe, equal to the paper's 1360.4 W/m2"

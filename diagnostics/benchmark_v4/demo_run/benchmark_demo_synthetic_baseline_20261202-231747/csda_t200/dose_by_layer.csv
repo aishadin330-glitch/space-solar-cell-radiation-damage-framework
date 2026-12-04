@@ -1,0 +1,5 @@
+layer,particle,dose_Gy
+coverglass,proton,239.93023703633963
+adhesive,proton,24.44319662082871
+active_junctions,proton,12.083810556788999
+substrate,proton,8.769276983833329

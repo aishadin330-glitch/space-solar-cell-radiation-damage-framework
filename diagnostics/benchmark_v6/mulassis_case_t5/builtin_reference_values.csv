@@ -1,0 +1,27 @@
+quantity,value,unit,basis
+shielded proton fluence at the entrance of the active layer,5936120534.031638,cm-2,"mission total, inside the energy grid"
+lowest incident energy reaching the active layer (cut-off),0.4522867379582358,MeV,"normal incidence through the upstream layers, exact range inversion with the stopping sources listed below"
+"fluence arriving at the active layer below the grid minimum, not counted",99246228.45314237,cm-2,energy_min_MeV = 0.01; MULASSIS counts below this must be excluded the same way before comparing totals
+Dd in the active layer (PLACEHOLDER synthetic NIEL),39960030046.50738,MeV/g,not a physical result for this cell
+EOL power (PLACEHOLDER synthetic NIEL and degradation),182.3302102834707,W per m2 of cell,illustrative only
+"total deposited dose, layer coverglass (local deposition, primaries only)",250.7567836624714,Gy,"all kinetic energy lost by primary protons, assumed deposited where lost"
+"electronic-stopping share of that dose, layer coverglass",250.1864725613612,Gy,integral of (S_el/S_tot) dE; MULASSIS dose is not directly this
+"total deposited dose, layer Au (local deposition, primaries only)",53.21356138372929,Gy,"all kinetic energy lost by primary protons, assumed deposited where lost"
+"electronic-stopping share of that dose, layer Au",53.12415809381685,Gy,integral of (S_el/S_tot) dE; MULASSIS dose is not directly this
+"total deposited dose, layer graphene (local deposition, primaries only)",228.43109329775706,Gy,"all kinetic energy lost by primary protons, assumed deposited where lost"
+"electronic-stopping share of that dose, layer graphene",227.91889786534387,Gy,integral of (S_el/S_tot) dE; MULASSIS dose is not directly this
+"total deposited dose, layer perovskite (local deposition, primaries only)",68.77501194641802,Gy,"all kinetic energy lost by primary protons, assumed deposited where lost"
+"electronic-stopping share of that dose, layer perovskite",68.775011946418,Gy,"integral of (S_el/S_tot) dE; MULASSIS dose is not directly this; equals the total by construction: this layer uses the Bethe fallback, which has no nuclear term"
+"total deposited dose, layer MoS2 (local deposition, primaries only)",94.61592247519573,Gy,"all kinetic energy lost by primary protons, assumed deposited where lost"
+"electronic-stopping share of that dose, layer MoS2",94.61592247519573,Gy,"integral of (S_el/S_tot) dE; MULASSIS dose is not directly this; equals the total by construction: this layer uses the Bethe fallback, which has no nuclear term"
+"total deposited dose, layer FTO (local deposition, primaries only)",82.6160907078747,Gy,"all kinetic energy lost by primary protons, assumed deposited where lost"
+"electronic-stopping share of that dose, layer FTO",82.6160907078747,Gy,"integral of (S_el/S_tot) dE; MULASSIS dose is not directly this; equals the total by construction: this layer uses the Bethe fallback, which has no nuclear term"
+"total deposited dose, layer substrate_glass (local deposition, primaries only)",176.52914112255658,Gy,"all kinetic energy lost by primary protons, assumed deposited where lost"
+"electronic-stopping share of that dose, layer substrate_glass",176.14246232723463,Gy,integral of (S_el/S_tot) dE; MULASSIS dose is not directly this
+"stopping power source, layer coverglass",NIST PSTAR table,,
+"stopping power source, layer Au",NIST PSTAR table,,
+"stopping power source, layer graphene",NIST PSTAR table,,
+"stopping power source, layer perovskite",Bethe formula (built-in),,
+"stopping power source, layer MoS2",Bethe formula (built-in),,
+"stopping power source, layer FTO",Bethe formula (built-in),,
+"stopping power source, layer substrate_glass",NIST PSTAR table,,

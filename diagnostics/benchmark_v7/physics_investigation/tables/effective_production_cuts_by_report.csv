@@ -1,0 +1,13 @@
+source,report_created,applied_default_cuts,default_region_electron_cut,perovskite_e_minus_threshold,SiO2_e_minus_threshold,region_01_electron_cut_printed,region_01_lists_a_material
+diagnostics\benchmark_v7\native_exports\t025\t025_dose_mlr.txt.txt,15:34:44,10 nm,100 um,88.1421 keV,120.07 keV,1 um,False
+diagnostics\benchmark_v7\native_exports\t025\t025_planar_mlr.txt.txt,15:31:40,10 nm,100 um,88.1421 keV,120.07 keV,1 um,False
+diagnostics\benchmark_v7\native_exports\t05\t005_dose_mlr.txt.txt,15:48:49,10 nm,100 um,88.1421 keV,120.07 keV,1 um,False
+diagnostics\benchmark_v7\native_exports\t05\t005_planar_mlr.txt.txt,15:44:51,10 nm,100 um,88.1421 keV,120.07 keV,1 um,False
+diagnostics\benchmark_v7\native_exports\t050\t050_dose_mlr.txt,15:23:31,10 nm,100 um,88.1421 keV,120.07 keV,1 um,False
+diagnostics\benchmark_v7\native_exports\t050\t050_planar_mlr.txt.txt,15:09:48,10 nm,100 um,88.1421 keV,120.07 keV,1 um,False
+pasted_100um_mulassis_text.txt report #1,10:41:57,10 nm,100 um,88.1421 keV,120.07 keV,,False
+pasted_100um_mulassis_text.txt report #2,10:47:33,10 nm,100 um,88.1421 keV,120.07 keV,1 um,False
+pasted_100um_mulassis_text.txt report #3,10:57:37,10 nm,100 um,88.1421 keV,120.07 keV,10 nm,False
+pasted_100um_mulassis_text.txt report #4,11:02:18,10 Ang,100 um,88.1421 keV,120.07 keV,10 Ang,False
+pasted_100um_mulassis_text.txt report #5,11:02:18,10 Ang,100 um,88.1421 keV,120.07 keV,10 Ang,False
+pasted_100um_mulassis_text.txt report #6,11:11:24,10 nm,100 um,88.1421 keV,120.07 keV,10 nm,False

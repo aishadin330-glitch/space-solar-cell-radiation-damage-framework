@@ -1,0 +1,99 @@
+simulation,locked_rule,check,expected,found,passed,note
+T010_PLANAR,8.1,MLO and MLR 'File Created' stamps equal and equal to the stamp reported by the user,Fri Dec 4 08:16:39 2026,Fri Dec 4 08:16:39 2026 | Fri Dec 4 08:16:39 2026,True,
+T010_PLANAR,8.1,stamp differs from every earlier run (earlier runs: 2026-12-03),date != Dec 3,Fri Dec 4 08:16:39 2026,True,
+T010_PLANAR,8.2,seven layers with the expected thicknesses (um),"[10.0, 0.08, 0.025, 0.6, 0.03, 0.4, 0.3]","[10.0, 0.08, 0.025, 0.6, 0.03, 0.4, 0.3]",True,
+T010_PLANAR,8.2,layer materials in order,"['Silicon_dioxide', 'Gold', 'Graphene', 'ThMA2MA2Pb3I10', 'MoS2', 'FTO_Approx', 'Silicon_dioxide']","['Silicon_dioxide', 'Gold', 'Graphene', 'ThMA2MA2Pb3I10', 'MoS2', 'FTO_Approx', 'Silicon_dioxide']",True,
+T010_PLANAR,8.2,layer start positions (um),"[-5.7175, 4.2825, 4.3625, 4.3875, 4.9875, 5.0175, 5.4175]","[-5.7175, 4.2825, 4.3625, 4.3875, 4.9875, 5.0175, 5.4175]",True,Layer-1 start must equal -total/2
+T010_PLANAR,8.2,"macro layer lines (material, sublayers, thickness)","[('Silicon_dioxide', 8, 10.0), ('Gold', 1, 0.08), ('Graphene', 1, 0.025), ('ThMA2MA2Pb3I10', 1, 0.6), ('MoS2', 1, 0.03), ('FTO_Approx', 1, 0.4), ('Silicon_dioxide', 1, 0.3)]","[('Silicon_dioxide', 8, 10.0), ('Gold', 1, 0.08), ('Graphene', 1, 0.025), ('ThMA2MA2Pb3I10', 1, 0.6), ('MoS2', 1, 0.03), ('FTO_Approx', 1, 0.4), ('Silicon_dioxide', 1, 0.3)]",True,
+T010_PLANAR,8.2,material densities (g/cm3) in the MLR,"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",True,
+T010_PLANAR,8.2,"macro material definitions (name, composition, density)",Si-O2 2.2; Au 19.3; C 2.25; Mo-S2 4.78; C12-H28-N4-S2-Pb3-I10 1.85; Sn-O2 3.38,"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'MoS2': 4.78, 'ThMA2MA2Pb3I10': 1.85, 'FTO_Approx': 3.38}",True,
+T010_PLANAR,8.2,"element mass fractions in the MLR vs the frozen formulas (max |diff| in % points, printed to 0.01 %)",<= 0.02,0.0046,True,
+T010_PLANAR,8.3,completed histories,1000000,1000000.0,True,
+T010_PLANAR,8.3,incident fluence (particles/cm2),8528900000.0,8528900000.0,True,
+T010_PLANAR,8.3,"incident position z (mm), Erratum 1: rule value +-0.0001",-0.0057,-0.0057,True,T075 prints -0.0383 for the rule value -0.0382 (inside the tolerance; the 100 um reference printed -0.0508 for -0.0507)
+T010_PLANAR,8.4,"MULASSIS tag ml-v01-26 and Geant4 10.1 patch 03 (MLO header), scenario QBBC",ml-v01-26; geant4-10-01-patch-03; QBBC,tag ml-v01-26; geant4-10-01-patch-03; QBBC,True,
+T010_PLANAR,8.5,applied default cuts 10 nm; DefaultRegionForTheWorld 100 um; effective energy thresholds equal to the reference runs,perovskite e- 88.1421 keV; SiO2 120.07; Au 349.521,88.1421; 120.07; 349.521,True,
+T010_PLANAR,8.5,region_01 and 'layer region_01 N' regions list no material (empty 'Cuts in Energy'),True,True,True,
+T010_PLANAR,8.5,macro equals the expected macro line by line (blank lines ignored),no differing line,"6 differing line(s): ['/analysis/fluence/add  2', '/analysis/fluence/add  3', '/analysis/fluence/add  5', '/analysis/fluence/add  6', '/analysis/fluence/add  7', '/analysis/fluence/add  8']",False,
+T010_PLANAR,8.6,"required blocks present: Boundaries 1 and 4 x (0-180, 0-90, 90-180 deg)",6 blocks,24 distinct blocks; required present: True,True,
+T010_PLANAR,8.6,exactly six complete data blocks (locked wording) / only Boundaries 1 and 4 scored,"6 blocks; boundaries {1, 4}","24 blocks; boundaries [1, 2, 3, 4, 5, 6, 7, 8]; macro boundaries [1, 2, 3, 4, 5, 6, 7, 8]",False,Deviation A for T010_PLANAR: all eight boundaries were scored (24 blocks)
+T010_PLANAR,8.6,"100 rows per block, no duplicate block, no malformed row, 'End of File' present",100 rows x blocks,rows per block [100]; duplicates 0; problems [],True,
+T010_PLANAR,8.6,"energy grid: 100 log bins, 10 keV - 1 GeV, contiguous (printed to 5 digits)","geomspace(10 keV, 1e6 keV, 101)",10.0 .. 1000000.0 keV,True,
+T010_PLANAR,8.6,reported mean energy inside its bin (or 0 for empty bins),True,True,True,
+T010_PLANAR,8.6,every block carries the run stamp; particle = proton,True,True,True,
+T010_PLANAR,8.6,"block consistency: total (0-180) = forward (0-90) + backward (90-180) bin by bin, to printed precision",True,True,True,
+T010_PLANAR,8.7,Boundary-1 forward fluence equals the incident fluence within 1e-3,8528900000.0,8.528881e+09,True,
+T010_PLANAR,8.7,macro beam direction /gps/direction 0 0 1 (normal incidence),"(0.0, 0.0, 1.0)","(0.0, 0.0, 1.0)",True,source-page screenshot not supplied (documentation limitation; the rule's lead-in names the MLR/MLO/macro as the evidence)
+T010_PLANAR,8.7,source spectrum macro executed,/control/execute spenvis_gps.g4mac,spenvis_gps.g4mac,True,the content of spenvis_gps.g4mac is not available (Deviation B)
+T010_PLANAR,8.8,"native files, unedited, no pasted or recovered text",native export with SHA-256,recovered text of SPENVIS outputs supplied through ChatGPT; SHA-256 recorded; file names of two files carry a doubled .txt.txt,False,"NOT satisfied as written (Deviation D); contents checkable, byte-for-byte authentication impossible"
+T010_DOSE,8.1,MLO and MLR 'File Created' stamps equal and equal to the stamp reported by the user,Fri Dec 4 08:26:57 2026,Fri Dec 4 08:26:57 2026 | Fri Dec 4 08:26:57 2026,True,
+T010_DOSE,8.1,stamp differs from every earlier run (earlier runs: 2026-12-03),date != Dec 3,Fri Dec 4 08:26:57 2026,True,
+T010_DOSE,8.2,seven layers with the expected thicknesses (um),"[10.0, 0.08, 0.025, 0.6, 0.03, 0.4, 0.3]","[10.0, 0.08, 0.025, 0.6, 0.03, 0.4, 0.3]",True,
+T010_DOSE,8.2,layer materials in order,"['Silicon_dioxide', 'Gold', 'Graphene', 'ThMA2MA2Pb3I10', 'MoS2', 'FTO_Approx', 'Silicon_dioxide']","['Silicon_dioxide', 'Gold', 'Graphene', 'ThMA2MA2Pb3I10', 'MoS2', 'FTO_Approx', 'Silicon_dioxide']",True,
+T010_DOSE,8.2,layer start positions (um),"[-5.7175, 4.2825, 4.3625, 4.3875, 4.9875, 5.0175, 5.4175]","[-5.7175, 4.2825, 4.3625, 4.3875, 4.9875, 5.0175, 5.4175]",True,Layer-1 start must equal -total/2
+T010_DOSE,8.2,"macro layer lines (material, sublayers, thickness)","[('Silicon_dioxide', 8, 10.0), ('Gold', 1, 0.08), ('Graphene', 1, 0.025), ('ThMA2MA2Pb3I10', 1, 0.6), ('MoS2', 1, 0.03), ('FTO_Approx', 1, 0.4), ('Silicon_dioxide', 1, 0.3)]","[('Silicon_dioxide', 8, 10.0), ('Gold', 1, 0.08), ('Graphene', 1, 0.025), ('ThMA2MA2Pb3I10', 1, 0.6), ('MoS2', 1, 0.03), ('FTO_Approx', 1, 0.4), ('Silicon_dioxide', 1, 0.3)]",True,
+T010_DOSE,8.2,material densities (g/cm3) in the MLR,"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",True,
+T010_DOSE,8.2,"macro material definitions (name, composition, density)",Si-O2 2.2; Au 19.3; C 2.25; Mo-S2 4.78; C12-H28-N4-S2-Pb3-I10 1.85; Sn-O2 3.38,"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'MoS2': 4.78, 'ThMA2MA2Pb3I10': 1.85, 'FTO_Approx': 3.38}",True,
+T010_DOSE,8.2,"element mass fractions in the MLR vs the frozen formulas (max |diff| in % points, printed to 0.01 %)",<= 0.02,0.0046,True,
+T010_DOSE,8.3,completed histories,1000000,1000000.0,True,
+T010_DOSE,8.3,incident fluence (particles/cm2),8528900000.0,8528900000.0,True,
+T010_DOSE,8.3,"incident position z (mm), Erratum 1: rule value +-0.0001",-0.0057,-0.0057,True,T075 prints -0.0383 for the rule value -0.0382 (inside the tolerance; the 100 um reference printed -0.0508 for -0.0507)
+T010_DOSE,8.4,"MULASSIS tag ml-v01-26 and Geant4 10.1 patch 03 (MLO header), scenario QBBC",ml-v01-26; geant4-10-01-patch-03; QBBC,tag ml-v01-26; geant4-10-01-patch-03; QBBC,True,
+T010_DOSE,8.5,applied default cuts 10 nm; DefaultRegionForTheWorld 100 um; effective energy thresholds equal to the reference runs,perovskite e- 88.1421 keV; SiO2 120.07; Au 349.521,88.1421; 120.07; 349.521,True,
+T010_DOSE,8.5,region_01 and 'layer region_01 N' regions list no material (empty 'Cuts in Energy'),True,True,True,
+T010_DOSE,8.5,macro equals the expected macro line by line (blank lines ignored),no differing line,0 differing line(s): [],True,
+T010_DOSE,8.6,"dose MLO: seven layers, thickness and density columns","7 rows; thickness [0.001, 8.000000000000001e-06, 2.5e-06, 6e-05, 3e-06, 4e-05, 3e-05] cm",7 rows,True,
+T010_DOSE,8.6,macro dose layers 1-7 in rad; no fluence analysis,"dose layers [1..7], rad","[1, 2, 3, 4, 5, 6, 7], rad",True,
+T010_DOSE,8.6,dose MLO equals the (rounded) dose table of the MLR,True,True,True,full-precision MLO values are used for the benchmark; the MLR is used for consistency only
+T010_DOSE,8.7,macro beam direction /gps/direction 0 0 1 (normal incidence),"(0.0, 0.0, 1.0)","(0.0, 0.0, 1.0)",True,source-page screenshot not supplied (documentation limitation; the rule's lead-in names the MLR/MLO/macro as the evidence)
+T010_DOSE,8.7,source spectrum macro executed,/control/execute spenvis_gps.g4mac,spenvis_gps.g4mac,True,the content of spenvis_gps.g4mac is not available (Deviation B)
+T010_DOSE,8.8,"native files, unedited, no pasted or recovered text",native export with SHA-256,recovered text of SPENVIS outputs supplied through ChatGPT; SHA-256 recorded; file names of two files carry a doubled .txt.txt,False,"NOT satisfied as written (Deviation D); contents checkable, byte-for-byte authentication impossible"
+T075_PLANAR,8.1,MLO and MLR 'File Created' stamps equal and equal to the stamp reported by the user,Fri Dec 4 11:30:03 2026,Fri Dec 4 11:30:03 2026 | Fri Dec 4 11:30:03 2026,True,
+T075_PLANAR,8.1,stamp differs from every earlier run (earlier runs: 2026-12-03),date != Dec 3,Fri Dec 4 11:30:03 2026,True,
+T075_PLANAR,8.2,seven layers with the expected thicknesses (um),"[75.0, 0.08, 0.025, 0.6, 0.03, 0.4, 0.3]","[75.0, 0.08, 0.025, 0.6, 0.03, 0.4, 0.3]",True,
+T075_PLANAR,8.2,layer materials in order,"['Silicon_dioxide', 'Gold', 'Graphene', 'ThMA2MA2Pb3I10', 'MoS2', 'FTO_Approx', 'Silicon_dioxide']","['Silicon_dioxide', 'Gold', 'Graphene', 'ThMA2MA2Pb3I10', 'MoS2', 'FTO_Approx', 'Silicon_dioxide']",True,
+T075_PLANAR,8.2,layer start positions (um),"[-38.2175, 36.7825, 36.8625, 36.8875, 37.4875, 37.5175, 37.9175]","[-38.2175, 36.7825, 36.8625, 36.8875, 37.4875, 37.5175, 37.9175]",True,Layer-1 start must equal -total/2
+T075_PLANAR,8.2,"macro layer lines (material, sublayers, thickness)","[('Silicon_dioxide', 8, 75.0), ('Gold', 1, 0.08), ('Graphene', 1, 0.025), ('ThMA2MA2Pb3I10', 1, 0.6), ('MoS2', 1, 0.03), ('FTO_Approx', 1, 0.4), ('Silicon_dioxide', 1, 0.3)]","[('Silicon_dioxide', 8, 75.0), ('Gold', 1, 0.08), ('Graphene', 1, 0.025), ('ThMA2MA2Pb3I10', 1, 0.6), ('MoS2', 1, 0.03), ('FTO_Approx', 1, 0.4), ('Silicon_dioxide', 1, 0.3)]",True,
+T075_PLANAR,8.2,material densities (g/cm3) in the MLR,"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",True,
+T075_PLANAR,8.2,"macro material definitions (name, composition, density)",Si-O2 2.2; Au 19.3; C 2.25; Mo-S2 4.78; C12-H28-N4-S2-Pb3-I10 1.85; Sn-O2 3.38,"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'MoS2': 4.78, 'ThMA2MA2Pb3I10': 1.85, 'FTO_Approx': 3.38}",True,
+T075_PLANAR,8.2,"element mass fractions in the MLR vs the frozen formulas (max |diff| in % points, printed to 0.01 %)",<= 0.02,0.0046,True,
+T075_PLANAR,8.3,completed histories,1000000,1000000.0,True,
+T075_PLANAR,8.3,incident fluence (particles/cm2),8528900000.0,8528900000.0,True,
+T075_PLANAR,8.3,"incident position z (mm), Erratum 1: rule value +-0.0001",-0.0382,-0.0383,True,T075 prints -0.0383 for the rule value -0.0382 (inside the tolerance; the 100 um reference printed -0.0508 for -0.0507)
+T075_PLANAR,8.4,"MULASSIS tag ml-v01-26 and Geant4 10.1 patch 03 (MLO header), scenario QBBC",ml-v01-26; geant4-10-01-patch-03; QBBC,tag ml-v01-26; geant4-10-01-patch-03; QBBC,True,
+T075_PLANAR,8.5,applied default cuts 10 nm; DefaultRegionForTheWorld 100 um; effective energy thresholds equal to the reference runs,perovskite e- 88.1421 keV; SiO2 120.07; Au 349.521,88.1421; 120.07; 349.521,True,
+T075_PLANAR,8.5,region_01 and 'layer region_01 N' regions list no material (empty 'Cuts in Energy'),True,True,True,
+T075_PLANAR,8.5,macro equals the expected macro line by line (blank lines ignored),no differing line,0 differing line(s): [],True,
+T075_PLANAR,8.6,"required blocks present: Boundaries 1 and 4 x (0-180, 0-90, 90-180 deg)",6 blocks,6 distinct blocks; required present: True,True,
+T075_PLANAR,8.6,exactly six complete data blocks (locked wording) / only Boundaries 1 and 4 scored,"6 blocks; boundaries {1, 4}","6 blocks; boundaries [1, 4]; macro boundaries [1, 4]",True,
+T075_PLANAR,8.6,"100 rows per block, no duplicate block, no malformed row, 'End of File' present",100 rows x blocks,rows per block [100]; duplicates 0; problems [],True,
+T075_PLANAR,8.6,"energy grid: 100 log bins, 10 keV - 1 GeV, contiguous (printed to 5 digits)","geomspace(10 keV, 1e6 keV, 101)",10.0 .. 1000000.0 keV,True,
+T075_PLANAR,8.6,reported mean energy inside its bin (or 0 for empty bins),True,True,True,
+T075_PLANAR,8.6,every block carries the run stamp; particle = proton,True,True,True,
+T075_PLANAR,8.6,"block consistency: total (0-180) = forward (0-90) + backward (90-180) bin by bin, to printed precision",True,True,True,
+T075_PLANAR,8.7,Boundary-1 forward fluence equals the incident fluence within 1e-3,8528900000.0,8.528881e+09,True,
+T075_PLANAR,8.7,macro beam direction /gps/direction 0 0 1 (normal incidence),"(0.0, 0.0, 1.0)","(0.0, 0.0, 1.0)",True,source-page screenshot not supplied (documentation limitation; the rule's lead-in names the MLR/MLO/macro as the evidence)
+T075_PLANAR,8.7,source spectrum macro executed,/control/execute spenvis_gps.g4mac,spenvis_gps.g4mac,True,the content of spenvis_gps.g4mac is not available (Deviation B)
+T075_PLANAR,8.8,"native files, unedited, no pasted or recovered text",native export with SHA-256,recovered text of SPENVIS outputs supplied through ChatGPT; SHA-256 recorded; file names of two files carry a doubled .txt.txt,False,"NOT satisfied as written (Deviation D); contents checkable, byte-for-byte authentication impossible"
+T075_DOSE,8.1,MLO and MLR 'File Created' stamps equal and equal to the stamp reported by the user,Fri Dec 4 11:31:46 2026,Fri Dec 4 11:31:46 2026 | Fri Dec 4 11:31:46 2026,True,
+T075_DOSE,8.1,stamp differs from every earlier run (earlier runs: 2026-12-03),date != Dec 3,Fri Dec 4 11:31:46 2026,True,
+T075_DOSE,8.2,seven layers with the expected thicknesses (um),"[75.0, 0.08, 0.025, 0.6, 0.03, 0.4, 0.3]","[75.0, 0.08, 0.025, 0.6, 0.03, 0.4, 0.3]",True,
+T075_DOSE,8.2,layer materials in order,"['Silicon_dioxide', 'Gold', 'Graphene', 'ThMA2MA2Pb3I10', 'MoS2', 'FTO_Approx', 'Silicon_dioxide']","['Silicon_dioxide', 'Gold', 'Graphene', 'ThMA2MA2Pb3I10', 'MoS2', 'FTO_Approx', 'Silicon_dioxide']",True,
+T075_DOSE,8.2,layer start positions (um),"[-38.2175, 36.7825, 36.8625, 36.8875, 37.4875, 37.5175, 37.9175]","[-38.2175, 36.7825, 36.8625, 36.8875, 37.4875, 37.5175, 37.9175]",True,Layer-1 start must equal -total/2
+T075_DOSE,8.2,"macro layer lines (material, sublayers, thickness)","[('Silicon_dioxide', 8, 75.0), ('Gold', 1, 0.08), ('Graphene', 1, 0.025), ('ThMA2MA2Pb3I10', 1, 0.6), ('MoS2', 1, 0.03), ('FTO_Approx', 1, 0.4), ('Silicon_dioxide', 1, 0.3)]","[('Silicon_dioxide', 8, 75.0), ('Gold', 1, 0.08), ('Graphene', 1, 0.025), ('ThMA2MA2Pb3I10', 1, 0.6), ('MoS2', 1, 0.03), ('FTO_Approx', 1, 0.4), ('Silicon_dioxide', 1, 0.3)]",True,
+T075_DOSE,8.2,material densities (g/cm3) in the MLR,"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}","{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'ThMA2MA2Pb3I10': 1.85, 'MoS2': 4.78, 'FTO_Approx': 3.38}",True,
+T075_DOSE,8.2,"macro material definitions (name, composition, density)",Si-O2 2.2; Au 19.3; C 2.25; Mo-S2 4.78; C12-H28-N4-S2-Pb3-I10 1.85; Sn-O2 3.38,"{'Silicon_dioxide': 2.2, 'Gold': 19.3, 'Graphene': 2.25, 'MoS2': 4.78, 'ThMA2MA2Pb3I10': 1.85, 'FTO_Approx': 3.38}",True,
+T075_DOSE,8.2,"element mass fractions in the MLR vs the frozen formulas (max |diff| in % points, printed to 0.01 %)",<= 0.02,0.0046,True,
+T075_DOSE,8.3,completed histories,1000000,1000000.0,True,
+T075_DOSE,8.3,incident fluence (particles/cm2),8528900000.0,8528900000.0,True,
+T075_DOSE,8.3,"incident position z (mm), Erratum 1: rule value +-0.0001",-0.0382,-0.0383,True,T075 prints -0.0383 for the rule value -0.0382 (inside the tolerance; the 100 um reference printed -0.0508 for -0.0507)
+T075_DOSE,8.4,"MULASSIS tag ml-v01-26 and Geant4 10.1 patch 03 (MLO header), scenario QBBC",ml-v01-26; geant4-10-01-patch-03; QBBC,tag ml-v01-26; geant4-10-01-patch-03; QBBC,True,
+T075_DOSE,8.5,applied default cuts 10 nm; DefaultRegionForTheWorld 100 um; effective energy thresholds equal to the reference runs,perovskite e- 88.1421 keV; SiO2 120.07; Au 349.521,88.1421; 120.07; 349.521,True,
+T075_DOSE,8.5,region_01 and 'layer region_01 N' regions list no material (empty 'Cuts in Energy'),True,True,True,
+T075_DOSE,8.5,macro equals the expected macro line by line (blank lines ignored),no differing line,0 differing line(s): [],True,
+T075_DOSE,8.6,"dose MLO: seven layers, thickness and density columns","7 rows; thickness [0.007500000000000001, 8.000000000000001e-06, 2.5e-06, 6e-05, 3e-06, 4e-05, 3e-05] cm",7 rows,True,
+T075_DOSE,8.6,macro dose layers 1-7 in rad; no fluence analysis,"dose layers [1..7], rad","[1, 2, 3, 4, 5, 6, 7], rad",True,
+T075_DOSE,8.6,dose MLO equals the (rounded) dose table of the MLR,True,True,True,full-precision MLO values are used for the benchmark; the MLR is used for consistency only
+T075_DOSE,8.7,macro beam direction /gps/direction 0 0 1 (normal incidence),"(0.0, 0.0, 1.0)","(0.0, 0.0, 1.0)",True,source-page screenshot not supplied (documentation limitation; the rule's lead-in names the MLR/MLO/macro as the evidence)
+T075_DOSE,8.7,source spectrum macro executed,/control/execute spenvis_gps.g4mac,spenvis_gps.g4mac,True,the content of spenvis_gps.g4mac is not available (Deviation B)
+T075_DOSE,8.8,"native files, unedited, no pasted or recovered text",native export with SHA-256,recovered text of SPENVIS outputs supplied through ChatGPT; SHA-256 recorded; file names of two files carry a doubled .txt.txt,False,"NOT satisfied as written (Deviation D); contents checkable, byte-for-byte authentication impossible"

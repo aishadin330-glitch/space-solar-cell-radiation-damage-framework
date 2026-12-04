@@ -1,0 +1,5 @@
+thickness_um,mc_dose_Gy,csda_dose_Gy,disagreement_window_Gy,window_width_pct_of_mc,note
+5,100.0819,68.77501123264392,68.78 - 100.08,31.28126940771117,a dose limit inside this window passes this thickness in one method and fails it in the other
+25,37.85787,32.51436342547536,32.51 - 37.86,14.114651919203695,a dose limit inside this window passes this thickness in one method and fails it in the other
+50,24.59494,22.059963879293186,22.06 - 24.59,10.306901015846412,a dose limit inside this window passes this thickness in one method and fails it in the other
+100,12.825000000000001,12.152217407655522,12.15 - 12.83,5.245868166428687,a dose limit inside this window passes this thickness in one method and fails it in the other

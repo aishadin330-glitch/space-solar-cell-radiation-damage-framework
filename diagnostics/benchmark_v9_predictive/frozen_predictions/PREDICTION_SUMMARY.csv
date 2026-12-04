@@ -1,0 +1,97 @@
+case_id,thickness_um,quantity,layer_or_range,unit,original_CSDA,alternative_CSDA,alternative_envelope_low,alternative_envelope_high,alternative_variant_icru49_IS,alternative_variant_icru49_all,note
+T010,10,incident proton fluence (CSDA grid 0.01-1000 MeV),,cm^-2,8528879228.3202429,8528879228.3202429,,,,,
+T010,10,transmitted forward fluence at Boundary 4,,cm^-2,4781792427.204854,4781792427.204854,,,,,
+T010,10,transmission T = Phi4/Phi_in,,1,0.56065894465088173,0.56065894465088173,,,,,
+T010,10,fluence reduction R = 1 - T,,%,43.934105534911829,43.934105534911829,,,,,
+T010,10,mean transmitted energy (bin-centre weighted),,MeV,10.382973585058817,10.382973585058817,,,,,
+T010,10,energy-weighted transmitted fluence sum(f*Ec),,MeV cm^-2,49649224460.90229,49649224460.90229,,,,,
+T010,10,CSDA cut-off energy at Boundary 4,,MeV,0.73997543781229425,0.73997543781229425,,,,,
+T010,10,transmitted fluence in energy region,<0.1 MeV,cm^-2,143614326.87034607,143614326.87034607,,,,,
+T010,10,fraction of transmitted fluence in energy region,<0.1 MeV,1,0.030033576123732812,0.030033576123732812,,,,,
+T010,10,transmitted fluence in energy region,0.1-5 MeV,cm^-2,3552426212.2750788,3552426212.2750788,,,,,
+T010,10,fraction of transmitted fluence in energy region,0.1-5 MeV,1,0.74290682131336505,0.74290682131336505,,,,,
+T010,10,transmitted fluence in energy region,>5 MeV,cm^-2,1085751888.0594287,1085751888.0594287,,,,,
+T010,10,fraction of transmitted fluence in energy region,>5 MeV,1,0.227059602562902,0.227059602562902,,,,,
+T010,10,forward-planar NIEL-weighted DDD,10-50 keV; coulomb_srim,MeV/g,48239062.037236176,48239062.037236176,,,,,
+T010,10,forward-planar NIEL-weighted DDD,50 keV-1 GeV; coulomb_srim,MeV/g,188275657.660382,188275657.660382,,,,,
+T010,10,forward-planar NIEL-weighted DDD,full spectrum; coulomb_srim,MeV/g,236514719.69761819,236514719.69761819,,,,,
+T010,10,forward-planar NIEL-weighted DDD,10-50 keV; total_srim,MeV/g,48238980.522175208,48238980.522175208,,,,,
+T010,10,forward-planar NIEL-weighted DDD,50 keV-1 GeV; total_srim,MeV/g,188472839.03606367,188472839.03606367,,,,,
+T010,10,forward-planar NIEL-weighted DDD,full spectrum; total_srim,MeV/g,236711819.55823889,236711819.55823889,,,,,
+T010,10,forward-planar NIEL-weighted DDD,10-50 keV; coulomb_aimd,MeV/g,55412361.39870277,55412361.39870277,,,,,
+T010,10,forward-planar NIEL-weighted DDD,50 keV-1 GeV; coulomb_aimd,MeV/g,212673979.60946947,212673979.60946947,,,,,
+T010,10,forward-planar NIEL-weighted DDD,full spectrum; coulomb_aimd,MeV/g,268086341.00817224,268086341.00817224,,,,,
+T010,10,forward-planar NIEL-weighted DDD,10-50 keV; total_aimd,MeV/g,55412361.39870277,55412361.39870277,,,,,
+T010,10,forward-planar NIEL-weighted DDD,50 keV-1 GeV; total_aimd,MeV/g,212871947.74038193,212871947.74038193,,,,,
+T010,10,forward-planar NIEL-weighted DDD,full spectrum; total_aimd,MeV/g,268284309.1390847,268284309.1390847,,,,,
+T010,10,"absorbed dose, total local deposition",coverglass,Gy,199.11287867523075,199.11287867523075,199.11287867523075,199.11287867523075,199.11287867523075,199.11287867523075,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, electronic part",coverglass,Gy,198.68699350274792,198.68699350274792,198.68699350274792,198.68699350274792,198.68699350274792,198.68699350274792,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, nuclear part (local)",coverglass,Gy,0.42588517248282187,0.42588517248282187,0.42588517248282187,0.42588517248282187,0.42588517248282187,0.42588517248282187,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, total local deposition",Au,Gy,38.306505114449742,38.306505114449742,38.306505114449742,38.306505114449742,38.306505114449742,38.306505114449742,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, electronic part",Au,Gy,38.252057289269629,38.252057289269629,38.252057289269629,38.252057289269629,38.252057289269629,38.252057289269629,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, nuclear part (local)",Au,Gy,0.054447825180112375,0.054447825180112375,0.054447825180112375,0.054447825180112375,0.054447825180112375,0.054447825180112375,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, total local deposition",graphene,Gy,153.78130507958775,153.78130507958775,153.78130507958775,153.78130507958775,153.78130507958775,153.78130507958775,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, electronic part",graphene,Gy,153.50363500690159,153.50363500690159,153.50363500690159,153.50363500690159,153.50363500690159,153.50363500690159,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, nuclear part (local)",graphene,Gy,0.27767007268616339,0.27767007268616339,0.27767007268616339,0.27767007268616339,0.27767007268616339,0.27767007268616339,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, total local deposition",perovskite,Gy,52.254318608999299,66.832475025741189,62.650893627442223,71.002485176472248,67.938137384711638,67.799620040418205,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, electronic part",perovskite,Gy,52.254318608999284,66.728256975064184,62.554851658476814,70.890117303568445,67.831830396926975,67.69926311101753,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, nuclear part (local)",perovskite,Gy,1.4210854715202004e-14,0.10421805067700518,0.096041968965408842,0.11236787290380335,0.10630698778466297,0.1003569294006752,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, total local deposition",MoS2,Gy,70.136258624458549,79.983270906713955,75.747698045954621,84.163635847721011,80.548071966664637,81.185709095633356,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, electronic part",MoS2,Gy,70.136258624458549,79.865264556802543,75.645441510305744,84.030032280251774,80.428772853592861,81.067407792652276,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, nuclear part (local)",MoS2,Gy,0,0.11800634991141123,0.10225653564887693,0.13360356746923685,0.11929911307177576,0.11830130298108088,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, total local deposition",FTO,Gy,61.805135263158732,71.674997592284157,65.689325901407898,77.529626087877219,71.806774965933542,72.206963835494236,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, electronic part",FTO,Gy,61.805135263158718,71.565797424612242,65.595610514456212,77.405503627483199,71.696674131025944,72.103840819452387,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, nuclear part (local)",FTO,Gy,1.4210854715202004e-14,0.10920016767191498,0.093715386951686241,0.12412246039401964,0.11010083490759826,0.10312301604184881,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, total local deposition",substrate_glass,Gy,121.91475857541748,115.57027708705404,116.66499394540858,114.53729377613391,115.6894334209405,115.73564451543878,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, electronic part",substrate_glass,Gy,121.70035905290437,115.37472324133265,116.46483674970865,114.34792301139713,115.49046295132359,115.53608161138003,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,"absorbed dose, nuclear part (local)",substrate_glass,Gy,0.21439952251310501,0.19555384572139189,0.20015719569992996,0.18937076473677905,0.1989704696169099,0.19956290405875166,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,perovskite absorbed dose,perovskite,Gy,52.254318608999299,66.832475025741189,62.650893627442223,71.002485176472248,67.938137384711638,67.799620040418205,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T010,10,perovskite absorbed dose (MULASSIS output unit),perovskite,rad,5225.4318608999301,6683.2475025741187,6265.0893627442219,7100.2485176472246,6793.8137384711636,6779.9620040418204,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,incident proton fluence (CSDA grid 0.01-1000 MeV),,cm^-2,8528879228.3202429,8528879228.3202429,,,,,
+T075,75,transmitted forward fluence at Boundary 4,,cm^-2,2038748567.8263786,2038748567.8263786,,,,,
+T075,75,transmission T = Phi4/Phi_in,,1,0.23904061873178953,0.23904061873178953,,,,,
+T075,75,fluence reduction R = 1 - T,,%,76.095938126821054,76.095938126821054,,,,,
+T075,75,mean transmitted energy (bin-centre weighted),,MeV,22.000752601469152,22.000752601469152,,,,,
+T075,75,energy-weighted transmitted fluence sum(f*Ec),,MeV cm^-2,44854002857.34771,44854002857.34771,,,,,
+T075,75,CSDA cut-off energy at Boundary 4,,MeV,2.6721246550143336,2.6721246550143336,,,,,
+T075,75,transmitted fluence in energy region,<0.1 MeV,cm^-2,13662787.374881253,13662787.374881253,,,,,
+T075,75,fraction of transmitted fluence in energy region,<0.1 MeV,1,0.0067015558418995714,0.0067015558418995714,,,,,
+T075,75,transmitted fluence in energy region,0.1-5 MeV,cm^-2,1087313938.3347974,1087313938.3347974,,,,,
+T075,75,fraction of transmitted fluence in energy region,0.1-5 MeV,1,0.5333241947995786,0.5333241947995786,,,,,
+T075,75,transmitted fluence in energy region,>5 MeV,cm^-2,937771842.11669993,937771842.11669993,,,,,
+T075,75,fraction of transmitted fluence in energy region,>5 MeV,1,0.45997424935852183,0.45997424935852183,,,,,
+T075,75,forward-planar NIEL-weighted DDD,10-50 keV; coulomb_srim,MeV/g,4472188.5645866888,4472188.5645866888,,,,,
+T075,75,forward-planar NIEL-weighted DDD,50 keV-1 GeV; coulomb_srim,MeV/g,38945936.052391179,38945936.052391179,,,,,
+T075,75,forward-planar NIEL-weighted DDD,full spectrum; coulomb_srim,MeV/g,43418124.616977863,43418124.616977863,,,,,
+T075,75,forward-planar NIEL-weighted DDD,10-50 keV; total_srim,MeV/g,4472180.0884283185,4472180.0884283185,,,,,
+T075,75,forward-planar NIEL-weighted DDD,50 keV-1 GeV; total_srim,MeV/g,39112859.604494199,39112859.604494199,,,,,
+T075,75,forward-planar NIEL-weighted DDD,full spectrum; total_srim,MeV/g,43585039.692922518,43585039.692922518,,,,,
+T075,75,forward-planar NIEL-weighted DDD,10-50 keV; coulomb_aimd,MeV/g,5136323.5393387591,5136323.5393387591,,,,,
+T075,75,forward-planar NIEL-weighted DDD,50 keV-1 GeV; coulomb_aimd,MeV/g,43987274.090365052,43987274.090365052,,,,,
+T075,75,forward-planar NIEL-weighted DDD,full spectrum; coulomb_aimd,MeV/g,49123597.629703812,49123597.629703812,,,,,
+T075,75,forward-planar NIEL-weighted DDD,10-50 keV; total_aimd,MeV/g,5136323.5393387591,5136323.5393387591,,,,,
+T075,75,forward-planar NIEL-weighted DDD,50 keV-1 GeV; total_aimd,MeV/g,44154292.055275373,44154292.055275373,,,,,
+T075,75,forward-planar NIEL-weighted DDD,full spectrum; total_aimd,MeV/g,49290615.594614126,49290615.594614126,,,,,
+T075,75,"absorbed dose, total local deposition",coverglass,Gy,73.497198177009082,73.497198177009082,73.497198177009082,73.497198177009082,73.497198177009082,73.497198177009082,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, electronic part",coverglass,Gy,73.382417151395956,73.382417151395956,73.382417151395956,73.382417151395956,73.382417151395956,73.382417151395956,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, nuclear part (local)",coverglass,Gy,0.11478102561312653,0.11478102561312653,0.11478102561312653,0.11478102561312653,0.11478102561312653,0.11478102561312653,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, total local deposition",Au,Gy,10.696060043241587,10.696060043241587,10.696060043241587,10.696060043241587,10.696060043241587,10.696060043241587,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, electronic part",Au,Gy,10.685798905512147,10.685798905512147,10.685798905512147,10.685798905512147,10.685798905512147,10.685798905512147,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, nuclear part (local)",Au,Gy,0.010261137729440151,0.010261137729440151,0.010261137729440151,0.010261137729440151,0.010261137729440151,0.010261137729440151,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, total local deposition",graphene,Gy,35.489437810995746,35.489437810995746,35.489437810995746,35.489437810995746,35.489437810995746,35.489437810995746,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, electronic part",graphene,Gy,35.450241003274556,35.450241003274556,35.450241003274556,35.450241003274556,35.450241003274556,35.450241003274556,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, nuclear part (local)",graphene,Gy,0.039196807721189941,0.039196807721189941,0.039196807721189941,0.039196807721189941,0.039196807721189941,0.039196807721189941,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, total local deposition",perovskite,Gy,15.641008584175156,16.811047795202398,15.904455972427504,17.716858933547226,17.03184761754731,17.045770618175286,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, electronic part",perovskite,Gy,15.64100858417515,16.794299108966001,15.888832464551125,17.698986420806115,17.014674405417257,17.029247420760143,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, nuclear part (local)",perovskite,Gy,5.3290705182007514e-15,0.016748686236397248,0.015623507876378895,0.017872512741110569,0.017173212130053628,0.016523197415143187,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, total local deposition",MoS2,Gy,19.825164889554078,20.116908411327849,19.348493248363351,20.881945116692251,20.393300536010859,20.607284735341207,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, electronic part",MoS2,Gy,19.825164889554074,20.097222175601498,19.3305697748083,20.860503120075649,20.373474985359692,20.587634447165282,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, nuclear part (local)",MoS2,Gy,3.5527136788005009e-15,0.019686235726350532,0.017923473555050862,0.021441996616601955,0.019825550651166424,0.019650288175924402,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, total local deposition",FTO,Gy,17.816476662282604,18.427740081152468,17.184610564349708,19.660312142130248,18.441482253635058,18.588798906484701,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, electronic part",FTO,Gy,17.816476662282604,18.409426926180803,17.168293470217417,19.640034800793266,18.423082781245721,18.571500443406631,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, nuclear part (local)",FTO,Gy,0,0.018313154971664858,0.016317094132290322,0.020277341336981891,0.018399472389337035,0.01729846307807037,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, total local deposition",substrate_glass,Gy,29.58895384864714,29.001269724845915,29.097212067057679,28.908280105455209,29.014685578106288,29.019839599380965,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, electronic part",substrate_glass,Gy,29.558419928090885,28.971868650982366,29.067582905422189,28.879154612433201,28.984955281323881,28.990060600846085,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,"absorbed dose, nuclear part (local)",substrate_glass,Gy,0.030533920556255367,0.029401073863549954,0.029629161635490675,0.029125493022007731,0.029730296782407351,0.029778998534879975,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,perovskite absorbed dose,perovskite,Gy,15.641008584175156,16.811047795202398,15.904455972427504,17.716858933547226,17.03184761754731,17.045770618175286,alternative envelope = stopping-power sensitivity band (not a confidence interval)
+T075,75,perovskite absorbed dose (MULASSIS output unit),perovskite,rad,1564.1008584175156,1681.1047795202398,1590.4455972427504,1771.6858933547226,1703.184761754731,1704.5770618175286,alternative envelope = stopping-power sensitivity band (not a confidence interval)

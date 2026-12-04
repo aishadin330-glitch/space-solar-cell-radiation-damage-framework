@@ -1,0 +1,2 @@
+simulation,thickness_um,run_kind,created_server_time,runtime_s,configuration_checks_passed,failed_configuration_checks,configuration_status,provenance,independently_authenticated,eligibility_literal_locked_rule,eligibility_for_primary_analysis,notes
+T010_PLANAR_R2,10.0,planar,Fri Dec 4 12:47:33 2026,34.83,26/26,none,VALIDATED,RECOVERED_TEXT_VIA_CHATGPT_NOT_AUTHENTICATED,False,NOT ELIGIBLE (rule 8.8 provenance),ELIGIBLE with documented deviation D (provenance accepted by the user's Stage B authorisation),

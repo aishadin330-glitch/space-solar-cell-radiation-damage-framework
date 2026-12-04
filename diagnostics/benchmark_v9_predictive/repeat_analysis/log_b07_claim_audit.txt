@@ -1,0 +1,32 @@
+E:\An Integrated Radiation Damage Assessment Framework for Space Solar Cells\diagnostics\benchmark_v9_predictive\scripts\b07_claim_audit.py:101: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  ("G03", "The new MULASSIS sources are statistically consistent with the sources of the earlier runs (pairwise chi2 per bin 0.89-1.30) and show the same chi2 per bin (8.3-9.4) against the frozen AP9 grid as the earlier runs (7.9-9.3); this does not authenticate the unavailable GPS source table.", "CONFIRMED_COMPUTATIONALLY", "SOFTWARE_VERIFICATION", f"chi2/bin vs AP9: {', '.join(f'{x:.2f}' for x in inc[inc.comparison.str.contains('(new) vs frozen')].chi2_per_bin)}", T + "INCIDENT_SPECTRUM_COMPARISON.csv", "The source table itself remains unverified; per-bin differences of about 0.2-0.4 % to the AP9 grid are known.", "Source provenance limitation retained."),
+change
+UNCHANGED       26
+NUANCED         11
+STRENGTHENED     7
+NEW              6
+   claim_id        change          previous_evidence_level                                                                    updated_evidence_level
+0       C01  STRENGTHENED  SUPPORTED_BY_EXISTING_BENCHMARK                      SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK (T075); T010 exploratory
+1       C02  STRENGTHENED  SUPPORTED_BY_EXISTING_BENCHMARK                                        SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK (T075)
+2       C03  STRENGTHENED  SUPPORTED_BY_EXISTING_BENCHMARK                                        SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK (T075)
+3       C04       NUANCED  SUPPORTED_BY_EXISTING_BENCHMARK                                        SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK (T075)
+4       C05  STRENGTHENED  SUPPORTED_BY_EXISTING_BENCHMARK                                               SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK
+5       C06       NUANCED  SUPPORTED_BY_EXISTING_BENCHMARK                                               SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK
+6       C08       NUANCED  SUPPORTED_BY_EXISTING_BENCHMARK                  SUPPORTED_BY_EXISTING_BENCHMARK (strengthened by the T075 held-out case)
+7       D02  STRENGTHENED  SUPPORTED_BY_EXISTING_BENCHMARK                                               SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK
+8       D03  STRENGTHENED  SUPPORTED_BY_EXISTING_BENCHMARK                                               SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK
+9       D04       NUANCED        CONFIRMED_COMPUTATIONALLY                                                                 CONFIRMED_COMPUTATIONALLY
+12      D12       NUANCED        CONFIRMED_COMPUTATIONALLY                                        SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK (T075)
+15      E02  STRENGTHENED  SUPPORTED_BY_EXISTING_BENCHMARK                                               SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK
+16      E03       NUANCED        CONFIRMED_COMPUTATIONALLY                                     SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK (partial)
+18      F01       NUANCED        CONFIRMED_COMPUTATIONALLY  SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK (dose inputs); decision numbers hypothetical
+19      F02       NUANCED        CONFIRMED_COMPUTATIONALLY  SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK (dose inputs); decision numbers hypothetical
+20      F03       NUANCED        CONFIRMED_COMPUTATIONALLY                                 SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK (dose inputs)
+22      F06       NUANCED        CONFIRMED_COMPUTATIONALLY                                                             CONFIRMED (process statement)
+23      F07       NUANCED        CONFIRMED_COMPUTATIONALLY                                                    CONFIRMED (process statement, updated)
+24      G01           NEW                           (none)                                               SUPPORTED_BY_PROSPECTIVE_HELD_OUT_BENCHMARK
+25      G02           NEW                           (none)                                                                 CONFIRMED_COMPUTATIONALLY
+26      G03           NEW                           (none)                                                                 CONFIRMED_COMPUTATIONALLY
+27      G04           NEW                           (none)                              CONFIRMED_COMPUTATIONALLY (given the inferred server offset)
+28      G05           NEW                           (none)                                                                 CONFIRMED_COMPUTATIONALLY
+29      G06           NEW                           (none)                                                                 CONFIRMED_COMPUTATIONALLY

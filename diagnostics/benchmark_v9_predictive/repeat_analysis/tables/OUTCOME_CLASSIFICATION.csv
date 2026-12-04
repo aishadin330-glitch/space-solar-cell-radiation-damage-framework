@@ -1,0 +1,6 @@
+item,value
+formal outcome under the locked decision table,Predictive success (this benchmark)
+exploratory outcome if T010_PLANAR were admitted (not preregistered),Predictive success (this benchmark)
+criteria evaluated on eligible data only (counted),"{'T010': {'P1': True, 'P2': True, 'P3': True, 'P4': True, 'P5': True, 'P6': True, 'P7': True, 'P8': True, 'P9': True}, 'T075': {'P1': True, 'P2': True, 'P3': True, 'P4': True, 'P5': True, 'P6': True, 'P7': True, 'P8': True, 'P9': True}}"
+criteria including the exploratory T010 planar values,"{'T010': {'P1': True, 'P2': True, 'P3': True, 'P4': True, 'P5': True, 'P6': True, 'P7': True, 'P8': True, 'P9': True}, 'T075': {'P1': True, 'P2': True, 'P3': True, 'P4': True, 'P5': True, 'P6': True, 'P7': True, 'P8': True, 'P9': True}}"
+failed pass/fail criteria (all tiers),none
