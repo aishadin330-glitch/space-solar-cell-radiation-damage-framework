@@ -16,6 +16,7 @@
 ![Saved-benchmark view of the app: minimum coverglass thickness, candidate power and verdict](docs/screenshots/gui_saved_benchmark.png)
 
 The GUI code is `app.py` plus `src/gui_core.py` (logic) and `src/gui_v9.py` (read-only v9 page); it runs locally (`pip install -r requirements.txt`, then `streamlit run app.py --server.address localhost`) and is not hosted online.
+- Licence: MIT (see `LICENSE`) for the code and the original analysis. Third-party data keep their own terms: NIST PSTAR stopping-power tables, SPENVIS outputs, and values digitised from published papers (credited in `data/`); the fonts in `static/fonts/` are under the SIL Open Font License.
 - Published papers are not redistributed (`literature/` keeps only the list, notes and extracted data); the SPENVIS/MULASSIS inputs come from the author's own runs.
 
 Tests: `python -m pytest -q` (full suite: 267 passed, 1 skipped, 1 expected failure before the GUI results page was added; its 2 tests and the GUI tests pass separately).
