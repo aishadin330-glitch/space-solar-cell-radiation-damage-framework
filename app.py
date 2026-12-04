@@ -7,6 +7,7 @@ Thin by design: all logic is in src/gui_core.py, which calls the existing backen
 A run only starts when "Run analysis" is clicked; editing a widget or downloading a file never starts one. Results are read from the run's artifacts."""
 import html
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -16,13 +17,13 @@ import yaml
 from src import benchmark, gui_core as g, gui_v9 as gv
 from src.materials import FORMULAS
 
-st.set_page_config(page_title="Coverglass shielding benchmark", page_icon=":material/satellite_alt:", layout="wide")
+st.set_page_config(page_title="Coverglass shielding benchmark", page_icon=":material/satellite_alt:", layout="wide", initial_sidebar_state="expanded")
 SS = st.session_state
 STATUS = {"pass": "Pass", "fail": "Fail", "unresolved": "Unresolved", "no result": "No result"}
 import matplotlib as mpl
 
 mpl.rcParams.update({"axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": "#E3E8EE", "grid.linewidth": 0.7, "axes.edgecolor": "#4A5866", "axes.labelcolor": "#14202E",
-                     "text.color": "#14202E", "xtick.color": "#4A5866", "ytick.color": "#4A5866", "legend.frameon": False, "font.size": 9.5, "figure.facecolor": "white"})
+                     "text.color": "#14202E", "xtick.color": "#4A5866", "ytick.color": "#4A5866", "legend.frameon": False, "font.size": 10.5, "figure.facecolor": "white"})
 st.markdown("""<style>
 .block-container{padding-top:2.4rem;max-width:1180px}
 footer{visibility:hidden}
@@ -30,7 +31,9 @@ footer{visibility:hidden}
 :focus-visible{outline:2px solid #1A4FA0;outline-offset:2px}
 h1{letter-spacing:-0.01em}
 [data-testid="stCaptionContainer"],[data-testid="stCaptionContainer"] *{color:#4A5866 !important;opacity:1 !important}
-.kpi{border-top:1px solid #CBD3DC;padding:.45rem 0 .2rem}
+.kpi{border-top:1px solid #CBD3DC;padding:.45rem 0 .2rem;margin-bottom:1.1rem}
+.kpi.secondary .k,.kpi.secondary .v{color:#4A5866}
+.kpi.secondary .v{font-size:1.05rem;font-weight:500}
 .kpi .k{font-size:.82rem;color:#4A5866}
 .kpi .v{font-size:1.3rem;font-weight:600;line-height:1.25;word-break:break-word;font-variant-numeric:tabular-nums}
 [data-testid="stSidebar"] h2{font-size:1.05rem}
@@ -79,9 +82,9 @@ def rel_path(p):
         return Path(p).name
 
 
-def kpi(col, label, value, help_text=""):
+def kpi(col, label, value, help_text="", secondary=False):
     """Compact headline figure (st.metric truncates long verdicts such as 'cannot be established')."""
-    col.markdown(f"<div class='kpi' title=\"{html.escape(help_text)}\"><div class='k'>{html.escape(label)}</div><div class='v'>{html.escape(value)}</div></div>", unsafe_allow_html=True)
+    col.markdown(f"<div class='kpi{" secondary" if secondary else ""}' title=\"{html.escape(help_text)}\"><div class='k'>{html.escape(label)}</div><div class='v'>{html.escape(value)}</div></div>", unsafe_allow_html=True)
 
 
 def fmt(x, unit=""):
@@ -197,7 +200,7 @@ if mode == "Prospective benchmark (v9)":
     oc = gv.outcome(att)
     k1, k2 = st.columns(2)
     kpi(k1, "Outcome under the locked decision table", oc["formal"].split(" (")[0], "From OUTCOME_CLASSIFICATION.csv")
-    kpi(k2, "If the first T010 planar run were counted (not preregistered)", oc["exploratory"].split(" (")[0], "Exploratory only")
+    kpi(k2, "If the first T010 planar run were counted (not preregistered)", oc["exploratory"].split(" (")[0], "Exploratory only", secondary=True)
     t_dose, t_crit, t_layer, t_dec, t_fig, t_rep = st.tabs(["Dose", "Criteria", "Layers", "Decision", "Figures", "Reports"])
     with t_dose:
         st.caption("Perovskite absorbed dose. Error = 100 × (MULASSIS − model) / model; σ is the MULASSIS statistical error. The 10 µm and 75 µm rows were predicted before the runs; the others were examined during development.")
@@ -206,7 +209,7 @@ if mode == "Prospective benchmark (v9)":
         cr = gv.criteria_table(att)
         st.caption(f"{int((cr.Result == 'PASS').sum())} of {len(cr)} locked criteria pass. P9 at 75 µm passes with a margin of 0.17 percentage points.")
         st.dataframe(cr.style.map(lambda v: "color:#1E6B45;font-weight:600" if v == "PASS" else "color:#A32626;font-weight:600" if v == "FAIL" else "", subset=["Result"]),
-                     hide_index=True, use_container_width=True, column_config={"Value": st.column_config.NumberColumn(format="%.4g")})
+                     hide_index=True, use_container_width=True, column_config={"Case": st.column_config.TextColumn(width=64), "Criterion": st.column_config.TextColumn(width=84), "Quantity": st.column_config.TextColumn(width=330), "Value": st.column_config.NumberColumn(format="%.4g", width=80), "Result": st.column_config.TextColumn(width=72), "Counted": st.column_config.TextColumn(width=96)})
     with t_layer:
         case = st.radio("Coverglass", ["T010", "T075"], horizontal=True, format_func=lambda c: {"T010": "10 µm", "T075": "75 µm"}[c], key="v9_case")
         st.caption("Absorbed dose per layer. The sensitivity range applies only to layers whose stopping power the alternative model changed.")
@@ -224,7 +227,7 @@ if mode == "Prospective benchmark (v9)":
     with t_rep:
         reps = gv.reports()
         rep = st.selectbox("Report", list(reps), format_func=lambda n: n.replace("_", " ").capitalize(), key="v9_report")
-        st.markdown(reps[rep].read_text(encoding="utf-8"))
+        st.markdown(re.sub(r"(?m)^(#{1,4}) ", lambda m: "#" * min(m.group(1).count("#") + 2, 6) + " ", reps[rep].read_text(encoding="utf-8")))
     st.stop()
 
 if mode == "Explore saved benchmark":
@@ -333,7 +336,7 @@ with c2:
     vcol = st.number_input("Value column (index)", 0, 20, int(sp0.get("value_col", 1)) if preset != "custom" else 1, key=K("vcol"))
 m1, m2, m3 = st.columns(3)
 duration = m1.number_input("Mission duration (years)", 0.01, 50.0, float(base["mission"]["duration_years"]), key=K("duration"))
-omni = m2.number_input("omni_to_planar_factor (–)", 0.01, 1.0, float(base["transport"]["omni_to_planar_factor"]), 0.01, key=K("omni"),
+omni = m2.number_input("Omnidirectional-to-planar factor", 0.01, 1.0, float(base["transport"]["omni_to_planar_factor"]), 0.01, key=K("omni"),
                        help="1.0 = treat the spectrum as normally incident at full fluence; 0.25 = fluence through one face of a flat plate. A physics decision you must justify.")
 with m3:
     st.write(f"Orbit (informational): **{base['mission'].get('orbit_type', 'unspecified')}**")
@@ -441,7 +444,7 @@ with p1:
 with p2:
     req = st.number_input("End-of-life requirement", 0.0, 1e9, float(P["requirement"]) if use_preset_damage else 0.0, key=K("req"))
     req_unit = st.selectbox("Requirement unit", list(g.UNITS), index=list(g.UNITS).index(P["unit"]), format_func=g.UNITS.get, key=K("req_unit"))
-    illustrative = st.checkbox("This requirement is illustrative, not a documented project requirement", value=(preset != "custom"), key=K("illus"))
+    illustrative = st.checkbox("Illustrative requirement", value=(preset != "custom"), key=K("illus"), help="Tick if this is not a documented project requirement. The result is then labelled illustrative.")
 with p3:
     area = st.number_input("Cell or array area (m²)", 0.0, 1e6, 0.0, key=K("area"), help="Needed only to convert between W and W/m².")
     thick_text = st.text_input("Candidate coverglass thicknesses (µm)", ", ".join(f"{t:g}" for t in P["thicknesses"]), key=K("thick"))
