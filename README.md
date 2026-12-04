@@ -10,7 +10,7 @@
 - GUI: `streamlit run app.py` and choose **Prospective benchmark (v9)** in the sidebar for the criteria, dose tables, figures and reports.
 - Published papers are not redistributed (`literature/` keeps only the list, notes and extracted data); the SPENVIS/MULASSIS inputs come from the author's own runs.
 
-Tests: `python -m pytest -q` (267 passed, 1 skipped, 1 expected failure at the time of writing).
+Tests: `python -m pytest -q` (full suite: 267 passed, 1 skipped, 1 expected failure before the GUI results page was added; its 2 tests and the GUI tests pass separately).
 
 ---
 
