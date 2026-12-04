@@ -29,3 +29,13 @@ def test_app_page_renders_for_both_attempts():
     assert any("Predictive success" in m.value for m in at.markdown)
     at.radio(key="v9_attempt").set_value(list(gv.ATTEMPTS)[1]).run()
     assert not at.exception and any("Inconclusive" in m.value for m in at.markdown)
+
+
+def test_view_query_parameter_opens_the_benchmark_page_first():
+    at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=300)
+    at.query_params["view"] = "v9"
+    at.run()
+    assert not at.exception and at.radio(key="mode").value == "Prospective benchmark (v9)"
+    plain = AppTest.from_file(str(ROOT / "app.py"), default_timeout=300)
+    plain.run()
+    assert plain.radio(key="mode").value == "Explore saved benchmark"

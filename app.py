@@ -187,7 +187,9 @@ st.caption("Built-in transport model compared with MULASSIS for a solar cell in 
 
 with st.sidebar:
     st.header("1 · Choose a case")
-    mode = st.radio("What do you want to do?", ["Explore saved benchmark", "Run a new analysis"] + (["Prospective benchmark (v9)"] if gv.available() else []), key="mode")
+    modes = ["Explore saved benchmark", "Run a new analysis"] + (["Prospective benchmark (v9)"] if gv.available() else [])
+    # a link ending in ?view=v9 opens the benchmark results page first; without it the default is unchanged
+    mode = st.radio("What do you want to do?", modes, index=modes.index("Prospective benchmark (v9)") if gv.available() and st.query_params.get("view") == "v9" else 0, key="mode")
     st.markdown("---")
     st.caption("Runs are stored under `gui_runs/<timestamp>_<id>/` with their uploads, configuration and results. Earlier results are never overwritten.")
 
