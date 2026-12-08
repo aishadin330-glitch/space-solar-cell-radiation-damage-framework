@@ -82,6 +82,16 @@ def rel_path(p):
         return Path(p).name
 
 
+def tidy_fig(fig):
+    """Narrower figure and larger legend text so charts stay legible on phones (src/gui_core.py is frozen, so this is done here)."""
+    fig.set_size_inches(6.4, fig.get_size_inches()[1])
+    for ax in fig.axes:
+        if ax.get_legend():
+            for t in ax.get_legend().get_texts():
+                t.set_fontsize(8.5)
+    return fig
+
+
 def kpi(col, label, value, help_text="", secondary=False):
     """Compact headline figure (st.metric truncates long verdicts such as 'cannot be established')."""
     col.markdown(f"<div class='kpi{" secondary" if secondary else ""}' title=\"{html.escape(help_text)}\"><div class='k'>{html.escape(label)}</div><div class='v'>{html.escape(value)}</div></div>", unsafe_allow_html=True)
@@ -126,7 +136,7 @@ def render_results(view, current_fp=None, fresh=False):
         (st.success if h["verdict"] == "agree" else st.error if h["verdict"] == "disagree" else st.warning)(f"**{h['verdict']}** — {h['reason']}")
         st.markdown("- **Simplified model:** " + f"{csda['outcome']} — {csda['reason']}. Robust to low-energy scenarios: {csda.get('scenario_robust')}.\n"
                     + "- **MULASSIS:** " + g.mulassis_explanation(view))
-        st.pyplot(g.power_figure(view), clear_figure=True)
+        st.pyplot(tidy_fig(g.power_figure(view)), clear_figure=True)
         tab = g.candidate_table(view)
         st.subheader("Candidates")
         st.caption(f"Power and margin in {view.unit_label}; u = numerical variation (built-in) or numerical ⊕ statistical (MULASSIS); blank = missing or unknown, never zero.")
@@ -147,7 +157,7 @@ def render_results(view, current_fp=None, fresh=False):
         idx = ts.index(pick) if pick in ts else 0
         sel_t = st.selectbox("Coverglass thickness (µm)", ts, index=idx, format_func=lambda x: f"{x:g}", key=f"spec_t_{view.name}")
         stab = g.spectrum_table(view, sel_t)
-        st.pyplot(g.spectrum_figure(stab, sel_t), clear_figure=True)
+        st.pyplot(tidy_fig(g.spectrum_figure(stab, sel_t)), clear_figure=True)
         a, b = stab.builtin_fluence_cm2.sum(), stab.mulassis_fluence_cm2.sum()
         m1, m2, m3 = st.columns(3)
         kpi(m1, "Built-in total at entrance", f"{a:.3e} cm⁻²")

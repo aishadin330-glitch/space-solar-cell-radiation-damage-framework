@@ -601,19 +601,19 @@ def spectrum_table(view, t):
 def power_figure(view):
     df, r = view.table, view.result
     unit = view.unit_label
-    fig, ax = plt.subplots(figsize=(6.4, 4.2))
+    fig, ax = plt.subplots(figsize=(7.5, 4.2))
     t = df.thickness_um.to_numpy()
-    ax.axhline(r["requirement_W"], color="#A32626", ls="--", lw=1.4,
+    ax.axhline(r["requirement_W"], color="crimson", ls="--", lw=1.4,
                label=f"requirement {r['requirement_W']:g} {unit}" + (" (illustrative)" if r["requirement_is_illustrative"] else ""))
     lo, hi = df.csda_scenario_min_W.to_numpy(), df.csda_scenario_max_W.to_numpy()
-    ax.fill_between(t, lo, hi, color="#1A4FA0", alpha=0.12, label="built-in: low-energy scenarios (min-max)")
+    ax.fill_between(t, lo, hi, color="tab:blue", alpha=0.12, label="built-in: low-energy scenarios (min-max)")
     u = df.csda_u_numeric_W.to_numpy()
-    ax.errorbar(t, df.csda_power_W, yerr=np.where(np.isnan(u), 0, u), fmt="o-", color="#1A4FA0", capsize=3, label="built-in model (± numerical variation)")
+    ax.errorbar(t, df.csda_power_W, yerr=np.where(np.isnan(u), 0, u), fmt="o-", color="tab:blue", capsize=3, label="built-in model (± numerical variation)")
     if "mulassis_power_W" in df:
         have = df.mulassis_power_W.notna().to_numpy()
         um = np.sqrt(df.mulassis_u_numeric_rebinning_W.fillna(0) ** 2 + df.mulassis_u_stat_dd_W.fillna(0) ** 2).to_numpy()
         unknown = df.mulassis_u_stat_dd_W.isna().to_numpy() & have
-        ax.errorbar(t[have], df.mulassis_power_W[have], yerr=um[have], fmt="D", color="#1E6B45", capsize=3, label="MULASSIS import (± numerical ⊕ statistical)")
+        ax.errorbar(t[have], df.mulassis_power_W[have], yerr=um[have], fmt="D", color="tab:green", capsize=3, label="MULASSIS import (± numerical ⊕ statistical)")
         if unknown.any():
             ax.plot(t[unknown], df.mulassis_power_W[unknown], "D", mfc="none", mec="black", ms=10, label="MULASSIS statistical uncertainty unknown")
     y0 = ax.get_ylim()[0]
@@ -627,17 +627,17 @@ def power_figure(view):
     ax.set_xlabel("Coverglass thickness (µm)")
     ax.set_ylabel(f"End-of-life power ({unit})")
     ax.grid(alpha=0.3)
-    ax.legend(fontsize=8.5, loc="upper left")
+    ax.legend(fontsize=7.5, loc="upper left")
     fig.tight_layout()
     return fig
 
 
 def spectrum_figure(tab, t, unit_energy="MeV"):
-    fig, (ax, ax2) = plt.subplots(2, 1, figsize=(6.4, 5.6), sharex=True, gridspec_kw={"height_ratios": [3, 1.2]})
+    fig, (ax, ax2) = plt.subplots(2, 1, figsize=(7.5, 5.6), sharex=True, gridspec_kw={"height_ratios": [3, 1.2]})
     lo, hi = tab.energy_lo_MeV.to_numpy(), tab.energy_hi_MeV.to_numpy()
     edges = np.append(lo, hi[-1])
-    for col, lab, c, ls in (("incident_diff_fluence_cm2_MeV", "incident (planar-scaled)", "gray", ":"), ("builtin_diff_fluence_cm2_MeV", "built-in model at active-layer entrance", "#1A4FA0", "-"),
-                            ("mulassis_diff_fluence_cm2_MeV", "MULASSIS import at active-layer entrance", "#1E6B45", "-")):
+    for col, lab, c, ls in (("incident_diff_fluence_cm2_MeV", "incident (planar-scaled)", "gray", ":"), ("builtin_diff_fluence_cm2_MeV", "built-in model at active-layer entrance", "tab:blue", "-"),
+                            ("mulassis_diff_fluence_cm2_MeV", "MULASSIS import at active-layer entrance", "tab:green", "-")):
         v = tab[col].to_numpy()
         if np.isfinite(v).any() and (v > 0).any():
             ax.stairs(np.where(v > 0, v, np.nan), edges, color=c, ls=ls, lw=1.5, label=lab)
@@ -645,11 +645,11 @@ def spectrum_figure(tab, t, unit_energy="MeV"):
     ax.set_yscale("log")
     ax.set_ylabel("Differential fluence (cm⁻² MeV⁻¹), mission total")
     ax.set_title(f"Proton spectrum entering the active layer, {t:g} µm coverglass (common bins)", fontsize=9)
-    ax.legend(fontsize=8.5)
+    ax.legend(fontsize=7.5)
     ax.grid(alpha=0.3, which="both")
     r = tab.mulassis_over_builtin.to_numpy()
     if np.isfinite(r).any():
-        ax2.step(np.sqrt(lo * hi), r, where="mid", color="#1E6B45")
+        ax2.step(np.sqrt(lo * hi), r, where="mid", color="tab:green")
         ax2.axhline(1, color="k", lw=0.7)
         ax2.set_ylabel("MULASSIS / built-in\n(fluence per bin)")
         ax2.set_yscale("log")
